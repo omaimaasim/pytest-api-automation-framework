@@ -9,9 +9,23 @@
 
 A production-grade, protocol-agnostic API test automation framework. It tests single endpoints in depth and runs **chained business workflows** across services, with enough coverage at the API layer that business rules do not need UI tests.
 
-**📊 Live reports** (published by CI after every run on `main` and every night):
-- **Executive summary** (one page for leads and managers): https://omaimaasim.github.io/pytest-api-automation-framework/summary/
-- **Allure report** (every test, step, request and response): https://omaimaasim.github.io/pytest-api-automation-framework/
+| 📊 Live reports (updated by CI on every push to `main` and nightly) | |
+|---|---|
+| **[Executive summary](https://omaimaasim.github.io/pytest-api-automation-framework/summary/)** | one page for leads and managers: release verdict, quality by area, what needs attention |
+| **[Allure report](https://omaimaasim.github.io/pytest-api-automation-framework/)** | for engineers: every test, step, request (as curl) and response, with trends |
+
+<p align="center">
+  <img src="docs/images/executive-summary.png" alt="Executive summary report: READY verdict, 100% pass rate, quality by area" width="820">
+</p>
+
+**Contents:** [What it shows](#what-this-project-demonstrates) · [Highlights](#highlights) · [Results](#results-at-a-glance-stage-1) · [How a test looks](#how-a-test-looks) · [Architecture](#architecture) · [Quick start](#quick-start) · [Running tests](#running-tests) · [Reports](#reports) · [CI/CD](#cicd) · [Adding a new API](#adding-a-new-api)
+
+## What this project demonstrates
+
+- **Test design:** equivalence partitioning, boundary values, decision tables, state transitions and error guessing, each traced to a test-case ID ([test plan](docs/TEST_PLAN_FAKE_API.md)).
+- **API depth beyond the happy path:** auth and roles, IDOR/BOLA, privilege escalation, contract drift, idempotency, async jobs, webhooks, rate limits, security headers.
+- **Framework engineering:** layered design, strict typing, 95% coverage of the framework's own code, safe retries, secret masking, reproducible data.
+- **Delivery:** Docker, GitHub Actions quality gates, nightly regression, reports published for every audience.
 
 ## Highlights
 
@@ -29,12 +43,47 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 |---|---|---|
 | Framework unit tests (no network) | 122 | ✅ all passing |
 | Reference suite against the in-repo fake API | 117 | ✅ all passing, stable across repeated runs |
-| Framework core coverage | — | 97% (gate: 90%) |
+| Framework core coverage | — | 95% (gate: 90%) |
 | Known product bugs (`xfail`) | 0 | — |
 
 The reference suite covers positive, negative and boundary values, auth (401/403, token expiry, logout, API keys), IDOR/BOLA, privilege escalation, contract, business rules, chained workflows, idempotency, 202-then-poll, webhooks, file upload/download, GraphQL, retries/429, security headers, injection strings, i18n and response-time SLAs. See the [test plan and coverage matrix](docs/TEST_PLAN_FAKE_API.md).
 
 > **Stage 2** (in progress): onboarding public demo APIs with the [onboarding process](CONTRIBUTING.md#onboard-a-new-api). Their results will appear here and in the live report.
+
+## How a test looks
+
+A single-API test reads like the requirement (from [`test_users_crud.py`](tests/fake_api/test_users_crud.py)):
+
+```python
+@pytest.mark.tc("USR-001")
+def test_create_user_returns_201_with_location_and_persists(users_api, new_user, cleanup) -> None:
+    payload = new_user(age=30)
+
+    response = users_api.create(payload)
+
+    expect(response).status(201).schema("user.json")
+    user = expect(response).model(User)
+    cleanup.add(f"user {user.id}", lambda: users_api.delete(user.id))
+    expect(response).header("Location", equals=f"/users/{user.id}")
+    # Read it back: the data is really stored, not just echoed.
+    expect(users_api.get(user.id)).status(200).json_path("email", equals=payload.email)
+```
+
+A chained workflow passes data from step to step, and a failure names the exact step (from [`test_orders_workflow.py`](tests/fake_api/test_orders_workflow.py)):
+
+```python
+(
+    Workflow("checkout")
+    .step("create user", create_user)
+    .step("create order for that user", create_order)
+    .step("verify the calculated total", verify_total)
+    .step("pay the order", pay)
+    .step("order status becomes paid", verify_paid)
+    .run()
+)
+```
+
+When an assertion fails, the message carries the request and the response body, and the Allure report has the masked curl command to replay it.
 
 ## Architecture
 
@@ -62,7 +111,7 @@ apis/<service>/       per-API service objects, models and JSON schemas
 tests/unit/           tests of the framework itself
 tests/fake_api/       reference suite + the local fake API it runs against
 config/environments/  one YAML per environment
-docs/                 architecture, test plans
+docs/                 architecture, test plans, images
 docker/               Dockerfile + compose (same run as CI)
 .github/workflows/    CI (push/PR) and nightly regression + report publishing
 ```
