@@ -1,0 +1,57 @@
+# Local environment: the in-repo fake API (tests/fake_api/app), started by a pytest fixture.
+# FAKE_API_URL is set automatically by that fixture; the default is only for manual runs.
+services:
+  fake_api:
+    base_url: "${FAKE_API_URL:-http://127.0.0.1:8765}"
+    timeout_s: 10
+    health_path: /health
+    response_time_sla_ms: 1500
+    max_retries: 2
+    backoff_s: 0.05
+    max_retry_after_s: 2
+    headers:
+      Accept: application/json
+    # Default identity used by tests that don't ask for a specific role.
+    auth:
+      type: token_endpoint
+      token_url: /auth/login
+      username: "${FAKE_API_USER:-alice}"
+      password: "${FAKE_API_USER_PASSWORD:-alice-pass}"
+    roles:
+      admin:
+        type: token_endpoint
+        token_url: /auth/login
+        username: "${FAKE_API_ADMIN:-admin}"
+        password: "${FAKE_API_ADMIN_PASSWORD:-admin-pass}"
+      user:
+        type: token_endpoint
+        token_url: /auth/login
+        username: "${FAKE_API_USER:-alice}"
+        password: "${FAKE_API_USER_PASSWORD:-alice-pass}"
+      other_user:
+        type: token_endpoint
+        token_url: /auth/login
+        username: "${FAKE_API_OTHER_USER:-bob}"
+        password: "${FAKE_API_OTHER_USER_PASSWORD:-bob-pass}"
+      api_key_client:
+        type: api_key
+        header: X-API-Key
+        value: "${FAKE_API_KEY:-local-test-key}"
+
+  # Same app, GraphQL protocol. Shows one service config per protocol.
+  fake_graphql:
+    base_url: "${FAKE_API_URL:-http://127.0.0.1:8765}"
+    protocol: graphql
+    timeout_s: 10
+    health_path: /health
+    auth:
+      type: token_endpoint
+      token_url: /auth/login
+      username: "${FAKE_API_USER:-alice}"
+      password: "${FAKE_API_USER_PASSWORD:-alice-pass}"
+    roles:
+      other_user:
+        type: token_endpoint
+        token_url: /auth/login
+        username: "${FAKE_API_OTHER_USER:-bob}"
+        password: "${FAKE_API_OTHER_USER_PASSWORD:-bob-pass}"

@@ -1,0 +1,14 @@
+# Decision table for order total calculation (BR-ORD-01).
+# Each case: items -> expected total (2 decimal places, string).
+- id: single-item
+  items: [{sku: ABC-1, quantity: 1, unit_price: "10.00"}]
+  total: "10.00"
+- id: quantity-multiplies
+  items: [{sku: ABC-1, quantity: 3, unit_price: "0.10"}]
+  total: "0.30"
+- id: several-items
+  items: [{sku: ABC-1, quantity: 2, unit_price: "12.50"}, {sku: XYZ-9, quantity: 1, unit_price: "0.01"}]
+  total: "25.01"
+- id: max-quantity
+  items: [{sku: BULK-1, quantity: 100, unit_price: "99.99"}]
+  total: "9999.00"

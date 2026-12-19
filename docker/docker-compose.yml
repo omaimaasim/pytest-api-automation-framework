@@ -1,0 +1,12 @@
+services:
+  tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    env_file:
+      - path: ../.env
+        required: false
+    environment:
+      ENV: ${ENV:-local}
+    volumes:
+      - ../reports:/app/reports

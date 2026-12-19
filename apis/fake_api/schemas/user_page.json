@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UserPage",
+  "type": "object",
+  "required": ["items", "page", "size", "total"],
+  "additionalProperties": false,
+  "properties": {
+    "items": {"type": "array", "items": {"$ref": "#/$defs/user"}},
+    "page": {"type": "integer", "minimum": 1},
+    "size": {"type": "integer", "minimum": 1, "maximum": 100},
+    "total": {"type": "integer", "minimum": 0}
+  },
+  "$defs": {
+    "user": {
+      "type": "object",
+      "required": ["id", "name", "email", "role"],
+      "properties": {"id": {"type": "integer"}, "name": {"type": "string"}, "email": {"type": "string"}, "role": {"enum": ["user", "admin"]}}
+    }
+  }
+}

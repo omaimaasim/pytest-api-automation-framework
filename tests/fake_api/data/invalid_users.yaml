@@ -1,0 +1,17 @@
+# Invalid user payloads (boundary value analysis + equivalence partitions).
+# field: the field the error must point at.
+- {id: name-too-short,       payload: {name: "A", email: "ok@example.test"},                 field: name}
+- {id: name-too-long,        payload: {name: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", email: "ok@example.test"}, field: name}
+- {id: name-missing,         payload: {email: "ok@example.test"},                            field: name}
+- {id: name-null,            payload: {name: null, email: "ok@example.test"},                field: name}
+- {id: name-wrong-type,      payload: {name: 12345, email: "ok@example.test"},               field: name}
+- {id: email-missing,        payload: {name: "Valid Name"},                                  field: email}
+- {id: email-no-at,          payload: {name: "Valid Name", email: "not-an-email"},           field: email}
+- {id: email-no-tld,         payload: {name: "Valid Name", email: "a@b"},                    field: email}
+- {id: email-empty,          payload: {name: "Valid Name", email: ""},                       field: email}
+- {id: age-below-min,        payload: {name: "Valid Name", email: "ok@example.test", age: 17},  field: age}
+- {id: age-above-max,        payload: {name: "Valid Name", email: "ok@example.test", age: 121}, field: age}
+- {id: age-negative,         payload: {name: "Valid Name", email: "ok@example.test", age: -1},  field: age}
+- {id: age-wrong-type,       payload: {name: "Valid Name", email: "ok@example.test", age: "twenty"}, field: age}
+- {id: role-unknown,         payload: {name: "Valid Name", email: "ok@example.test", role: "root"},  field: role}
+- {id: unknown-field,        payload: {name: "Valid Name", email: "ok@example.test", is_verified: true}, field: is_verified}

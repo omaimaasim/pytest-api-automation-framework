@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "user.json",
+  "title": "User",
+  "type": "object",
+  "required": ["id", "name", "email", "age", "role", "created_at"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "minLength": 2, "maxLength": 50},
+    "email": {"type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,}$"},
+    "age": {"type": ["integer", "null"], "minimum": 18, "maximum": 120},
+    "role": {"enum": ["user", "admin"]},
+    "created_at": {"type": "string", "format": "date-time"}
+  }
+}

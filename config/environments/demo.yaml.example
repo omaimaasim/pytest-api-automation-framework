@@ -1,0 +1,14 @@
+# Template for Stage 2. Copy to demo.yaml when the demo APIs are onboarded (section 4A).
+# Never put secrets here: reference env vars, and set them in .env / GitHub Secrets.
+services:
+  example_service:
+    base_url: "${EXAMPLE_BASE_URL}"
+    timeout_s: 15
+    health_path: /health
+    response_time_sla_ms: 2000
+    max_retries: 2
+    backoff_s: 1
+    max_retry_after_s: 30
+    auth:
+      type: bearer            # none | api_key | basic | bearer | token_endpoint | oauth2_client_credentials | cookie_session | hmac
+      token: "${EXAMPLE_TOKEN}"

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Payment",
+  "type": "object",
+  "required": ["payment_id", "order_id", "amount", "currency", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "payment_id": {"type": "string", "pattern": "^pay_[0-9a-f]{12}$"},
+    "order_id": {"type": "integer"},
+    "amount": {"type": "string", "pattern": "^\\d+\\.\\d{2}$"},
+    "currency": {"enum": ["USD", "EUR", "PKR"]},
+    "status": {"const": "captured"}
+  }
+}
