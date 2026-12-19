@@ -43,22 +43,30 @@ jobs:
           ref: gh-pages
           path: gh-pages
 
+      - uses: actions/setup-java@v4
+        if: always()
+        with:
+          distribution: temurin
+          java-version: "21"
+
       - name: Build Allure report (with trend history)
         if: always()
-        uses: simple-elf/allure-report-action@v1.12
-        with:
-          allure_results: reports/allure-results
-          gh_pages: gh-pages
-          allure_history: allure-history
-          keep_reports: 30
+        env:
+          ALLURE_VERSION: 2.42.1
+        run: |
+          curl -sSL -o allure.tgz "https://github.com/allure-framework/allure2/releases/download/${ALLURE_VERSION}/allure-${ALLURE_VERSION}.tgz"
+          tar -xzf allure.tgz
+          # Keep trend history across runs: feed the previous report's history back in.
+          if [ -d gh-pages/history ]; then cp -r gh-pages/history reports/allure-results/history; fi
+          "allure-${ALLURE_VERSION}/bin/allure" generate reports/allure-results --clean -o site
 
       - name: Add the executive summary to the published site
         if: always()
         run: |
           if [ -f reports/executive-summary.html ]; then
-            mkdir -p allure-history/summary
-            cp reports/executive-summary.html allure-history/summary/index.html
-            cp reports/summary.json allure-history/summary/summary.json
+            mkdir -p site/summary
+            cp reports/executive-summary.html site/summary/index.html
+            cp reports/summary.json site/summary/summary.json
           fi
 
       - name: Publish to GitHub Pages
@@ -67,7 +75,7 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: allure-history
+          publish_dir: site
 
       - name: Upload raw reports
         if: always()
