@@ -20,6 +20,8 @@ Stage 1: the generic framework, proven against an in-repo fake API.
 - **Phase 6, delivery:** Dockerfile + compose (non-root), GitHub Actions CI (lint, types, gitleaks, pip-audit, unit + smoke with a 90% coverage gate) and nightly regression publishing the Allure report with history to GitHub Pages.
 - **Phase 7, docs:** README, ARCHITECTURE (layers, decisions, scenario playbook), CONTRIBUTING (API onboarding, test templates, PR checklist), this changelog.
 
+- **Executive summary report** for leads and managers: release verdict (READY / AT RISK / NOT READY / BLOCKED) from failure categories, headline numbers, quality by area, needs attention with the reason, known bugs, orphaned data, results per module, slowest tests. HTML (light and dark), Markdown (GitHub job summary) and JSON. Framework self-tests are reported apart from the API results. Published to GitHub Pages at `/summary/`.
+
 ### Fixed during development (found by the framework's own tests)
 - Non-transient transport errors (e.g. an illegal header value) were being retried. Now only timeouts, network errors and remote protocol errors are retried.
 - Multipart request bodies were rendered as "streamed" in curl output. They now show the content length.

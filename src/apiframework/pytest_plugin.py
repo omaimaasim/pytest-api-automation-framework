@@ -1,7 +1,7 @@
 """pytest plugin: wires config, clients, data, cleanup and reporting into fixtures.
 
-Registered through the ``pytest11`` entry point, so any project that installs the
-framework gets these fixtures:
+Loaded from ``tests/conftest.py`` (``pytest_plugins = ["apiframework.pytest_plugin"]``).
+It provides these fixtures:
 
 * ``run_settings``  run-level settings (env, seed, run id)
 * ``environment``   validated environment config
@@ -15,8 +15,10 @@ from __future__ import annotations
 import os
 import platform
 import random
+import time
 import uuid
 from collections.abc import Iterator
+from datetime import UTC, datetime
 from pathlib import Path
 
 import allure
@@ -32,9 +34,22 @@ from apiframework.data.cleanup import CleanupRegistry, OrphanLedger
 from apiframework.data.factory import DataContext
 from apiframework.reporting.categories import write_categories, write_environment
 from apiframework.reporting.health import check_service
+from apiframework.reporting.summary import (
+    PRODUCT_DEFECT,
+    SELF_TEST_MARKER,
+    TEST_DEFECT,
+    ResultRecord,
+    RunSummary,
+    classify,
+    short_message,
+    write_outputs,
+)
 
 _ORPHANS = pytest.StashKey[OrphanLedger]()
 _SETTINGS = pytest.StashKey[RunSettings]()
+_RESULTS = pytest.StashKey[dict[str, ResultRecord]]()
+_STARTED = pytest.StashKey[tuple[float, str]]()
+_IGNORED_KEYWORDS = {"pytestmark", "parametrize", "usefixtures", "filterwarnings", "tc"}
 
 
 def pytest_addoption(parser: pytest.Parser) -> None:
@@ -48,6 +63,11 @@ def pytest_addoption(parser: pytest.Parser) -> None:
         action="store_true",
         default=False,
         help="Do not run the pre-flight health check.",
+    )
+    group.addoption(
+        "--summary-dir",
+        default="reports",
+        help="Where to write the executive summary (HTML, Markdown, JSON). Empty to disable.",
     )
 
 
@@ -66,6 +86,8 @@ def pytest_configure(config: pytest.Config) -> None:
     settings = RunSettings()
     config.stash[_SETTINGS] = settings
     config.stash[_ORPHANS] = OrphanLedger()
+    config.stash[_RESULTS] = {}
+    config.stash[_STARTED] = (time.monotonic(), datetime.now(UTC).isoformat(timespec="seconds"))
     configure_logging(settings.log_level)
 
     alluredir = config.getoption("allure_report_dir", default=None)
@@ -105,12 +127,90 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
 def pytest_runtest_setup(item: pytest.Item) -> None:
     tc = item.get_closest_marker("tc")
     if tc is not None and tc.args:
+        item.user_properties.append(("tc_id", str(tc.args[0])))
         allure.dynamic.id(str(tc.args[0]))  # type: ignore[no-untyped-call]
         allure.dynamic.label("tc_id", str(tc.args[0]))  # type: ignore[no-untyped-call]
     quarantine = item.get_closest_marker("quarantine")
     if quarantine is not None:
         ticket = quarantine.args[0] if quarantine.args else quarantine.kwargs["ticket"]
         allure.dynamic.tag(f"quarantine:{ticket}")  # type: ignore[no-untyped-call]
+
+
+def _outcome(report: pytest.TestReport) -> str:
+    if report.when == "call":
+        if hasattr(report, "wasxfail"):
+            return "xfailed" if report.skipped else "xpassed"
+        if report.failed and "XPASS(strict)" in report.longreprtext:
+            return "xpassed"
+        return str(report.outcome)
+    if report.skipped:
+        return "xfailed" if hasattr(report, "wasxfail") else "skipped"
+    return "broken"  # a setup or teardown error
+
+
+def pytest_runtest_logreport(report: pytest.TestReport) -> None:
+    """Collect one record per test (runs in the controller, also under xdist)."""
+    config = _CONFIG.get("config")
+    if config is None or hasattr(config, "workerinput"):
+        return
+    results = config.stash[_RESULTS]
+    record = results.get(report.nodeid)
+    if record is None:
+        markers = sorted(
+            k for k, v in report.keywords.items() if v == 1 and k not in _IGNORED_KEYWORDS
+        )
+        tc_id = next((str(v) for k, v in report.user_properties if k == "tc_id"), None)
+        record = ResultRecord(report.nodeid, "passed", 0.0, markers, tc_id)
+        results[report.nodeid] = record
+    record.duration_s += report.duration
+    if report.when == "call" or report.outcome != "passed":
+        outcome = _outcome(report)
+        # A teardown error must not hide an earlier failure of the test itself.
+        if not (report.when == "teardown" and record.outcome in {"failed", "xpassed"}):
+            record.outcome = outcome
+            text = report.longreprtext
+            record.category = classify(outcome, report.when, text)
+            if record.category == PRODUCT_DEFECT and SELF_TEST_MARKER in record.markers:
+                record.category = TEST_DEFECT  # a framework self-test failed, not the API
+            if outcome in {"failed", "broken", "xpassed"}:
+                record.message = short_message(text)
+            elif outcome == "xfailed":
+                record.message = str(getattr(report, "wasxfail", "")).removeprefix("reason: ")
+
+
+_CONFIG: dict[str, pytest.Config] = {}
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_sessionstart(session: pytest.Session) -> None:
+    _CONFIG["config"] = session.config
+
+
+def pytest_sessionfinish(session: pytest.Session) -> None:
+    config = session.config
+    directory = config.getoption("summary_dir")
+    if hasattr(config, "workerinput") or not directory or _RESULTS not in config.stash:
+        return
+    settings = config.stash[_SETTINGS]
+    start, started_at = config.stash[_STARTED]
+    summary = RunSummary(
+        environment=settings.env,
+        run_id=settings.run_id,
+        faker_seed=settings.faker_seed,
+        started_at=started_at,
+        duration_s=time.monotonic() - start,
+        commit=os.environ.get("GITHUB_SHA"),
+        report_url=os.environ.get("REPORT_URL"),
+        tests=list(config.stash[_RESULTS].values()),
+        orphans=[f"{r.description}: {r.error}" for r in config.stash[_ORPHANS].items],
+    )
+    if not summary.tests:
+        return
+    paths = write_outputs(summary, Path(directory))
+    step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if step_summary:
+        with Path(step_summary).open("a", encoding="utf-8") as fh:
+            fh.write(paths["markdown"].read_text(encoding="utf-8"))
 
 
 def pytest_terminal_summary(
@@ -121,6 +221,9 @@ def pytest_terminal_summary(
         terminalreporter.section("orphaned test data (cleanup failed)", yellow=True)
         for record in orphans:
             terminalreporter.line(f"  - {record.description}: {record.error}")
+    directory = config.getoption("summary_dir")
+    if directory and config.stash.get(_RESULTS, None):
+        terminalreporter.line(f"executive summary: {Path(directory) / 'executive-summary.html'}")
 
 
 # ---------------------------------------------------------------------- fixtures

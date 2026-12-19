@@ -92,3 +92,63 @@ def test_failed_cleanup_is_reported_as_orphaned_data(project: pytest.Pytester) -
     result.stdout.fnmatch_lines(
         ["*orphaned test data*", "*user 7: RuntimeError: delete returned 500*"]
     )
+
+
+def test_executive_summary_classifies_every_outcome(project: pytest.Pytester) -> None:
+    project.makepyfile(
+        """
+        import json
+        import pytest
+
+        @pytest.fixture
+        def broken_fixture():
+            raise KeyError("fixture bug")
+
+        @pytest.mark.smoke
+        @pytest.mark.tc("T-1")
+        def test_passes():
+            pass
+
+        @pytest.mark.tc("T-2")
+        def test_product_defect():
+            assert 500 == 200, "expected 200 from GET /users"
+
+        def test_test_defect(broken_fixture):
+            pass
+
+        def test_environment_issue():
+            raise ConnectionError("httpx.ConnectError: connection refused")
+
+        @pytest.mark.xfail(strict=True, reason="BUG: JIRA-9 total ignores discount")
+        def test_known_bug():
+            assert False
+
+        @pytest.mark.skip(reason="not applicable")
+        def test_skipped():
+            pass
+        """
+    )
+    result = project.runpytest_subprocess(
+        "--env", "dead", "-p", "no:cacheprovider", "--summary-dir", "out"
+    )
+    result.assert_outcomes(passed=1, failed=2, errors=1, xfailed=1, skipped=1)
+
+    import json  # noqa: PLC0415
+
+    summary = json.loads((project.path / "out/summary.json").read_text(encoding="utf-8"))
+    by_name = {t["nodeid"].split("::")[-1]: t for t in summary["tests"]}
+    assert by_name["test_passes"]["tc_id"] == "T-1"
+    assert "smoke" in by_name["test_passes"]["markers"]
+    assert by_name["test_product_defect"]["category"] == "Product defect"
+    assert "expected 200" in by_name["test_product_defect"]["message"]
+    assert by_name["test_test_defect"]["outcome"] == "broken"
+    assert by_name["test_test_defect"]["category"] == "Test defect"
+    assert by_name["test_known_bug"]["outcome"] == "xfailed"
+    assert by_name["test_known_bug"]["message"] == "BUG: JIRA-9 total ignores discount"
+    assert by_name["test_skipped"]["outcome"] == "skipped"
+    assert by_name["test_environment_issue"]["category"] == "Environment issue"
+    assert summary["verdict"] == "BLOCKED"  # an environment issue outranks product defects
+    page = (project.path / "out/executive-summary.html").read_text(encoding="utf-8")
+    assert "BLOCKED" in page
+    assert "JIRA-9" in page
+    result.stdout.fnmatch_lines(["*executive summary: out*executive-summary.html*"])

@@ -106,6 +106,7 @@ ignore = [
 "tests/**" = ["S101", "S105", "S106", "PLR2004", "S311"]
 "tests/fake_api/app/**" = ["S105", "S106", "B008", "S311", "PLW0603"]
 "apis/**" = ["S105"]
+"src/apiframework/reporting/summary.py" = ["E501"]  # HTML template lines
 
 # ---------------------------------------------------------------- mypy
 [tool.mypy]

@@ -68,7 +68,7 @@ flowchart TD
 | Test data | `data/` | Seeded Faker (`FAKER_SEED` reproduces a run), unique `autotest_<run>_<worker>_…` names, JSON/YAML/CSV loaders, `CleanupRegistry` (reverse order, always runs, orphans reported). |
 | Assertions | `assertions/expect.py` | Fluent `expect(resp)` checks, JSON Schema 2020-12 validation listing every violation, pydantic model parsing, `soft_assertions()`. |
 | Utilities | `utils/`, `mocks/` | `wait_until` (polling with timeout, growing interval; the only allowed wait), file helpers, local `WebhookReceiver`. |
-| Reporting | `reporting/` | Allure attachments (masked), failure categories, environment info, pre-flight health check. |
+| Reporting | `reporting/` | Allure attachments (masked), failure categories, environment info, pre-flight health check, and the executive summary (`summary.py`: verdict, per-area quality, needs attention; HTML/Markdown/JSON). |
 | pytest plugin | `pytest_plugin.py` | Options (`--env`, `--faker-seed`), shared seed/run id across xdist workers, fixtures (`clients`, `data`, `cleanup`, `environment`), `tc`/`quarantine` markers, orphan summary. |
 
 ## Key decisions and trade-offs

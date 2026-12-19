@@ -1,15 +1,17 @@
 # API Automation Framework · Python + pytest
 
-[![CI](https://github.com/omaimaasim/Rest-API-Test-Automation/actions/workflows/ci.yml/badge.svg)](https://github.com/omaimaasim/Rest-API-Test-Automation/actions/workflows/ci.yml)
-[![Regression](https://github.com/omaimaasim/Rest-API-Test-Automation/actions/workflows/regression.yml/badge.svg)](https://github.com/omaimaasim/Rest-API-Test-Automation/actions/workflows/regression.yml)
-[![Allure report](https://img.shields.io/badge/Allure-live%20report-orange)](https://omaimaasim.github.io/Rest-API-Test-Automation/)
+[![CI](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/ci.yml)
+[![Regression](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/regression.yml/badge.svg)](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/regression.yml)
+[![Allure report](https://img.shields.io/badge/Allure-live%20report-orange)](https://omaimaasim.github.io/pytest-api-automation-framework/)
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![Coverage](https://img.shields.io/badge/framework%20coverage-%E2%89%A590%25-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 A production-grade, protocol-agnostic API test automation framework. It tests single endpoints in depth and runs **chained business workflows** across services, with enough coverage at the API layer that business rules do not need UI tests.
 
-**📊 Live test report:** https://omaimaasim.github.io/Rest-API-Test-Automation/ (published by CI after every run on `main` and every night)
+**📊 Live reports** (published by CI after every run on `main` and every night):
+- **Executive summary** (one page for leads and managers): https://omaimaasim.github.io/pytest-api-automation-framework/summary/
+- **Allure report** (every test, step, request and response): https://omaimaasim.github.io/pytest-api-automation-framework/
 
 ## Highlights
 
@@ -18,14 +20,14 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 - **Safe by design:** retries only for idempotent requests (and 429 with `Retry-After`), a timeout on every request, a pre-flight health check, secrets masked in logs and reports.
 - **Reliable data:** seeded Faker (one variable reproduces a run), unique per-run/per-worker names, cleanup that always runs and reports leftovers.
 - **Readable failures:** fluent `expect(resp)` assertions that include the request and body in the message, JSON Schema checks listing every violation, strict pydantic contracts.
-- **Reports:** Allure with masked curl + response for every call, failure categories (product bug / test bug / environment / config), trends; plus pytest-html and JUnit.
+- **Reports for every audience:** a one-page **executive summary** with a release verdict (READY / AT RISK / NOT READY / BLOCKED), quality per area, what needs attention and why, and known bugs; **Allure** with masked curl + response for every call, failure categories and trends; plus pytest-html, JUnit and a GitHub job summary.
 - **Quality gates:** ruff, mypy `--strict`, 90%+ coverage of the framework core, gitleaks, pip-audit, parallel runs with pytest-xdist.
 
 ## Results at a glance (Stage 1)
 
 | Suite | Tests | Result |
 |---|---|---|
-| Framework unit tests (no network) | 102 | ✅ all passing |
+| Framework unit tests (no network) | 122 | ✅ all passing |
 | Reference suite against the in-repo fake API | 117 | ✅ all passing, stable across repeated runs |
 | Framework core coverage | — | 97% (gate: 90%) |
 | Known product bugs (`xfail`) | 0 | — |
@@ -70,8 +72,8 @@ docker/               Dockerfile + compose (same run as CI)
 Requirements: [uv](https://docs.astral.sh/uv/) (installs Python 3.13 for you). Optional: Docker, Allure CLI.
 
 ```bash
-git clone https://github.com/omaimaasim/Rest-API-Test-Automation.git
-cd Rest-API-Test-Automation
+git clone https://github.com/omaimaasim/pytest-api-automation-framework.git
+cd pytest-api-automation-framework
 uv sync
 cp .env.example .env
 make test
@@ -97,6 +99,7 @@ Markers: `smoke`, `regression`, `negative`, `auth`, `security`, `contract`, `wor
 
 | Report | Where |
 |---|---|
+| **Executive summary**: verdict, pass rate, quality by area, needs attention, known bugs, slowest tests | `reports/executive-summary.html` after every run (also `summary.md`, `summary.json`); live at `/summary/` on GitHub Pages; shown on every CI run's summary page |
 | Allure (steps, masked curl + response per call, categories, trends) | `make report && make serve-report` locally; live on GitHub Pages from CI |
 | Single-file HTML | `reports/report.html` |
 | JUnit XML | `reports/junit.xml` |

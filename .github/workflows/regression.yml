@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 30
     env:
       ENV: ${{ inputs.env || 'local' }}
+      # Linked from the executive summary.
+      REPORT_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -49,6 +51,15 @@ jobs:
           gh_pages: gh-pages
           allure_history: allure-history
           keep_reports: 30
+
+      - name: Add the executive summary to the published site
+        if: always()
+        run: |
+          if [ -f reports/executive-summary.html ]; then
+            mkdir -p allure-history/summary
+            cp reports/executive-summary.html allure-history/summary/index.html
+            cp reports/summary.json allure-history/summary/summary.json
+          fi
 
       - name: Publish to GitHub Pages
         if: always()
