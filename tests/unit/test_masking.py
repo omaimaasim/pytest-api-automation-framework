@@ -1,4 +1,5 @@
 import httpx
+import pytest
 
 from apiframework.core.curl import to_curl
 from apiframework.core.masking import MASK, mask_data, mask_headers, mask_text, mask_url
@@ -46,3 +47,31 @@ def test_curl_masks_secrets_and_summarises_binary_and_multipart() -> None:
     assert "<binary body" in to_curl(binary)
     multipart = httpx.Request("POST", "https://x.test/f", files={"file": ("a.txt", b"hi")})
     assert "<multipart body" in to_curl(multipart)
+
+
+JWT = "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VybmFtZSI6ImVtaWx5cyJ9.c2lnbmF0dXJlLXZhbHVl"
+
+
+@pytest.mark.parametrize(
+    "key",
+    ["accessToken", "refreshToken", "Refresh-Token", "X_Auth_Token", "newPassword", "clientSecret"],
+)
+def test_secret_keys_are_masked_in_any_naming_style(key: str) -> None:
+    assert mask_data({key: "s3cret", "username": "emilys"}) == {key: MASK, "username": "emilys"}
+    assert "s3cret" not in mask_text(f'{{"{key}": "s3cret"}}')
+    assert "s3cret" not in mask_text(f"{key}=s3cret&grant=password")
+
+
+def test_ordinary_keys_that_mention_secret_words_are_kept() -> None:
+    data = {"tokenType": "Bearer", "expiresInMins": 30, "passwordPolicy": {"min": 8}}
+    assert mask_data(data) == {
+        "tokenType": "Bearer",
+        "expiresInMins": 30,
+        "passwordPolicy": {"min": 8},
+    }
+
+
+def test_jwts_are_masked_wherever_they_appear() -> None:
+    assert JWT not in mask_text(f'{{"data": {{"note": "token is {JWT}"}}}}')
+    assert JWT not in mask_text(f"curl -d 'x={JWT}' https://api.test")
+    assert mask_data([JWT]) == [MASK]

@@ -18,6 +18,7 @@ Stage 2: the DummyJSON Products and Auth API.
 - CI: DummyJSON smoke on every push; nightly regression runs both suites and publishes both executive summaries.
 
 ### Fixed
+- Secret masking matched only exact key names (`refresh_token`), so camelCase tokens (`accessToken`, `refreshToken`) reached the Allure report. Keys are now matched in any naming style and by suffix (`...Token`, `...Password`, `...Secret`), and JWTs are masked wherever they appear.
 - Shared clients kept DummyJSON's login cookie, which authenticated "anonymous" requests; the no-token checks now use a fresh client.
 - Values in `.env` were not visible to `${VAR}` references in the environment YAML. They are now loaded before the config (real environment variables still win).
 

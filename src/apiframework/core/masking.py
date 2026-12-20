@@ -38,15 +38,40 @@ SENSITIVE_KEYS: frozenset[str] = frozenset(
     }
 )
 
+# Any key ending in one of these is sensitive, whatever the naming style:
+# accessToken, refresh-token, X_Auth_Token, newPassword, clientSecret, ...
+SENSITIVE_SUFFIXES: tuple[str, ...] = (
+    "token",
+    "password",
+    "passwd",
+    "secret",
+    "apikey",
+    "signature",
+)
+
+_JWT_PATTERN = re.compile(r"\beyJ[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]+")
+
 _KV_PATTERN = re.compile(
-    r"(?P<key>" + "|".join(re.escape(k) for k in sorted(SENSITIVE_KEYS)) + r")"
+    r"(?P<key>[A-Za-z0-9_-]*(?:"
+    + "|".join(re.escape(k) for k in sorted(SENSITIVE_KEYS | set(SENSITIVE_SUFFIXES)))
+    + r"))"
     r"(?P<sep>\"?\s*[:=]\s*\"?)(?P<value>[^\"&,\s}]+)",
     re.IGNORECASE,
 )
 
 
+def _normalise(key: str) -> str:
+    return key.lower().replace("-", "").replace("_", "")
+
+
+_NORMALISED_KEYS = frozenset(_normalise(k) for k in SENSITIVE_KEYS)
+
+
 def is_sensitive(key: str) -> bool:
-    return key.lower() in SENSITIVE_KEYS
+    """True for known secret names in any style (``refresh_token``, ``refreshToken``,
+    ``Refresh-Token``) and for any key ending in a secret word (``newPassword``)."""
+    norm = _normalise(key)
+    return norm in _NORMALISED_KEYS or norm.endswith(SENSITIVE_SUFFIXES)
 
 
 def mask_headers(headers: Mapping[str, str]) -> dict[str, str]:
@@ -62,6 +87,8 @@ def mask_data(data: Any) -> Any:
         }
     if isinstance(data, list):
         return [mask_data(item) for item in data]
+    if isinstance(data, str):
+        return _JWT_PATTERN.sub(MASK, data)
     return data
 
 
@@ -71,7 +98,8 @@ def mask_text(text: str) -> str:
     try:
         parsed = json.loads(text)
     except (ValueError, TypeError):
-        return _KV_PATTERN.sub(lambda m: f"{m['key']}{m['sep']}{MASK}", text)
+        masked = _KV_PATTERN.sub(lambda m: f"{m['key']}{m['sep']}{MASK}", text)
+        return _JWT_PATTERN.sub(MASK, masked)
     return json.dumps(mask_data(parsed), ensure_ascii=False)
 
 
