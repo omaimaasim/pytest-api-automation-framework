@@ -4,8 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
-### Planned (Stage 2)
-- Onboard the public demo APIs (onboarding summary, service objects, schemas, full suite, published results).
+## [1.1.0] - 2026-12-20
+
+Stage 2: the DummyJSON Products and Auth API.
+
+### Added
+- Onboarding summary with observed behaviour and the owner's decisions; test plan with 51 test-case IDs and a coverage matrix.
+- `apis/dummyjson`: strict pydantic contracts, JSON schemas, service objects (public and `/auth` products, auth).
+- `tests/dummyjson`: 74 tests: pagination, select, sort, search, categories, date filter, errors, simulated writes, catalogue integrity and business rules, auth and token refresh, chained workflows, SLA, security headers. Results are compared with the full catalogue.
+- 8 product bugs found and tracked as strict `xfail` (listed in the README).
+- Framework: `requires_service` marker (a suite runs only in environments that define its service), `min_interval_s` request throttle for public APIs, configurable token field names and extra login fields, local `$ref` between schema files.
+- CI: DummyJSON smoke on every push; nightly regression runs both suites and publishes both executive summaries.
+
+### Fixed
+- Values in `.env` were not visible to `${VAR}` references in the environment YAML. They are now loaded before the config (real environment variables still win).
 
 ## [1.0.0] - 2026-12-20
 

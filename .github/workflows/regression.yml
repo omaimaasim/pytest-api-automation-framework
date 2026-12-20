@@ -3,11 +3,7 @@ name: Regression
 on:
   schedule:
     - cron: "0 2 * * *"   # nightly, 02:00 UTC
-  workflow_dispatch:
-    inputs:
-      env:
-        description: "Environment to run against"
-        default: local
+  workflow_dispatch:   # runs both suites: fake API (local) and DummyJSON
   workflow_call:
 
 permissions:
@@ -23,7 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      ENV: ${{ inputs.env || 'local' }}
       # Linked from the executive summary.
       REPORT_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
@@ -32,8 +27,17 @@ jobs:
         with:
           enable-cache: true
       - run: uv sync --frozen
-      - name: Run the full suite
-        run: uv run pytest -m "not quarantine" -n auto --cov --cov-report=xml --cov-fail-under=90
+      - name: Framework + fake API suite (coverage gate 90%)
+        env:
+          ENV: local
+        run: uv run pytest -m "not quarantine" -n auto --cov --cov-report=xml --cov-fail-under=90 --summary-dir reports/summary-fake-api
+
+      - name: DummyJSON suite (public API, 2 workers, throttled)
+        if: always()
+        env:
+          ENV: dummyjson
+          DUMMYJSON_PASSWORD: ${{ secrets.DUMMYJSON_PASSWORD }}
+        run: uv run pytest -m "dummyjson and not quarantine" -n 2 --summary-dir reports/summary-dummyjson
 
       - name: Load report history from gh-pages
         if: always()
@@ -63,11 +67,15 @@ jobs:
       - name: Add the executive summary to the published site
         if: always()
         run: |
-          if [ -f reports/executive-summary.html ]; then
-            mkdir -p site/summary
-            cp reports/executive-summary.html site/summary/index.html
-            cp reports/summary.json site/summary/summary.json
-          fi
+          # /summary/ = the API under test (DummyJSON); /summary/fake-api/ = the reference suite.
+          for pair in "summary-dummyjson:summary" "summary-fake-api:summary/fake-api"; do
+            src="reports/${pair%%:*}"; dest="site/${pair#*:}"
+            if [ -f "$src/executive-summary.html" ]; then
+              mkdir -p "$dest"
+              cp "$src/executive-summary.html" "$dest/index.html"
+              cp "$src/summary.json" "$dest/summary.json"
+            fi
+          done
 
       - name: Publish to GitHub Pages
         if: always()

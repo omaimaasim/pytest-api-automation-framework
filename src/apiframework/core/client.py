@@ -48,6 +48,7 @@ class HttpClient:
             max_retry_after_s=config.max_retry_after_s,
         )
         self._attach = attach_to_report
+        self._last_sent: float | None = None
         cert: str | tuple[str, str] | None = None
         if config.client_cert:  # mTLS
             cert = (
@@ -141,6 +142,7 @@ class HttpClient:
     ) -> ApiResponse:
         attempt = 0
         while True:
+            self._throttle()
             self._log_request(request, attempt)
             started = time.perf_counter()
             try:
@@ -185,6 +187,17 @@ class HttpClient:
             attempt += 1
 
     # ------------------------------------------------------------------ logging
+    def _throttle(self) -> None:
+        """Keep at least ``min_interval_s`` between two requests of this client."""
+        interval = self.config.min_interval_s
+        now = time.monotonic()
+        if interval and self._last_sent is not None:
+            wait = self._last_sent + interval - now
+            if wait > 0:
+                self.retry.sleep(wait)
+                now += wait
+        self._last_sent = now
+
     @staticmethod
     def _log_request(request: httpx.Request, attempt: int) -> None:
         log.info(

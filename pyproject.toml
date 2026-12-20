@@ -9,6 +9,7 @@ dependencies = [
     "httpx>=0.28",
     "pydantic>=2.10",
     "pydantic-settings>=2.7",
+    "python-dotenv>=1.0",
     "pyyaml>=6.0",
     "jsonschema>=4.23",
     "faker>=33.0",
@@ -70,6 +71,8 @@ markers = [
     "async_flow: 202-then-poll, webhook and eventual-consistency checks",
     "unit: tests of the framework itself (no network)",
     "fake_api: tests against the local fake API service",
+    "dummyjson: tests against the public DummyJSON API (ENV=dummyjson)",
+    "requires_service(name): run only when the selected environment defines this service",
     "quarantine(ticket): known-flaky test, must link a ticket; excluded from CI gates",
     "tc(id): traceable test-case ID from the scenario list",
 ]

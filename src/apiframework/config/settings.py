@@ -68,6 +68,9 @@ class ServiceConfig(BaseModel):
     max_retries: int = Field(default=2, ge=0, le=5)
     backoff_s: float = Field(default=0.5, ge=0)
     max_retry_after_s: float = Field(default=10.0, ge=0)
+    # Politeness throttle: minimum seconds between two requests from one client
+    # (per process). Use it for shared or public APIs with rate limits.
+    min_interval_s: float = Field(default=0.0, ge=0, le=60)
     client_cert: str | None = None
     client_key: str | None = None
     auth: AuthConfig = Field(default_factory=AuthConfig)
@@ -125,6 +128,18 @@ def interpolate(value: Any, environ: Mapping[str, str] | None = None) -> Any:
     if isinstance(value, list):
         return [interpolate(v, env) for v in value]
     return value
+
+
+def service_names(env: str, config_dir: Path) -> set[str] | None:
+    """Service names defined for ``env`` without resolving variables (``None`` if the
+    file is missing or unreadable). Used to select which test suites can run."""
+    path = config_dir / f"{env}.yaml"
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except (OSError, yaml.YAMLError):
+        return None
+    services = raw.get("services") if isinstance(raw, dict) else None
+    return set(services) if isinstance(services, dict) else None
 
 
 def load_environment(

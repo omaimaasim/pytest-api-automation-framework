@@ -121,3 +121,30 @@ def test_get_path_handles_lists_and_missing() -> None:
     assert get_path(data, "a.-1.b") == 2
     assert get_path(data, "a.5.b") is not None
     assert get_path(data, "") == data
+
+
+def test_schema_resolves_relative_refs_to_sibling_files(tmp_path: Path) -> None:
+    import json  # noqa: PLC0415
+
+    (tmp_path / "item.json").write_text(
+        json.dumps(
+            {"type": "object", "required": ["id"], "properties": {"id": {"type": "integer"}}}
+        )
+    )
+    (tmp_path / "page.json").write_text(
+        json.dumps(
+            {
+                "type": "object",
+                "properties": {"items": {"type": "array", "items": {"$ref": "item.json"}}},
+            }
+        )
+    )
+    expect(api_response(json={"items": [{"id": 1}]})).schema(tmp_path / "page.json")
+    with pytest.raises(AssertionError, match=r"at 'items.0.id'"):
+        expect(api_response(json={"items": [{"id": "x"}]})).schema(tmp_path / "page.json")
+
+
+def test_schema_refuses_remote_refs() -> None:
+    remote = {"$ref": "https://example.test/schema.json"}
+    with pytest.raises(Exception, match=r"Unresolvable: https://example\.test"):
+        expect(api_response(json={})).schema(remote)

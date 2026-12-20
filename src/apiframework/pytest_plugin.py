@@ -23,9 +23,15 @@ from pathlib import Path
 
 import allure
 import pytest
+from dotenv import load_dotenv
 
 from apiframework.auth.strategies import TokenCache
-from apiframework.config.settings import EnvironmentConfig, RunSettings, load_environment
+from apiframework.config.settings import (
+    EnvironmentConfig,
+    RunSettings,
+    load_environment,
+    service_names,
+)
 from apiframework.core.client import HttpClient
 from apiframework.core.errors import EnvironmentUnavailableError
 from apiframework.core.factory import ClientFactory
@@ -73,6 +79,9 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 
 @pytest.hookimpl(tryfirst=True)
 def pytest_configure(config: pytest.Config) -> None:
+    # Values from .env become environment variables (real ones win), so ${VAR}
+    # references in config/environments/*.yaml can use them.
+    load_dotenv(Path(".env"), override=False)
     # Fix env, seed and run id in the controller process *before* xdist workers start,
     # so every worker shares the same values and a run is reproducible as a whole.
     if config.getoption("env"):
@@ -114,7 +123,9 @@ def pytest_report_header(config: pytest.Config) -> list[str]:
     ]
 
 
+@pytest.hookimpl(trylast=True)
 def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item]) -> None:
+    _deselect_suites_for_other_environments(config, items)
     for item in items:
         marker = item.get_closest_marker("quarantine")
         if marker is not None and not (marker.args or marker.kwargs.get("ticket")):
@@ -122,6 +133,26 @@ def pytest_collection_modifyitems(config: pytest.Config, items: list[pytest.Item
                 f"{item.nodeid}: @pytest.mark.quarantine needs a ticket, e.g. "
                 '@pytest.mark.quarantine("JIRA-123")'
             )
+
+
+def _deselect_suites_for_other_environments(
+    config: pytest.Config, items: list[pytest.Item]
+) -> None:
+    """Tests marked ``requires_service("x")`` run only when the selected environment
+    defines service ``x`` (e.g. the DummyJSON suite only with ``ENV=dummyjson``)."""
+    settings = config.stash[_SETTINGS]
+    available = service_names(settings.env, settings.config_dir)
+    if available is None:
+        return  # unknown environment: let the environment fixture report it clearly
+    keep: list[pytest.Item] = []
+    drop: list[pytest.Item] = []
+    for item in items:
+        marker = item.get_closest_marker("requires_service")
+        needed = set(marker.args) if marker else set()
+        (keep if needed <= available else drop).append(item)
+    if drop:
+        config.hook.pytest_deselected(items=drop)
+        items[:] = keep
 
 
 def pytest_runtest_setup(item: pytest.Item) -> None:

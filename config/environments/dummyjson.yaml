@@ -10,6 +10,7 @@ services:
     max_retries: 2
     backoff_s: 1
     max_retry_after_s: 30
+    min_interval_s: 0.25   # at most ~4 requests per second per worker
     headers:
       Accept: application/json
     # Public endpoints (/products...) need no token.
@@ -21,7 +22,7 @@ services:
         type: token_endpoint
         token_url: /auth/login
         username: "${DUMMYJSON_USERNAME:-emilys}"
-        password: "${DUMMYJSON_PASSWORD}"
+        password: "${DUMMYJSON_PASSWORD:-}"   # empty: auth tests are skipped locally, fail in CI
         token_field: accessToken
         refresh_token_field: refreshToken
         extra_body:

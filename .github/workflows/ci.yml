@@ -56,6 +56,11 @@ jobs:
         run: uv run pytest -m unit -n auto --cov --cov-report=term --cov-report=xml --cov-fail-under=90 --summary-dir ""
       - name: Smoke suite
         run: uv run pytest -m "smoke and not quarantine" -n auto --alluredir=reports/allure-results-smoke
+      - name: DummyJSON smoke (public API, low request rate)
+        env:
+          ENV: dummyjson
+          DUMMYJSON_PASSWORD: ${{ secrets.DUMMYJSON_PASSWORD }}
+        run: uv run pytest -m "dummyjson and smoke and not quarantine" -n 2 --alluredir=reports/allure-results-dummyjson-smoke --summary-dir reports/summary-dummyjson-smoke
       - name: Upload reports
         if: always()
         uses: actions/upload-artifact@v4

@@ -115,3 +115,18 @@ def test_all_verbs_and_context_manager(make_client) -> None:
         "HEAD",
         "OPTIONS",
     ]
+
+
+def test_min_interval_throttles_consecutive_requests(make_client, sleeps: list[float]) -> None:
+    client = make_client(lambda r: httpx.Response(200), min_interval_s=30)
+    client.get("/a")
+    client.get("/b")
+    assert len(sleeps) == 1
+    assert 29 < sleeps[0] <= 30
+
+
+def test_no_throttle_by_default(make_client, sleeps: list[float]) -> None:
+    client = make_client(lambda r: httpx.Response(200))
+    client.get("/a")
+    client.get("/b")
+    assert sleeps == []

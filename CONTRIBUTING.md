@@ -56,6 +56,17 @@ services:
 
 Add every new variable to `.env.example` (with a fake value), and to GitHub Secrets for CI.
 
+Mark the suite with the service it needs, in `tests/<service>/conftest.py`, so it only runs where that service is configured:
+
+```python
+def pytest_collection_modifyitems(items):
+    for item in items:
+        if "tests/bank/" in item.nodeid:
+            item.add_marker(pytest.mark.requires_service("bank"))
+```
+
+For shared or public APIs, add `min_interval_s` to the service config to stay well below their rate limit.
+
 ### 2. Service object
 
 ```python

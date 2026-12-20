@@ -152,3 +152,43 @@ def test_executive_summary_classifies_every_outcome(project: pytest.Pytester) ->
     assert "BLOCKED" in page
     assert "JIRA-9" in page
     result.stdout.fnmatch_lines(["*executive summary: out*executive-summary.html*"])
+
+
+def test_suites_run_only_in_environments_that_define_their_service(
+    project: pytest.Pytester,
+) -> None:
+    project.makepyfile(
+        """
+        import pytest
+
+        @pytest.mark.requires_service("dead")
+        def test_dead_suite():
+            pass
+
+        @pytest.mark.requires_service("other")
+        def test_other_suite():
+            pass
+
+        def test_unmarked():
+            pass
+        """
+    )
+    result = project.runpytest_subprocess("--env", "dead", "-p", "no:cacheprovider")
+
+    result.assert_outcomes(passed=2, deselected=1)
+
+
+def test_values_from_dotenv_reach_config_interpolation(project: pytest.Pytester) -> None:
+    (project.path / "config/environments/secret.yaml").write_text(
+        'services:\n  svc:\n    base_url: "${SVC_URL}"\n', encoding="utf-8"
+    )
+    (project.path / ".env").write_text("SVC_URL=http://from-dotenv.test\n", encoding="utf-8")
+    project.makepyfile(
+        """
+        def test_reads_dotenv(environment):
+            assert environment.service("svc").base_url == "http://from-dotenv.test"
+        """
+    )
+    result = project.runpytest_subprocess("--env", "secret", "-p", "no:cacheprovider")
+
+    result.assert_outcomes(passed=1)

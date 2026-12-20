@@ -11,14 +11,15 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 
 | 📊 Live reports (updated by CI on every push to `main` and nightly) | |
 |---|---|
-| **[Executive summary](https://omaimaasim.github.io/pytest-api-automation-framework/summary/)** | one page for leads and managers: release verdict, quality by area, what needs attention |
+| **[Executive summary: DummyJSON](https://omaimaasim.github.io/pytest-api-automation-framework/summary/)** | one page for leads and managers: release verdict, quality by area, known bugs |
+| **[Executive summary: reference suite](https://omaimaasim.github.io/pytest-api-automation-framework/summary/fake-api/)** | the same view for the framework's in-repo fake API |
 | **[Allure report](https://omaimaasim.github.io/pytest-api-automation-framework/)** | for engineers: every test, step, request (as curl) and response, with trends |
 
 <p align="center">
   <img src="docs/images/executive-summary.png" alt="Executive summary report: READY verdict, 100% pass rate, quality by area" width="820">
 </p>
 
-**Contents:** [What it shows](#what-this-project-demonstrates) · [Highlights](#highlights) · [Results](#results-at-a-glance-stage-1) · [How a test looks](#how-a-test-looks) · [Architecture](#architecture) · [Quick start](#quick-start) · [Running tests](#running-tests) · [Reports](#reports) · [CI/CD](#cicd) · [Adding a new API](#adding-a-new-api)
+**Contents:** [What it shows](#what-this-project-demonstrates) · [Highlights](#highlights) · [Results](#results-at-a-glance) · [Bugs found](#known-product-bugs) · [How a test looks](#how-a-test-looks) · [Architecture](#architecture) · [Quick start](#quick-start) · [Running tests](#running-tests) · [Reports](#reports) · [CI/CD](#cicd) · [Adding a new API](#adding-a-new-api)
 
 ## What this project demonstrates
 
@@ -37,18 +38,18 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 - **Reports for every audience:** a one-page **executive summary** with a release verdict (READY / AT RISK / NOT READY / BLOCKED), quality per area, what needs attention and why, and known bugs; **Allure** with masked curl + response for every call, failure categories and trends; plus pytest-html, JUnit and a GitHub job summary.
 - **Quality gates:** ruff, mypy `--strict`, 90%+ coverage of the framework core, gitleaks, pip-audit, parallel runs with pytest-xdist.
 
-## Results at a glance (Stage 1)
+## Results at a glance
 
 | Suite | Tests | Result |
 |---|---|---|
-| Framework unit tests (no network) | 122 | ✅ all passing |
+| **DummyJSON Products + Auth API** (public, `ENV=dummyjson`) | 74 | ✅ 65 passing · 🐞 **8 product bugs found** (9 strict `xfail` tests) |
 | Reference suite against the in-repo fake API | 117 | ✅ all passing, stable across repeated runs |
+| Framework unit tests (no network) | 130 | ✅ all passing |
 | Framework core coverage | — | 95% (gate: 90%) |
-| Known product bugs (`xfail`) | 0 | — |
+
+**Stage 2, DummyJSON:** endpoints, input sources, dependency graph and the owner's decisions are in the [onboarding summary](docs/ONBOARDING_DUMMYJSON_PRODUCTS.md); scenarios and the coverage matrix are in the [test plan](docs/TEST_PLAN_DUMMYJSON.md). Every list, search, sort and filter result is checked against the full catalogue, not only for status 200, and business rules are checked over all 194 products.
 
 The reference suite covers positive, negative and boundary values, auth (401/403, token expiry, logout, API keys), IDOR/BOLA, privilege escalation, contract, business rules, chained workflows, idempotency, 202-then-poll, webhooks, file upload/download, GraphQL, retries/429, security headers, injection strings, i18n and response-time SLAs. See the [test plan and coverage matrix](docs/TEST_PLAN_FAKE_API.md).
-
-> **Stage 2** (in progress): onboarding public demo APIs with the [onboarding process](CONTRIBUTING.md#onboard-a-new-api). Their results will appear here and in the live report.
 
 ## How a test looks
 
@@ -107,9 +108,10 @@ Details, decisions and the playbook for each scenario (cross-service, third-part
 
 ```
 src/apiframework/     generic framework (config, core, auth, serializers, assertions, data, workflows, reporting)
-apis/<service>/       per-API service objects, models and JSON schemas
+apis/<service>/       per-API service objects, models and JSON schemas (fake_api, dummyjson)
 tests/unit/           tests of the framework itself
 tests/fake_api/       reference suite + the local fake API it runs against
+tests/dummyjson/      Stage 2 suite for the public DummyJSON API
 config/environments/  one YAML per environment
 docs/                 architecture, test plans, images
 docker/               Dockerfile + compose (same run as CI)
@@ -137,7 +139,8 @@ make test
 | Full regression (quarantine excluded, coverage gate) | `make regression` |
 | Framework unit tests only | `make unit` |
 | Filter by marker | `make test MARKERS="auth and not slow"` or `uv run pytest -m "workflow"` |
-| Another environment | `ENV=demo make test` or `uv run pytest --env demo` |
+| DummyJSON suite (public API) | `ENV=dummyjson uv run pytest -m dummyjson -n 2` (auth tests need `DUMMYJSON_PASSWORD` in `.env`) |
+| Another environment | `ENV=<name> make test` or `uv run pytest --env <name>` (each suite runs only where its service is configured) |
 | Reproduce a run's data | `FAKER_SEED=<seed shown in the run header> make test` |
 | In Docker, like CI | `make docker-test` |
 | Lint / types | `make lint typecheck` |
@@ -171,7 +174,18 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md#onboard-a-new-api). In short: an onboar
 
 ## Known product bugs
 
-None found yet. Each bug found in a tested API is listed here with its strict `xfail` test and ticket.
+Found in DummyJSON during Stage 2. Each one is a strict `xfail` test in [`tests/dummyjson/test_known_bugs.py`](tests/dummyjson/test_known_bugs.py): if DummyJSON fixes it, the test passes, strict mode turns the run red, and the bug is closed here.
+
+| ID | Severity | Bug | Expected |
+|---|---|---|---|
+| DJ-001 | Major | `POST /products/add` accepts an empty product (201) | 400, title required |
+| DJ-002 | Major | `POST /products/add` accepts a text price (201) | 400, price must be a number |
+| DJ-003 | Major | `PATCH /products/{id}` accepts a negative price (200) | 400, price must be > 0 |
+| DJ-008 | Major | `PUT`/`PATCH /products/{id}` return a partial product: 11 fields missing (sku, reviews, meta, dimensions, …) | the full product, as documented |
+| DJ-007 | Minor | Same stock level, different `availabilityStatus`: stock 7 is "In Stock" for products 58, 88, 136 but "Low Stock" for 15, 64, 189 | one consistent threshold |
+| DJ-004 | Minor | Wrong password returns 400 | 401 Unauthorized |
+| DJ-005 | Minor | Unknown category returns 200 with an empty list | 404 Not Found |
+| DJ-006 | Minor | Unknown `sortBy` field is silently ignored | 400 naming the field |
 
 ## Troubleshooting
 

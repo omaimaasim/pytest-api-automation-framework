@@ -14,9 +14,12 @@ from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from pathlib import Path
 from typing import Any, Self
+from urllib.parse import unquote, urlparse
 
 from jsonschema import Draft202012Validator
 from pydantic import BaseModel, ValidationError
+from referencing import Registry, Resource
+from referencing.jsonschema import DRAFT202012
 
 from apiframework.core.response import ApiResponse
 
@@ -28,6 +31,18 @@ def register_schema_dir(path: Path) -> None:
     """Directory searched for schema file names passed to ``.schema("x.json")``."""
     if path not in _SCHEMA_DIRS:
         _SCHEMA_DIRS.append(path)
+
+
+def _retrieve_local(uri: str) -> Resource[Any]:
+    """Resolve ``$ref`` to local schema files only (never over the network)."""
+    parsed = urlparse(uri)
+    if parsed.scheme != "file":
+        raise FileNotFoundError(f"Only local schema references are allowed, got {uri!r}")
+    contents = json.loads(Path(unquote(parsed.path)).read_text(encoding="utf-8"))
+    return Resource.from_contents(contents, default_specification=DRAFT202012)
+
+
+_REGISTRY: Registry[Any] = Registry(retrieve=_retrieve_local)  # type: ignore[call-arg]
 
 
 def load_schema(schema: str | Path | dict[str, Any]) -> dict[str, Any]:
@@ -42,6 +57,8 @@ def load_schema(schema: str | Path | dict[str, Any]) -> dict[str, Any]:
     for path in paths:
         if path.is_file():
             loaded: dict[str, Any] = json.loads(path.read_text(encoding="utf-8"))
+            # A file-based $id lets relative "$ref": "other.json" resolve next to this file.
+            loaded.setdefault("$id", path.resolve().as_uri())
             return loaded
     raise FileNotFoundError(f"Schema '{schema}' not found in {[str(d) for d in _SCHEMA_DIRS]}")
 
@@ -164,7 +181,7 @@ class ResponseExpectation:
     def schema(self, schema: str | Path | dict[str, Any]) -> Self:
         """Validate the JSON body against a JSON Schema (draft 2020-12). All violations
         are listed, not just the first."""
-        validator = Draft202012Validator(load_schema(schema))
+        validator = Draft202012Validator(load_schema(schema), registry=_REGISTRY)
         errors = sorted(validator.iter_errors(self.response.json()), key=lambda e: list(e.path))
         if errors:
             details = "\n".join(
