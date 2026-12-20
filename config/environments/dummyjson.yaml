@@ -1,0 +1,28 @@
+# DummyJSON (https://dummyjson.com): public demo API, Stage 2 target.
+# Add, update and delete are simulated by the server: nothing is stored.
+# Etiquette: low request rate, no load tests; the server allows 100 requests per window.
+services:
+  dummyjson:
+    base_url: "${DUMMYJSON_BASE_URL:-https://dummyjson.com}"
+    timeout_s: 15
+    health_path: /test
+    response_time_sla_ms: 1500
+    max_retries: 2
+    backoff_s: 1
+    max_retry_after_s: 30
+    headers:
+      Accept: application/json
+    # Public endpoints (/products...) need no token.
+    auth:
+      type: none
+    roles:
+      # Public demo user from https://dummyjson.com/users. Password only in .env / GitHub Secrets.
+      emily:
+        type: token_endpoint
+        token_url: /auth/login
+        username: "${DUMMYJSON_USERNAME:-emilys}"
+        password: "${DUMMYJSON_PASSWORD}"
+        token_field: accessToken
+        refresh_token_field: refreshToken
+        extra_body:
+          expiresInMins: 30

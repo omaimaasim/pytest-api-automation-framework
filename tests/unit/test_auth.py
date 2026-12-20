@@ -304,3 +304,44 @@ def test_factory_errors_and_custom_registration() -> None:
         build_auth(AuthConfig(type="bearer"), make_config(), TokenCache())
     register_auth("magic", lambda params, service, cache: NoAuth())
     assert isinstance(build_auth(AuthConfig(type="magic"), make_config(), TokenCache()), NoAuth)
+
+
+def test_token_endpoint_supports_custom_field_names_and_extra_login_fields() -> None:
+    """APIs such as DummyJSON return ``accessToken``/``refreshToken`` (camelCase) and
+    accept extra login fields such as ``expiresInMins``."""
+    token = _jwt(exp=9_999_999_999)
+    seen: dict[str, object] = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/auth/login":
+            seen["body"] = json.loads(request.content)
+            return httpx.Response(200, json={"accessToken": token, "refreshToken": "r-1"})
+        ok = request.headers.get("Authorization") == f"Bearer {token}"
+        return httpx.Response(200 if ok else 401)
+
+    cache = TokenCache()
+    auth = TokenEndpointAuth(
+        BASE_URL,
+        "/auth/login",
+        "emily",
+        "pw",
+        cache,
+        token_field="accessToken",
+        refresh_token_field="refreshToken",
+        extra_body={"expiresInMins": 30},
+    )
+    assert _client(handler, auth).get("/auth/products/1").status_code == 200
+    assert seen["body"] == {"expiresInMins": 30, "username": "emily", "password": "pw"}
+    cached = cache.get("login:/auth/login:emily")
+    assert cached is not None
+    assert cached.refresh_token == "r-1"
+    assert cached.expires_at == 9_999_999_999.0  # no expires_in: taken from the JWT
+
+
+def test_token_endpoint_names_the_missing_custom_field() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, json={"access_token": "x"})
+
+    auth = TokenEndpointAuth(BASE_URL, "/login", "u", "p", TokenCache(), token_field="accessToken")
+    with pytest.raises(AuthError, match="no 'accessToken'"):
+        _client(handler, auth).get("/r")

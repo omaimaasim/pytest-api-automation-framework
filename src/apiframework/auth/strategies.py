@@ -141,7 +141,11 @@ class _TokenFetchingAuth(httpx.Auth):
         cache_key: str,
         header: str = "Authorization",
         scheme: str = "Bearer",
+        token_field: str = "access_token",  # noqa: S107 - a field name, not a secret
+        refresh_token_field: str = "refresh_token",  # noqa: S107
     ) -> None:
+        self._token_field = token_field
+        self._refresh_token_field = refresh_token_field
         self._token_url = (
             token_url
             if token_url.startswith("http")
@@ -158,10 +162,10 @@ class _TokenFetchingAuth(httpx.Auth):
     def token_from_response(self, response: httpx.Response) -> CachedToken:
         try:
             data = response.json()
-            token = str(data["access_token"])
+            token = str(data[self._token_field])
         except (ValueError, KeyError, TypeError) as exc:
             raise AuthError(
-                f"Token response has no 'access_token': HTTP {response.status_code}"
+                f"Token response has no '{self._token_field}': HTTP {response.status_code}"
             ) from exc
         expires_in = data.get("expires_in")
         expires_at = (
@@ -169,7 +173,7 @@ class _TokenFetchingAuth(httpx.Auth):
             if isinstance(expires_in, int | float)
             else jwt_expiry(token)
         )
-        refresh = data.get("refresh_token")
+        refresh = data.get(self._refresh_token_field)
         return CachedToken(token, expires_at, str(refresh) if refresh else None)
 
     def auth_flow(self, request: httpx.Request) -> Generator[httpx.Request, httpx.Response]:
@@ -216,12 +220,14 @@ class TokenEndpointAuth(_TokenFetchingAuth):
         cache: TokenCache,
         username_field: str = "username",
         password_field: str = "password",  # noqa: S107 - a field name, not a secret
+        extra_body: dict[str, Any] | None = None,
         **kwargs: Any,
     ) -> None:
         super().__init__(
             base_url, token_url, cache, cache_key=f"login:{token_url}:{username}", **kwargs
         )
-        self._payload = {username_field: username, password_field: password}
+        # extra_body: additional login fields, e.g. a token lifetime ({"expiresInMins": 30}).
+        self._payload = {**(extra_body or {}), username_field: username, password_field: password}
 
     def build_token_request(self, refresh_token: str | None) -> httpx.Request:
         return httpx.Request("POST", self._token_url, json=self._payload)
