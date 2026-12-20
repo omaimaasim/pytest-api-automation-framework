@@ -1,0 +1,3 @@
+# Fake JWT used as a test example in an earlier version of tests/unit/test_masking.py
+# (payload {"username":"emilys"}, signature "signature-value"). Not a real token.
+c12217ea30559a019e1dac1e243a2e7735e7e323:tests/unit/test_masking.py:jwt:52
