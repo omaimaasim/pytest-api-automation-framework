@@ -46,7 +46,7 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 |---|---|---|
 | **DummyJSON Products + Auth API** (public, `ENV=dummyjson`) | 74 | ✅ 65 passing · 🐞 **8 product bugs found** (9 strict `xfail` tests) |
 | Reference suite against the in-repo fake API | 117 | ✅ all passing, stable across repeated runs |
-| Framework unit tests (no network) | 131 | ✅ all passing |
+| Framework unit tests (no network) | 139 | ✅ all passing |
 | Framework core coverage | — | 95% (gate: 90%) |
 
 **Stage 2, DummyJSON:** endpoints, input sources, dependency graph and the owner's decisions are in the [onboarding summary](docs/ONBOARDING_DUMMYJSON_PRODUCTS.md); scenarios and the coverage matrix are in the [test plan](docs/TEST_PLAN_DUMMYJSON.md). Every list, search, sort and filter result is checked against the full catalogue, not only for status 200, and business rules are checked over all 194 products.
