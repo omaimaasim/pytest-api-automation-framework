@@ -1,6 +1,6 @@
 # Onboarding summary: DummyJSON Products API (Stage 2)
 
-Status: **draft, waiting for answers to the open questions** before tests are written.
+Status: **confirmed 2026-12-20**: answers below; tests in `tests/dummyjson/`.
 
 - Source: https://dummyjson.com/docs/products, /docs, /docs/auth (read 2026-12-20)
 - Base URL: `https://dummyjson.com`, public demo API, no account needed for `/products`
@@ -82,11 +82,13 @@ Workflows to chain: browse (category list → category → product → consisten
 - **Performance:** response time SLA per endpoint; `delay` used to prove the timeout handling.
 - **Etiquette:** at most a few requests per second, no load tests, stay well under 100 requests per window, one retry on 429 honouring the reset header.
 
-## Open questions
+## Decisions (answered by the owner, 2026-12-20)
 
-1. **Login user:** may the tests use the public demo user from https://dummyjson.com/users (e.g. `emilys`)? You would put the username and password in `.env` and in GitHub Secrets yourself; I never put them in code.
-2. **Validation on writes:** the API accepts an empty product, a text price and a negative price (all 201/200). Should these be reported as **bugs** (strict `xfail`, listed in the README), or treated as accepted behaviour of a demo API and documented only?
-3. **Status codes:** a wrong password gives 400 (not 401), an unknown category gives 200 with an empty list (not 404), and an unknown `sortBy` is silently ignored. Bugs, or accepted?
-4. **Business rules:** is there anything to check beyond the docs, for example a price must be above 0, `discountPercentage` between 0 and 100, `stock` 0 means "Out of Stock"? If you have no extra rules, I will use these common-sense ones and label them as assumptions.
-5. **Response-time SLA:** 1500 ms per request OK?
-6. **Scope:** products + auth only, or also other DummyJSON resources (carts, users) for cross-resource workflows?
+| # | Question | Decision |
+|---|---|---|
+| 1 | Login user | public demo user `emilys`; password only in `.env` and the `DUMMYJSON_PASSWORD` GitHub secret |
+| 2 | No validation on add/update (empty product, text price, negative price) | **bugs**: strict `xfail` tests, listed in the README and the executive summary |
+| 3 | Wrong password → 400, unknown category → 200 empty, unknown `sortBy` ignored | **bugs**: same treatment |
+| 4 | Business rules | common-sense rules, labelled as assumptions: price > 0, discountPercentage 0–100, rating 0–5, stock ≥ 0, `availabilityStatus` consistent with stock, every product's category exists |
+| 5 | Response-time SLA | 1500 ms per request |
+| 6 | Scope | products + auth (login, me, refresh, `/auth/products`) |
