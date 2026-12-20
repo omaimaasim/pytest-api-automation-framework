@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:37125/rate-limited?key=autotest_7c0c5af9_gw1_r_20
+WARNING  apiframework.http:client.py:178 GET /rate-limited -> 429; retrying in 1.00s
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:37125/rate-limited?key=autotest_7c0c5af9_gw1_r_20 (retry 1)
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:37125/rate-limited?key=autotest_7c0c5af9_gw1_r_20 -> 200 in 4 ms (attempts: 2)

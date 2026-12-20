@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/orders
+WARNING  apiframework.http:client.py:178 POST /orders -> 429; retrying in 1.00s
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/orders (retry 1)
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/orders -> 201 in 0 ms (attempts: 2)

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test run summary · READY</title><style>
+.viz-root{color-scheme:light;--surface-0:#f6f6f4;--surface-1:#ffffff;--border:#e3e3e0;
+--text-primary:#191919;--text-secondary:#666666;--good:#0aac23;--warning:#fbb315;
+--serious:#f18a59;--critical:#dc3c3d;--good-text:#006c10;--critical-text:#b3261e;--neutral:#c9c9c6;
+--accent:#257de0}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-0:#111111;--surface-1:#191919;--border:#2e2e2e;--text-primary:#efefef;--text-secondary:#9c9c9c;
+--good-text:#4cd964;--critical-text:#ff8a80;--neutral:#4a4a4a;--accent:#338ced}}
+*{box-sizing:border-box}body{margin:0}
+.viz-root{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+background:var(--surface-0);color:var(--text-primary);min-height:100vh;padding:32px 20px}
+.page{max-width:1080px;margin:0 auto}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:0 0 12px}
+.muted{color:var(--text-secondary)}.small{font-size:13px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-top:16px}
+.header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.verdict{display:flex;gap:16px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:20px;padding:8px 16px;
+border-radius:10px;border:2px solid currentColor;white-space:nowrap}
+.badge .dot{width:12px;height:12px;border-radius:50%;background:currentColor}
+.role-good{color:var(--good-text)}.role-critical{color:var(--critical-text)}
+.role-warning,.role-serious{color:var(--text-primary)}
+.role-warning .dot{background:var(--warning)}.role-serious .dot{background:var(--serious)}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+@media (max-width:980px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.tile .label{font-size:13px;color:var(--text-secondary)}.tile .value{font-size:26px;font-weight:700;line-height:1.25;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tile .sub{font-size:12px;color:var(--text-secondary)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--text-secondary);font-size:12px;text-transform:uppercase;
+letter-spacing:.04em;padding:8px 10px;border-bottom:1px solid var(--border)}
+td{padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:middle}
+tr:last-child td{border-bottom:none}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.bar{display:flex;gap:2px;height:10px;min-width:90px;border-radius:4px;overflow:hidden;background:transparent}
+.bar span{display:block;height:100%}.bar .p{background:var(--good)}.bar .f{background:var(--critical)}
+.bar .o{background:var(--neutral)}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--text-secondary);margin:-4px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;
+border:1px solid var(--border);white-space:nowrap}
+.pill::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;
+vertical-align:0}
+.cat-product::before{background:var(--critical)}.cat-env::before{background:var(--serious)}
+.cat-config::before,.cat-test::before{background:var(--warning)}.cat-bug::before{background:var(--neutral)}
+code{white-space:nowrap;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface-0);padding:1px 5px;
+border-radius:4px}
+.ok{color:var(--good-text);font-weight:600}
+a{color:var(--accent)}
+.card{overflow-x:auto}
+</style></head>
+<body><div class="viz-root"><div class="page">
+<div class="header"><div><h1>API test run: executive summary</h1>
+<div class="muted small">Environment <code>dummyjson</code> · 2026-12-20 09:26 UTC · run <code>1a60743d</code>
+· data seed <code>983457</code> · commit <code>b5bc307</code>
+· 74 tests in 12.6s</div></div><div class="small"><a href='https://omaimaasim.github.io/pytest-api-automation-framework/'>Open the full Allure report →</a></div></div>
+
+<div class="card verdict"><span class="badge role-good"><span class="dot"></span>READY</span>
+<div><strong>Release verdict.</strong> All executed checks passed. No new product defects.</div></div>
+
+<div class="tiles" style="margin-top:16px"><div class="tile"><div class="label">Pass rate</div><div class="value">100.0%</div><div class="sub">65 of 65 executed</div></div><div class="tile"><div class="label">Product defects</div><div class="value">0</div><div class="sub">assertions that failed</div></div><div class="tile"><div class="label">Test / env issues</div><div class="value">0</div><div class="sub">could not run correctly</div></div><div class="tile"><div class="label">Known bugs</div><div class="value">9</div><div class="sub">tracked, expected to fail</div></div><div class="tile"><div class="label">Test cases covered</div><div class="value">51</div><div class="sub">traceable test-case IDs</div></div></div>
+
+<div class="card"><h2>Quality by area</h2><div class='legend'><span><i style='background:var(--good)'></i>Passed</span><span><i style='background:var(--critical)'></i>Problems</span><span><i style='background:var(--neutral)'></i>Skipped / known bugs</span></div>
+<table><thead><tr><th>Area</th><th class="num">Tests</th><th class="num">Passed</th><th class="num">Problems</th>
+<th class="num">Pass rate</th><th>Distribution</th></tr></thead><tbody><tr><td><strong>Smoke</strong><div class='muted small'>critical paths work</div></td><td class='num'>6</td><td class='num'>6</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Smoke: 6 passed, 0 problems"><span class="p" style="flex:6" title="Smoke: 6 passed"></span></div></td></tr><tr><td><strong>Auth &amp; access control</strong><div class='muted small'>401/403, tokens, roles, IDOR</div></td><td class='num'>9</td><td class='num'>8</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Auth &amp; access control: 8 passed, 0 problems"><span class="p" style="flex:8" title="Auth &amp; access control: 8 passed"></span><span class="o" style="flex:1" title="Auth &amp; access control: 1 skipped / known bugs"></span></div></td></tr><tr><td><strong>Security</strong><div class='muted small'>OWASP-style checks</div></td><td class='num'>4</td><td class='num'>4</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Security: 4 passed, 0 problems"><span class="p" style="flex:4" title="Security: 4 passed"></span></div></td></tr><tr><td><strong>Contract</strong><div class='muted small'>response shapes match schemas</div></td><td class='num'>5</td><td class='num'>5</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Contract: 5 passed, 0 problems"><span class="p" style="flex:5" title="Contract: 5 passed"></span></div></td></tr><tr><td><strong>Business workflows</strong><div class='muted small'>chained, multi-step flows</div></td><td class='num'>3</td><td class='num'>3</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Business workflows: 3 passed, 0 problems"><span class="p" style="flex:3" title="Business workflows: 3 passed"></span></div></td></tr><tr><td><strong>Negative &amp; boundaries</strong><div class='muted small'>invalid input is rejected correctly</div></td><td class='num'>26</td><td class='num'>17</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Negative &amp; boundaries: 17 passed, 0 problems"><span class="p" style="flex:17" title="Negative &amp; boundaries: 17 passed"></span><span class="o" style="flex:9" title="Negative &amp; boundaries: 9 skipped / known bugs"></span></div></td></tr><tr><td><strong>Performance SLA</strong><div class='muted small'>response-time thresholds</div></td><td class='num'>5</td><td class='num'>5</td><td class='num'>0</td><td class='num'>100%</td><td><div class="bar" role="img" aria-label="Performance SLA: 5 passed, 0 problems"><span class="p" style="flex:5" title="Performance SLA: 5 passed"></span></div></td></tr></tbody></table>
+<p class="muted small">A test can belong to more than one area (for example a smoke test that is also an auth test).</p></div>
+
+<div class="card"><h2>Needs attention</h2><p class='ok'>✔ Nothing needs attention: no failures in this run.</p></div>
+<div class="card"><h2>Known product bugs</h2><table><thead><tr><th>ID</th><th>Test</th><th>Bug</th></tr></thead><tbody><tr><td><code>DJ-BUG-001</code></td><td>Add rejects a product without a title</td><td class='small'>BUG: DJ-001 POST /products/add accepts an empty product (201)</td></tr><tr><td><code>DJ-BUG-002</code></td><td>Add rejects a non numeric price</td><td class='small'>BUG: DJ-002 POST /products/add accepts a text price (201)</td></tr><tr><td><code>DJ-BUG-003</code></td><td>Update rejects a negative price</td><td class='small'>BUG: DJ-003 PATCH /products/{id} accepts a negative price (200)</td></tr><tr><td><code>DJ-BUG-006</code></td><td>Unknown sort field returns 400</td><td class='small'>BUG: DJ-006 unknown sortBy field is silently ignored (200)</td></tr><tr><td><code>DJ-BUG-004</code></td><td>Login with a wrong password returns 401</td><td class='small'>BUG: DJ-004 wrong password returns 400 instead of 401</td></tr><tr><td><code>DJ-BUG-007</code></td><td>Same stock level always has the same availability status</td><td class='small'>BUG: DJ-007 products with the same stock get different availabilityStatus (stock 7: &#x27;In Stock&#x27; for some, &#x27;Low Stock&#x27; for others)</td></tr><tr><td><code>DJ-BUG-008</code></td><td>Update returns the full product [put]</td><td class='small'>BUG: DJ-008 PUT/PATCH /products/{id} return a partial product: 11 fields (sku, reviews, meta, dimensions, ...) are missing, but the docs promise the full product</td></tr><tr><td><code>DJ-BUG-005</code></td><td>Unknown category returns 404</td><td class='small'>BUG: DJ-005 unknown category returns 200 with an empty list</td></tr><tr><td><code>DJ-BUG-008</code></td><td>Update returns the full product [patch]</td><td class='small'>BUG: DJ-008 PUT/PATCH /products/{id} return a partial product: 11 fields (sku, reviews, meta, dimensions, ...) are missing, but the docs promise the full product</td></tr></tbody></table></div>
+
+<div class="card"><h2>Results by test module</h2><div class='legend'><span><i style='background:var(--good)'></i>Passed</span><span><i style='background:var(--critical)'></i>Problems</span><span><i style='background:var(--neutral)'></i>Skipped / known bugs</span></div><table><thead><tr><th>Module</th><th class="num">Tests</th>
+<th class="num">Passed</th><th class="num">Problems</th><th>Distribution</th></tr></thead><tbody><tr><td><code>dummyjson/test_auth_and_workflows</code></td><td class='num'>16</td><td class='num'>16</td><td class='num'>0</td><td><div class="bar" role="img" aria-label="dummyjson/test_auth_and_workflows: 16 passed, 0 problems"><span class="p" style="flex:16" title="dummyjson/test_auth_and_workflows: 16 passed"></span></div></td></tr><tr><td><code>dummyjson/test_data_integrity</code></td><td class='num'>10</td><td class='num'>10</td><td class='num'>0</td><td><div class="bar" role="img" aria-label="dummyjson/test_data_integrity: 10 passed, 0 problems"><span class="p" style="flex:10" title="dummyjson/test_data_integrity: 10 passed"></span></div></td></tr><tr><td><code>dummyjson/test_known_bugs</code></td><td class='num'>9</td><td class='num'>0</td><td class='num'>0</td><td><div class="bar" role="img" aria-label="dummyjson/test_known_bugs: 0 passed, 0 problems"><span class="o" style="flex:9" title="dummyjson/test_known_bugs: 9 skipped / known bugs"></span></div></td></tr><tr><td><code>dummyjson/test_products_negative_and_writes</code></td><td class='num'>19</td><td class='num'>19</td><td class='num'>0</td><td><div class="bar" role="img" aria-label="dummyjson/test_products_negative_and_writes: 19 passed, 0 problems"><span class="p" style="flex:19" title="dummyjson/test_products_negative_and_writes: 19 passed"></span></div></td></tr><tr><td><code>dummyjson/test_products_read</code></td><td class='num'>20</td><td class='num'>20</td><td class='num'>0</td><td><div class="bar" role="img" aria-label="dummyjson/test_products_read: 20 passed, 0 problems"><span class="p" style="flex:20" title="dummyjson/test_products_read: 20 passed"></span></div></td></tr></tbody></table></div>
+<div class="card"><h2>Slowest tests</h2><p class="muted small" style="margin-top:-6px">Where run time goes; candidates for optimisation.</p>
+<table><thead><tr><th>Test</th><th class="num">Time</th></tr></thead><tbody><tr><td>Delay parameter slows the response as documented<div class='muted small'>dummyjson/test_auth_and_workflows</div></td><td class='num'>1.25s</td></tr><tr><td>Simulated writes leave the catalogue unchanged<div class='muted small'>dummyjson/test_products_negative_and_writes</div></td><td class='num'>1.25s</td></tr><tr><td>Protected product with a token equals the public product<div class='muted small'>dummyjson/test_auth_and_workflows</div></td><td class='num'>1.03s</td></tr><tr><td>Session workflow login use refresh and use again<div class='muted small'>dummyjson/test_auth_and_workflows</div></td><td class='num'>0.99s</td></tr><tr><td>Login returns the user and a token pair<div class='muted small'>dummyjson/test_auth_and_workflows</div></td><td class='num'>0.97s</td></tr></tbody></table></div>
+
+<p class="muted small" style="margin-top:16px">How to read this: <strong>Product defect</strong> = the API did not
+behave as required. <strong>Test defect</strong> = the test code failed. <strong>Environment issue</strong> = the service
+or network was unavailable. <strong>Configuration / credentials</strong> = a missing setting or expired token. Generated
+2026-12-20 09:27 UTC.</p>
+</div></div></body></html>

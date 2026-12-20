@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/27
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 9542a0b6a33e4b058c3a1bb788620c89
+
+{
+  "id": 27,
+  "name": "Joshua Reeves",
+  "email": "autotest_7c0c5af9_gw3_user_18@example.test",
+  "age": 30,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:44.186107+00:00"
+}

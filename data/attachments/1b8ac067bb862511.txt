@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/default
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/default -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/override
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/override -> 200 in 0 ms (attempts: 1)

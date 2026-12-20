@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/17
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: b15dcb52f995410fbe45ab1b58838dc8
+
+{
+  "id": 17,
+  "name": "Wendy Russell",
+  "email": "autotest_7c0c5af9_gw3_user_10@example.test",
+  "age": 27,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:43.943405+00:00"
+}

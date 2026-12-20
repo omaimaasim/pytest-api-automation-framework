@@ -1,0 +1,12 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:46471/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:46471/users -> 201 in 11 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:46471/reports
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:46471/reports -> 202 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51 -> 200 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51 -> 200 in 7 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:46471/reports/919a83dc8fbf6f51 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:46471/users/1
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:46471/users/1 -> 204 in 9 ms (attempts: 1)

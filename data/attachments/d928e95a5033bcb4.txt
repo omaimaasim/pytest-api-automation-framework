@@ -1,0 +1,6 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:35527/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:35527/users -> 400 in 2 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:35527/users/not-a-number
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:35527/users/not-a-number -> 422 in 2 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:35527/users/999999
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:35527/users/999999 -> 404 in 3 ms (attempts: 1)

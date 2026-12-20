@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/orders
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/orders -> 503 in 0 ms (attempts: 1)

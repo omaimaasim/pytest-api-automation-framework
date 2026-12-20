@@ -1,0 +1,6 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:35527/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:35527/users -> 201 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:35527/orders
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:35527/orders -> 422 in 3 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:35527/users/25
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:35527/users/25 -> 204 in 3 ms (attempts: 1)

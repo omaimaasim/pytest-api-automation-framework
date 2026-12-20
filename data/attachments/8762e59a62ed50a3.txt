@@ -1,0 +1,6 @@
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/graphql
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/graphql -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/graphql
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/graphql -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/graphql
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/graphql -> 200 in 0 ms (attempts: 1)

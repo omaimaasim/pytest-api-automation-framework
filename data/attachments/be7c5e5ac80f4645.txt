@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> POST https://dummyjson.com/auth/login
+INFO     apiframework.http:client.py:213 <- POST https://dummyjson.com/auth/login -> 200 in 128 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/auth/me
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/auth/me -> 200 in 129 ms (attempts: 1)

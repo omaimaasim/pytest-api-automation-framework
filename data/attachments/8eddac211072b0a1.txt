@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/a
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/a -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/b
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/b -> 200 in 0 ms (attempts: 1)

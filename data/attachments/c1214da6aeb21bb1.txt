@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/23
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4bf5dab0ac844f01acffdac7c53a91dc
+
+{
+  "id": 23,
+  "name": "Jason Fuller",
+  "email": "autotest_7c0c5af9_gw3_user_14@example.test",
+  "age": 88,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:44.078914+00:00"
+}

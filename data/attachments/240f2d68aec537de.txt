@@ -1,0 +1,6 @@
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/xml
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/xml -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/raw
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/raw -> 200 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/upload
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/upload -> 200 in 0 ms (attempts: 1)

@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 166
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 660251e8a3ef41039535aadd1750f353
+
+{
+  "id": 3,
+  "name": "طاهر المرازيق",
+  "email": "autotest_7c0c5af9_gw2_user_3@example.test",
+  "age": 71,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:43.860955+00:00"
+}

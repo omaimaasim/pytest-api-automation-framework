@@ -1,0 +1,56 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:27:00 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"139-ELNxsMFjXOe3ZPo3AJr1HNXGZvU"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 87
+x-ratelimit-reset: 1797758824
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=S5q5j3ohWdGRHEIgeT7sq7EX7RXjq7Hn15Bvy9D%2BBwOm59nMbIZQAeu6pjTnG%2F22sKyKZ3HQpPIZIe1TOqUa8llBvI%2BW37ERSttV80SDIf7V96S1S%2FdoXyMQf06d7WpA"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cd9bd1d9870621-IAD
+
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "price": 9.99
+    },
+    {
+      "id": 2,
+      "title": "Eyeshadow Palette with Mirror",
+      "price": 19.99
+    },
+    {
+      "id": 3,
+      "title": "Powder Canister",
+      "price": 14.99
+    },
+    {
+      "id": 4,
+      "title": "Red Lipstick",
+      "price": 12.99
+    },
+    {
+      "id": 5,
+      "title": "Red Nail Polish",
+      "price": 8.99
+    }
+  ],
+  "total": 194,
+  "skip": 0,
+  "limit": 5
+}

@@ -1,0 +1,2 @@
+ERROR: test_quarantine_without_ticket_is_a_usage_error.py::test_flaky: @pytest.mark.quarantine needs a ticket, e.g. @pytest.mark.quarantine("JIRA-123")
+

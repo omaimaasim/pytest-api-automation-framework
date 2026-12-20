@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/34
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a0a3f29b7cd745f9b607aaea6feae45c
+
+{
+  "id": 34,
+  "name": "Colin Hickman",
+  "email": "autotest_7c0c5af9_gw3_user_27@example.test",
+  "age": 77,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:44.347789+00:00"
+}

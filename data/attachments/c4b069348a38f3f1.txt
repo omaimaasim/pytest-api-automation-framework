@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/products/search?q=phone' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: ee8366f890e949c2b97f1eb1f4d8aa7a'

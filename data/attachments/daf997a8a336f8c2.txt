@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:26:43 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/32
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: dfceda811eee451e91efbf52e97da8e5
+
+{
+  "id": 32,
+  "name": "Mark Schroeder",
+  "email": "autotest_7c0c5af9_gw3_user_25@example.test",
+  "age": 73,
+  "role": "user",
+  "created_at": "2026-12-20T09:26:44.309401+00:00"
+}

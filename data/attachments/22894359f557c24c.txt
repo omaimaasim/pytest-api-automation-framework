@@ -1,0 +1,35 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:26:59 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"5e-bXmmWq5ajPQCHPYN9sJw+CgCBgc"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 1797758824
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=J2B3LAa4jhbiK55BYIhJb6T9TdwDLdPgC04cRoV9bP96x7kpDEeW66TBz9K3uSl%2FtZOKV17RDMePKtOkG%2F7PoRWDuFkSqlVfWLJlL2vfRQa3CIX0TBWBxPAZZhyNOohr"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cd9bcebf090621-IAD
+
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess"
+    }
+  ],
+  "total": 194,
+  "skip": 0,
+  "limit": 1
+}

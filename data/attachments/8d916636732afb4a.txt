@@ -1,0 +1,39 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:26:55 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"224-FfgMAqoKiLdbzg4gDeNapXii+uQ"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 96
+x-ratelimit-reset: 1797758824
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=p8%2FWc7%2B2Fx6U13K82WZo7BJciEsYa%2FxGNV07Gf%2Fc%2Fdu1b%2BhyPI7CoXqUkBZzvoRjux118dIdl5WQOOgjeIDUFOTmsA6g5P2fVaUOQqVBIBSLUBpythYi19jumbIE4NwT"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cd9bb3fa190621-IAD
+
+{
+  "id": 1,
+  "title": "Essence Mascara Lash Princess",
+  "price": -5,
+  "discountPercentage": 10.48,
+  "stock": 99,
+  "rating": 2.56,
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+  "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+  "brand": "Essence",
+  "category": "beauty"
+}

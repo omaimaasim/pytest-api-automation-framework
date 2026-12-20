@@ -1,0 +1,6 @@
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/flaky
+WARNING  apiframework.http:client.py:178 GET /flaky -> 503; retrying in 0.10s
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/flaky (retry 1)
+WARNING  apiframework.http:client.py:178 GET /flaky -> 503; retrying in 0.20s
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/flaky (retry 2)
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/flaky -> 200 in 0 ms (attempts: 3)

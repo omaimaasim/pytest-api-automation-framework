@@ -1,0 +1,14 @@
+INFO     apiframework.http:client.py:203 -> GET https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- GET https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- POST https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> PUT https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- PUT https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> PATCH https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- PATCH https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- DELETE https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> HEAD https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- HEAD https://api.example.test/r -> 204 in 0 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> OPTIONS https://api.example.test/r
+INFO     apiframework.http:client.py:213 <- OPTIONS https://api.example.test/r -> 204 in 0 ms (attempts: 1)
