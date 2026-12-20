@@ -30,14 +30,14 @@ jobs:
       - name: Framework + fake API suite (coverage gate 90%)
         env:
           ENV: local
-        run: uv run pytest -m "not quarantine" -n auto --cov --cov-report=xml --cov-fail-under=90 --summary-dir reports/summary-fake-api
+        run: uv run pytest -m "not quarantine" -n auto --cov --cov-report=xml --cov-fail-under=90 --summary-dir=reports/summary-fake-api
 
       - name: DummyJSON suite (public API, 2 workers, throttled)
         if: always()
         env:
           ENV: dummyjson
           DUMMYJSON_PASSWORD: ${{ secrets.DUMMYJSON_PASSWORD }}
-        run: uv run pytest -m "dummyjson and not quarantine" -n 2 --summary-dir reports/summary-dummyjson
+        run: uv run pytest -m "dummyjson and not quarantine" -n 2 --summary-dir=reports/summary-dummyjson
 
       - name: Load report history from gh-pages
         if: always()

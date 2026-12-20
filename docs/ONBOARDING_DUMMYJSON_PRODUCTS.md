@@ -32,7 +32,7 @@ Status: **confirmed 2026-12-20**: answers below; tests in `tests/dummyjson/`.
 | category `slug` | from `GET /products/category-list` |
 | `q` search term | derived from a real product's title (e.g. a word in it) |
 | body for add/update | generated (Faker) |
-| `username` / `password` for `/auth/*` | a public demo user from https://dummyjson.com/users, **kept in `.env`, not in code** (question 1) |
+| `username` / `password` for `/auth/*` | the public demo user `emilys`, looked up in `GET /users/filter` at run time (decision 1) |
 
 ## Dependency graph
 
@@ -86,7 +86,7 @@ Workflows to chain: browse (category list → category → product → consisten
 
 | # | Question | Decision |
 |---|---|---|
-| 1 | Login user | public demo user `emilys`; password only in `.env` and the `DUMMYJSON_PASSWORD` GitHub secret |
+| 1 | Login user | public demo user `emilys`. Updated the same day: its password is looked up in DummyJSON's public `/users` API at the start of each run, so it is stored nowhere (`DUMMYJSON_PASSWORD` overrides it if set) |
 | 2 | No validation on add/update (empty product, text price, negative price) | **bugs**: strict `xfail` tests, listed in the README and the executive summary |
 | 3 | Wrong password → 400, unknown category → 200 empty, unknown `sortBy` ignored | **bugs**: same treatment |
 | 4 | Business rules | common-sense rules, labelled as assumptions: price > 0, discountPercentage 0–100, rating 0–5, stock ≥ 0, `availabilityStatus` consistent with stock, every product's category exists |

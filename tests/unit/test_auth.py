@@ -345,3 +345,14 @@ def test_token_endpoint_names_the_missing_custom_field() -> None:
     auth = TokenEndpointAuth(BASE_URL, "/login", "u", "p", TokenCache(), token_field="accessToken")
     with pytest.raises(AuthError, match="no 'accessToken'"):
         _client(handler, auth).get("/r")
+
+
+def test_credentials_never_show_the_password() -> None:
+    from apiframework.auth.credentials import Credentials  # noqa: PLC0415
+
+    creds = Credentials("emily", "s3cret-value")
+    assert creds.password == "s3cret-value"
+    assert "s3cret-value" not in repr(creds)
+    assert "s3cret-value" not in str(creds)
+    assert "s3cret-value" not in repr((creds, [creds]))
+    assert repr(creds) == "Credentials(username='emily', password='***MASKED***')"

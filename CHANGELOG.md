@@ -13,10 +13,12 @@ Stage 2: the DummyJSON Products and Auth API.
 - `apis/dummyjson`: strict pydantic contracts, JSON schemas, service objects (public and `/auth` products, auth).
 - `tests/dummyjson`: 74 tests: pagination, select, sort, search, categories, date filter, errors, simulated writes, catalogue integrity and business rules, auth and token refresh, chained workflows, SLA, security headers. Results are compared with the full catalogue.
 - 8 product bugs found and tracked as strict `xfail` (listed in the README).
+- Login without stored secrets: the suite looks up DummyJSON's public demo user at run time; `Credentials` (new) masks the password in reprs, so pytest tracebacks and reports never show it.
 - Framework: `requires_service` marker (a suite runs only in environments that define its service), `min_interval_s` request throttle for public APIs, configurable token field names and extra login fields, local `$ref` between schema files.
 - CI: DummyJSON smoke on every push; nightly regression runs both suites and publishes both executive summaries.
 
 ### Fixed
+- Shared clients kept DummyJSON's login cookie, which authenticated "anonymous" requests; the no-token checks now use a fresh client.
 - Values in `.env` were not visible to `${VAR}` references in the environment YAML. They are now loaded before the config (real environment variables still win).
 
 ## [1.0.0] - 2026-12-20

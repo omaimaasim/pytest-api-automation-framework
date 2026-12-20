@@ -16,14 +16,6 @@ services:
     # Public endpoints (/products...) need no token.
     auth:
       type: none
-    roles:
-      # Public demo user from https://dummyjson.com/users. Password only in .env / GitHub Secrets.
-      emily:
-        type: token_endpoint
-        token_url: /auth/login
-        username: "${DUMMYJSON_USERNAME:-emilys}"
-        password: "${DUMMYJSON_PASSWORD:-}"   # empty: auth tests are skipped locally, fail in CI
-        token_field: accessToken
-        refresh_token_field: refreshToken
-        extra_body:
-          expiresInMins: 30
+    # Login (tests/dummyjson/conftest.py): the demo user "emilys" is looked up in
+    # DummyJSON's public /users API at the start of a run, so no password is stored.
+    # DUMMYJSON_PASSWORD, if set in .env or CI, overrides the lookup.

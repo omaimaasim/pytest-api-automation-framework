@@ -13,6 +13,7 @@ from typing import Any
 import pytest
 
 from apiframework.assertions.expect import expect
+from apiframework.auth.credentials import Credentials
 from apis.dummyjson.models import Product
 from apis.dummyjson.services import AuthApi, ProductsApi
 
@@ -45,9 +46,9 @@ def test_update_rejects_a_negative_price(products_api: ProductsApi) -> None:
 @pytest.mark.tc("DJ-BUG-004")
 @pytest.mark.xfail(strict=True, reason="BUG: DJ-004 wrong password returns 400 instead of 401")
 def test_login_with_a_wrong_password_returns_401(
-    auth_api: AuthApi, credentials: tuple[str, str]
+    auth_api: AuthApi, credentials: Credentials
 ) -> None:
-    username, _ = credentials
+    username = credentials.username
     expect(auth_api.login(username, "definitely-wrong")).status(401)
 
 

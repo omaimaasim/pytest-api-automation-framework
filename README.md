@@ -44,7 +44,7 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 |---|---|---|
 | **DummyJSON Products + Auth API** (public, `ENV=dummyjson`) | 74 | ✅ 65 passing · 🐞 **8 product bugs found** (9 strict `xfail` tests) |
 | Reference suite against the in-repo fake API | 117 | ✅ all passing, stable across repeated runs |
-| Framework unit tests (no network) | 130 | ✅ all passing |
+| Framework unit tests (no network) | 131 | ✅ all passing |
 | Framework core coverage | — | 95% (gate: 90%) |
 
 **Stage 2, DummyJSON:** endpoints, input sources, dependency graph and the owner's decisions are in the [onboarding summary](docs/ONBOARDING_DUMMYJSON_PRODUCTS.md); scenarios and the coverage matrix are in the [test plan](docs/TEST_PLAN_DUMMYJSON.md). Every list, search, sort and filter result is checked against the full catalogue, not only for status 200, and business rules are checked over all 194 products.
@@ -139,7 +139,7 @@ make test
 | Full regression (quarantine excluded, coverage gate) | `make regression` |
 | Framework unit tests only | `make unit` |
 | Filter by marker | `make test MARKERS="auth and not slow"` or `uv run pytest -m "workflow"` |
-| DummyJSON suite (public API) | `ENV=dummyjson uv run pytest -m dummyjson -n 2` (auth tests need `DUMMYJSON_PASSWORD` in `.env`) |
+| DummyJSON suite (public API) | `ENV=dummyjson uv run pytest -m dummyjson -n 2` (no setup: the demo login is looked up in DummyJSON's own users API) |
 | Another environment | `ENV=<name> make test` or `uv run pytest --env <name>` (each suite runs only where its service is configured) |
 | Reproduce a run's data | `FAKER_SEED=<seed shown in the run header> make test` |
 | In Docker, like CI | `make docker-test` |
@@ -190,6 +190,7 @@ Found in DummyJSON during Stage 2. Each one is a strict `xfail` test in [`tests/
 ## Troubleshooting
 
 - **`ModuleNotFoundError: apiframework` in a child process on macOS:** files inside `.venv` can get the macOS "hidden" flag, and Python 3.13 then skips the editable-install `.pth` file. `pytest` itself is unaffected (it uses `pythonpath` from `pyproject.toml`). For other tools run `chflags -R nohidden .venv`.
+- **`pytest: error: unrecognized arguments: --summary-dir`:** write `--summary-dir=path` (with `=`). With a space, pytest reads an existing folder as a test path before the framework's options are loaded.
 - **`ConfigError: Environment variable 'X' is required`:** add `X` to `.env` (see `.env.example`).
 - **`TokenExpiredError`:** generate a new token and update `.env` or the GitHub secret.
 

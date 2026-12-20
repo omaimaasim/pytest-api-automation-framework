@@ -3,20 +3,27 @@
 DummyJSON is a shared public API: the catalogue is read once per worker
 (``catalogue``) and reused, requests are throttled by the service config, and
 writes are simulated by the server, so nothing needs cleaning up.
+
+Login: DummyJSON publishes its demo users, passwords included, through its own
+``/users`` API. The suite looks the demo user up there at the start of a run, so
+no password is stored anywhere. ``DUMMYJSON_PASSWORD``, if set, takes priority.
 """
 
 from __future__ import annotations
 
 import os
+from collections.abc import Iterator
 from typing import Any
 
 import pytest
 
+from apiframework.auth.credentials import Credentials
+from apiframework.auth.strategies import TokenCache, TokenEndpointAuth
+from apiframework.core.client import HttpClient
 from apiframework.core.factory import ClientFactory
 from apis.dummyjson.services import AuthApi, ProductsApi, ProtectedProductsApi
 
 SERVICE = "dummyjson"
-USER_ROLE = "emily"
 
 
 def pytest_collection_modifyitems(items: list[pytest.Item]) -> None:
@@ -49,16 +56,25 @@ def category_slugs(products_api: ProductsApi) -> list[str]:
 
 
 @pytest.fixture(scope="session")
-def credentials() -> tuple[str, str]:
-    """The demo user's login. The password comes only from .env / CI secrets."""
+def credentials(clients: ClientFactory) -> Credentials:
+    """The demo user's login: from DUMMYJSON_PASSWORD if set, otherwise looked up
+    in DummyJSON's public demo-user API (never written to files or logs)."""
     username = os.environ.get("DUMMYJSON_USERNAME", "emilys")
     password = os.environ.get("DUMMYJSON_PASSWORD", "")
-    if not password:
-        message = "DUMMYJSON_PASSWORD is not set (add it to .env, or the GitHub secret in CI)"
-        if os.environ.get("CI"):
-            pytest.fail(message)  # a missing secret must not silently skip auth coverage
-        pytest.skip(message)
-    return username, password
+    if password:
+        return Credentials(username, password)
+    users = clients.rest(SERVICE, "anonymous")
+    response = users.get(
+        "/users/filter",
+        params={"key": "username", "value": username, "select": "username,password"},
+    )
+    found = response.json().get("users", []) if response.status_code == 200 else []
+    if not found or not found[0].get("password"):
+        pytest.fail(
+            f"Demo user {username!r} not found in DummyJSON's /users API "
+            f"(HTTP {response.status_code}); set DUMMYJSON_PASSWORD to override."
+        )
+    return Credentials(username, str(found[0]["password"]))
 
 
 @pytest.fixture(scope="session")
@@ -67,9 +83,9 @@ def auth_api(clients: ClientFactory) -> AuthApi:
 
 
 @pytest.fixture(scope="session")
-def session_tokens(auth_api: AuthApi, credentials: tuple[str, str]) -> dict[str, str]:
+def session_tokens(auth_api: AuthApi, credentials: Credentials) -> dict[str, str]:
     """One login per worker: ``accessToken`` and ``refreshToken``."""
-    response = auth_api.login(*credentials, expires_in_mins=30)
+    response = auth_api.login(credentials.username, credentials.password, expires_in_mins=30)
     assert response.status_code == 200, response
     body = response.json()
     return {"access": body["accessToken"], "refresh": body["refreshToken"]}
@@ -77,15 +93,32 @@ def session_tokens(auth_api: AuthApi, credentials: tuple[str, str]) -> dict[str,
 
 @pytest.fixture(scope="session")
 def protected_products_api(
-    clients: ClientFactory, credentials: tuple[str, str]
-) -> ProtectedProductsApi:
-    """``/auth/products`` with a token obtained and refreshed by the framework."""
-    return ProtectedProductsApi(clients.rest(SERVICE, USER_ROLE))
+    clients: ClientFactory, credentials: Credentials
+) -> Iterator[ProtectedProductsApi]:
+    """``/auth/products`` with a token the framework obtains, caches and refreshes."""
+    config = clients.environment.service(SERVICE)
+    auth = TokenEndpointAuth(
+        config.base_url,
+        "/auth/login",
+        credentials.username,
+        credentials.password,
+        TokenCache(),
+        token_field="accessToken",
+        refresh_token_field="refreshToken",
+        extra_body={"expiresInMins": 30},
+    )
+    client = HttpClient(config, auth=auth)
+    yield ProtectedProductsApi(client)
+    client.close()
 
 
-@pytest.fixture(scope="session")
-def anon_protected_products_api(clients: ClientFactory) -> ProtectedProductsApi:
-    return ProtectedProductsApi(clients.rest(SERVICE, "anonymous"))
+@pytest.fixture
+def anon_protected_products_api(clients: ClientFactory) -> Iterator[ProtectedProductsApi]:
+    """A fresh client with an empty cookie jar: DummyJSON's login also sets the
+    token as a cookie, which would otherwise authenticate "anonymous" requests."""
+    client = HttpClient(clients.environment.service(SERVICE))
+    yield ProtectedProductsApi(client)
+    client.close()
 
 
 @pytest.fixture(scope="session")

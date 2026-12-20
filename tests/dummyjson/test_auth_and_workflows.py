@@ -7,6 +7,7 @@ from typing import Any
 import pytest
 
 from apiframework.assertions.expect import expect
+from apiframework.auth.credentials import Credentials
 from apiframework.workflows.context import ScenarioContext, Workflow
 from apis.dummyjson import schema
 from apis.dummyjson.models import LoginResponse
@@ -21,9 +22,9 @@ pytestmark = pytest.mark.regression
 @pytest.mark.contract
 @pytest.mark.tc("DJ-AUTH-001")
 def test_login_returns_the_user_and_a_token_pair(
-    auth_api: AuthApi, credentials: tuple[str, str]
+    auth_api: AuthApi, credentials: Credentials
 ) -> None:
-    username, password = credentials
+    username, password = credentials.username, credentials.password
 
     response = auth_api.login(username, password, expires_in_mins=5)
 
@@ -37,23 +38,26 @@ def test_login_returns_the_user_and_a_token_pair(
 @pytest.mark.security
 @pytest.mark.tc("DJ-AUTH-002")
 def test_login_response_never_contains_the_password(
-    auth_api: AuthApi, credentials: tuple[str, str]
+    auth_api: AuthApi, credentials: Credentials
 ) -> None:
-    username, password = credentials
+    username, password = credentials.username, credentials.password
 
     response = auth_api.login(username, password, expires_in_mins=5)
 
-    expect(response).status(200).body_not_contains(password)
+    expect(response).status(200)
+    # Compare first, so a failure never prints the password itself.
+    password_echoed = password in response.text
+    assert not password_echoed, "the login response contains the password"
     assert "password" not in response.json()
 
 
 @pytest.mark.auth
 @pytest.mark.tc("DJ-AUTH-003")
 def test_me_returns_the_logged_in_user(
-    auth_api: AuthApi, session_tokens: dict[str, str], credentials: tuple[str, str]
+    auth_api: AuthApi, session_tokens: dict[str, str], credentials: Credentials
 ) -> None:
     expect(auth_api.me(session_tokens["access"])).status(200).json_path(
-        "username", equals=credentials[0]
+        "username", equals=credentials.username
     )
 
 
@@ -103,10 +107,10 @@ def test_invalid_refresh_token_is_rejected(auth_api: AuthApi) -> None:
 @pytest.mark.auth
 @pytest.mark.tc("DJ-WF-001")
 def test_session_workflow_login_use_refresh_and_use_again(
-    auth_api: AuthApi, credentials: tuple[str, str]
+    auth_api: AuthApi, credentials: Credentials
 ) -> None:
     def login(ctx: ScenarioContext) -> None:
-        response = auth_api.login(*credentials, expires_in_mins=5)
+        response = auth_api.login(credentials.username, credentials.password, expires_in_mins=5)
         expect(response).status(200)
         ctx.set("access", response.json()["accessToken"])
         ctx.set("refresh", response.json()["refreshToken"])
