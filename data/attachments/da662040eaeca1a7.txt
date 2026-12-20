@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/32
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 365a59fd52394f8f9c152bfc2b7eca9c
+
+{
+  "id": 32,
+  "name": "Terri Webb",
+  "email": "autotest_4f150825_gw3_user_30@example.test",
+  "age": 53,
+  "role": "user",
+  "created_at": "2026-12-20T10:10:01.023739+00:00"
+}

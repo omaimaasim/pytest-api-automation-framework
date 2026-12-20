@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/8
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ba3f5711d5e94481984e29a0e92c1142
+
+{
+  "id": 8,
+  "name": "Peggy Christian",
+  "email": "autotest_4f150825_gw2_user_7@example.test",
+  "age": 40,
+  "role": "user",
+  "created_at": "2026-12-20T10:10:00.738592+00:00"
+}

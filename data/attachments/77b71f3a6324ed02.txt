@@ -1,1 +1,0 @@
-curl -X GET 'https://dummyjson.com/products/category/womens-watches?limit=1' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: f11663ab25b946cca1311248a8fab0a4'

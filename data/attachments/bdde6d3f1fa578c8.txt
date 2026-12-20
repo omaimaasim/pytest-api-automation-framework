@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 189
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5545b46586df4a179a710e18776170b2
+
+{
+  "id": 3,
+  "name": "Екатерина Ниловна Орехова",
+  "email": "autotest_4f150825_gw2_user_3@example.test",
+  "age": 32,
+  "role": "user",
+  "created_at": "2026-12-20T10:10:00.565152+00:00"
+}

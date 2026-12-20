@@ -1,0 +1,26 @@
+HTTP 400
+date: Sun, 20 Dec 2026 10:10:08 GMT
+content-type: application/json; charset=utf-8
+content-length: 83
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"53-Um43Kplp89+mP3lv8aJ+cQXvZwo"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1797761412
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2BAPP613Hu2V%2BiR2YdR7PlgeJ7Ft3bt67bSw8BFkukuJ7a%2Fip%2BFp5OnC%2BDr9mVp%2FTsvJaR%2BcHg5AjjPnlWW2kOj8VKYlU01M%2Fl02dZP0HByNU%2B0sJhIU59Tjthr%2FWbIi4"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6cddb03b8eda1d3-MSP
+
+{
+  "message": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+}

@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/products/category/furniture?limit=1&select=id' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: bfd1eefdcee34b499cdf7e971600a3a6'

@@ -1,0 +1,16 @@
+HTTP 422
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 57
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c3cd7f3fcd6a47f98bda954e9d2ce6b3
+
+{
+  "error": {
+    "code": "empty_file",
+    "message": "File is empty"
+  }
+}

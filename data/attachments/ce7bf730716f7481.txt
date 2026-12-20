@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/products/category/beauty?limit=0&select=category' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 0fbe0b960b384ba9aa55c6b6d9a2468f'

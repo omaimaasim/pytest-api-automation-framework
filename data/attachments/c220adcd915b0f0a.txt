@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:50577/auth/login -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: fe26809a27f048af9508e82bedfe6623' -H 'content-type: application/json' --data-raw '{"username": "nobody", "password": "***MASKED***"}'

@@ -1,0 +1,10 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:50577/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:50577/users -> 201 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:50577/orders
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:50577/orders -> 201 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:50577/orders/3/pay
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:50577/orders/3/pay -> 201 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:50577/orders/3/cancel
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:50577/orders/3/cancel -> 409 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:50577/users/2
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:50577/users/2 -> 204 in 2 ms (attempts: 1)

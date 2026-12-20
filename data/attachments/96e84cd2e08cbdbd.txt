@@ -1,0 +1,1 @@
+curl -X GET 'http://127.0.0.1:38109/rate-limited?key=autotest_4f150825_gw1_r_18' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: aca51efeaba048aab256502a2047748d' -H 'authorization: ***MASKED***'

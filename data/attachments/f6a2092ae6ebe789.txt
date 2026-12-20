@@ -1,1 +1,0 @@
-curl -X GET 'http://127.0.0.1:43191/users?search=%3Cscript%3Ealert%281%29%3C%2Fscript%3E' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: c0591099108743ff9e10d06029ffc905' -H 'authorization: ***MASKED***'

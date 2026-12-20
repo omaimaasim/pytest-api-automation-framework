@@ -1,0 +1,16 @@
+HTTP 400
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 78
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 121496b0b9de44dd80bf1eec8eb7f7c6
+
+{
+  "error": {
+    "code": "malformed_json",
+    "message": "Request body is not valid JSON"
+  }
+}

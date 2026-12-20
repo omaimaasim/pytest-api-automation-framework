@@ -1,0 +1,51 @@
+HTTP 200
+date: Sun, 20 Dec 2026 10:10:16 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"bc-0fFmfMu0b+ACiUC6xqv+BAgu1W0"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1797761422
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mESux32Jh9qbWN6xsO%2BBc%2FiHdSkqVFw5XANieVnSOpoJjkE3pTYTPbxvx1BIxgLrWM31%2BCpFVKkhpsVg3MmC8RdyFJmlPv1FuFcxhDn%2Fh29kqZO1TOIhs9WlRo%2B0a%2F5Q"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cddb33db7fa1d3-MSP
+
+{
+  "products": [
+    {
+      "id": 1,
+      "category": "beauty"
+    },
+    {
+      "id": 2,
+      "category": "beauty"
+    },
+    {
+      "id": 3,
+      "category": "beauty"
+    },
+    {
+      "id": 4,
+      "category": "beauty"
+    },
+    {
+      "id": 5,
+      "category": "beauty"
+    }
+  ],
+  "total": 5,
+  "skip": 0,
+  "limit": 5
+}

@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/products?limit=0&select=title&sortBy=title&order=asc' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 54ccf773a2d44b528d9594903a9a4c14'

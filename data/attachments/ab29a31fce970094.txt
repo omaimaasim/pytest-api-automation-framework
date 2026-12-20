@@ -1,0 +1,10 @@
+INFO     apiframework.http:client.py:203 -> PATCH https://dummyjson.com/products/3
+INFO     apiframework.http:client.py:213 <- PATCH https://dummyjson.com/products/3 -> 200 in 51 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE https://dummyjson.com/products/3
+INFO     apiframework.http:client.py:213 <- DELETE https://dummyjson.com/products/3 -> 200 in 51 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST https://dummyjson.com/products/add
+INFO     apiframework.http:client.py:213 <- POST https://dummyjson.com/products/add -> 201 in 67 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/3
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/3 -> 200 in 52 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products?limit=1&select=id
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products?limit=1&select=id -> 200 in 62 ms (attempts: 1)

@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 151
+content-type: application/json
+location: /users/7
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a02d29c4e1714d8e8452a68b429c6028
+
+{
+  "id": 7,
+  "name": "Jose Evans",
+  "email": "autotest_4f150825_gw3_user_4@example.test",
+  "age": 89,
+  "role": "user",
+  "created_at": "2026-12-20T10:10:00.478808+00:00"
+}

@@ -1,0 +1,20 @@
+HTTP 200
+date: Sun, 20 Dec 2026 10:10:00 GMT
+server: uvicorn
+content-length: 115
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 98cb304c385f4bf4a2f0814114ae5248
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Jonathan Bell",
+      "email": "autotest_4f150825_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

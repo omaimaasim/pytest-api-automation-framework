@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:36053/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:36053/users -> 400 in 1 ms (attempts: 1)

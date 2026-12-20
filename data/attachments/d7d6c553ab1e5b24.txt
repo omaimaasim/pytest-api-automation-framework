@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 20 Dec 2026 10:10:01 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 3f731431ade34e8a8343aa85cf210270
+
+{
+  "id": 20,
+  "name": "Derek Wolf",
+  "email": "autotest_4f150825_gw1_user_25@example.test",
+  "age": 73,
+  "role": "user",
+  "created_at": "2026-12-20T10:10:02.269830+00:00"
+}
