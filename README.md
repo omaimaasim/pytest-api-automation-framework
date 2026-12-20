@@ -2,7 +2,9 @@
 
 [![CI](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/ci.yml)
 [![Regression](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/regression.yml/badge.svg)](https://github.com/omaimaasim/pytest-api-automation-framework/actions/workflows/regression.yml)
+[![Executive summary](https://img.shields.io/badge/executive%20summary-live-2ea44f)](https://omaimaasim.github.io/pytest-api-automation-framework/summary/)
 [![Allure report](https://img.shields.io/badge/Allure-live%20report-orange)](https://omaimaasim.github.io/pytest-api-automation-framework/)
+[![Bugs found](https://img.shields.io/badge/DummyJSON%20bugs%20found-8-red)](#known-product-bugs)
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![Coverage](https://img.shields.io/badge/framework%20coverage-%E2%89%A590%25-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
@@ -16,7 +18,7 @@ A production-grade, protocol-agnostic API test automation framework. It tests si
 | **[Allure report](https://omaimaasim.github.io/pytest-api-automation-framework/)** | for engineers: every test, step, request (as curl) and response, with trends |
 
 <p align="center">
-  <img src="docs/images/executive-summary.png" alt="Executive summary report: READY verdict, 100% pass rate, quality by area" width="820">
+  <img src="docs/images/executive-summary.png" alt="Live executive summary for the DummyJSON suite: READY verdict, 65 of 65 passed, 9 known-bug tests, quality by area" width="820">
 </p>
 
 **Contents:** [What it shows](#what-this-project-demonstrates) · [Highlights](#highlights) · [Results](#results-at-a-glance) · [Bugs found](#known-product-bugs) · [How a test looks](#how-a-test-looks) · [Architecture](#architecture) · [Quick start](#quick-start) · [Running tests](#running-tests) · [Reports](#reports) · [CI/CD](#cicd) · [Adding a new API](#adding-a-new-api)
@@ -151,8 +153,8 @@ Markers: `smoke`, `regression`, `negative`, `auth`, `security`, `contract`, `wor
 
 | Report | Where |
 |---|---|
-| **Executive summary**: verdict, pass rate, quality by area, needs attention, known bugs, slowest tests | `reports/executive-summary.html` after every run (also `summary.md`, `summary.json`); live at `/summary/` on GitHub Pages; shown on every CI run's summary page |
-| Allure (steps, masked curl + response per call, categories, trends) | `make report && make serve-report` locally; live on GitHub Pages from CI |
+| **Executive summary**: verdict, pass rate, quality by area, needs attention, known bugs, slowest tests | `reports/executive-summary.html` after every run (also `summary.md`, `summary.json`); shown on every CI run's summary page; live: [DummyJSON](https://omaimaasim.github.io/pytest-api-automation-framework/summary/) · [reference suite](https://omaimaasim.github.io/pytest-api-automation-framework/summary/fake-api/) · [JSON](https://omaimaasim.github.io/pytest-api-automation-framework/summary/summary.json) |
+| Allure (steps, masked curl + response per call, categories, trends) | `make report && make serve-report` locally; [live on GitHub Pages](https://omaimaasim.github.io/pytest-api-automation-framework/) |
 | Single-file HTML | `reports/report.html` |
 | JUnit XML | `reports/junit.xml` |
 | Coverage | terminal + `coverage.xml` |
@@ -163,8 +165,8 @@ Failures are grouped into **Product defects** (assertion failed), **Test defects
 
 | Workflow | When | What |
 |---|---|---|
-| `CI` | every push and PR | ruff + mypy · gitleaks + pip-audit · unit tests (coverage ≥ 90%) + smoke · on `main`: full regression and report publishing |
-| `Regression` | nightly 02:00 UTC and on demand | full suite, Allure report with history to GitHub Pages |
+| `CI` | every push and PR | ruff + mypy · gitleaks + pip-audit · unit tests (coverage ≥ 90%) + smoke (fake API and DummyJSON) · on `main`: full regression and report publishing |
+| `Regression` | nightly 02:00 UTC and on demand | fake API suite + DummyJSON suite; publishes the [Allure report](https://omaimaasim.github.io/pytest-api-automation-framework/) with history and both executive summaries ([DummyJSON](https://omaimaasim.github.io/pytest-api-automation-framework/summary/), [reference suite](https://omaimaasim.github.io/pytest-api-automation-framework/summary/fake-api/)) to GitHub Pages |
 
 Secrets come only from GitHub Secrets. Reports are never committed to `main`; they live on the `gh-pages` branch and as build artifacts.
 
