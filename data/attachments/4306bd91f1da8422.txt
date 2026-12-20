@@ -1,0 +1,35 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:51:07 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"5e-WJJYZtCA7VQnSvzShm9RGO0ViNs"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 95
+x-ratelimit-reset: 1797760272
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RW8uwbxmebdtmDiCxGCAGpLZWBDMjGWDRUgeMIrn5nOnXsjNYagOT%2BF0jzQ642Rkohut6g96EZAbkKAj2E2uwp6TOTpC7yM4W5Q8Fx1eDJZBUmX3zvlG53o62nkgITN3"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cdbf273c02c977-IAD
+
+{
+  "products": [
+    {
+      "id": 190,
+      "title": "IWC Ingenieur Automatic Steel"
+    }
+  ],
+  "total": 1,
+  "skip": 0,
+  "limit": 1
+}

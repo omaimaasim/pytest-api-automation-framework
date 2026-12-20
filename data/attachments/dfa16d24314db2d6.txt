@@ -1,0 +1,29 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:51:12 GMT
+content-type: application/json; charset=utf-8
+content-length: 48
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"30-Yq8jNHRtcTBuWSJEC8f87n83ytg"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1797760282
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WwxrP5ozq9vKxhfHzjJTjTPV4BvqSuVXXobvP0haIJp9nVFs7BAVAzjUiEzyEtAmQprZluDGxf5eJ6bPXeSGpxll3cyzdJvO2JL6Cwnx64UaddSjJ6OHqp5iFTLGXLe3"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6cdbf467875c977-IAD
+
+{
+  "products": [],
+  "total": 194,
+  "skip": 200,
+  "limit": 0
+}

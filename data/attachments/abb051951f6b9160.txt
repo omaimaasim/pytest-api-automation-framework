@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> POST https://dummyjson.com/products/add
-INFO     apiframework.http:client.py:213 <- POST https://dummyjson.com/products/add -> 201 in 123 ms (attempts: 1)

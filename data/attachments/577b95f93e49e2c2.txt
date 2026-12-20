@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:46471/auth/login
-INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:46471/auth/login -> 401 in 4 ms (attempts: 1)

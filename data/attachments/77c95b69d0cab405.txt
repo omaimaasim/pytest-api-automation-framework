@@ -1,0 +1,24 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:50:57 GMT
+server: uvicorn
+content-length: 141
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 1fef9db07e5f474a9de2da6228f448b5
+
+{
+  "id": 18,
+  "user_id": 17,
+  "items": [
+    {
+      "sku": "BULK-1",
+      "quantity": 100,
+      "unit_price": "99.99"
+    }
+  ],
+  "currency": "USD",
+  "total": "9999.00",
+  "status": "cancelled"
+}

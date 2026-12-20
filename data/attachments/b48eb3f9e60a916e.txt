@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:50:57 GMT
+server: uvicorn
+content-length: 94
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: aec0f9045538451ebb23dc89878d16b3
+
+{
+  "job_id": "d8640532e51fffd1",
+  "type": "users_summary",
+  "status": "done",
+  "result": {
+    "user_count": 1
+  }
+}

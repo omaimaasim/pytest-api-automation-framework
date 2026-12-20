@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:50:57 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/5
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e2b7e1ac275245489db5a80d7fb44524
+
+{
+  "id": 5,
+  "name": "Natalie Randolph",
+  "email": "autotest_696d404c_gw3_user_3@example.test",
+  "age": 42,
+  "role": "user",
+  "created_at": "2026-12-20T09:50:57.989363+00:00"
+}

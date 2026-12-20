@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:50141/users/abc
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:50141/users/abc -> 422 in 3 ms (attempts: 1)

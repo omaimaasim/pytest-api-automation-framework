@@ -1,6 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://api.example.test/x
-WARNING  apiframework.http:client.py:162 Transport error (ConnectError); retrying in 0.10s
-INFO     apiframework.http:client.py:203 -> GET https://api.example.test/x (retry 1)
-INFO     apiframework.http:client.py:213 <- GET https://api.example.test/x -> 200 in 0 ms (attempts: 2)
-INFO     apiframework.http:client.py:203 -> POST https://api.example.test/x
-ERROR    apiframework.http:client.py:158 POST https://api.example.test/x failed: down

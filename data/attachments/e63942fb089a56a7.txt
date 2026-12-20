@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 20 Dec 2026 09:50:57 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/18
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: eba5be78cf2f4249b73eaabba1f9c5f9
+
+{
+  "id": 18,
+  "name": "Samantha Hobbs",
+  "email": "autotest_696d404c_gw3_user_12@example.test",
+  "age": 26,
+  "role": "user",
+  "created_at": "2026-12-20T09:50:58.245057+00:00"
+}

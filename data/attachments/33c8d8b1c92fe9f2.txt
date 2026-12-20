@@ -1,1 +1,0 @@
-curl -X GET 'http://127.0.0.1:37125/users?search=Robert%27%29%3B+DROP+TABLE+users%3B--' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: b642a2a270d248818624c501a251f229' -H 'authorization: ***MASKED***'

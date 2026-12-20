@@ -1,1 +1,0 @@
-curl -X POST https://dummyjson.com/auth/refresh -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: b87c6ea958e84afc8556c27354dab6b4' -H 'content-type: application/json' -H 'cookie: ***MASKED***' --data-raw '{"refreshToken": "not-a-valid-refresh-token"}'

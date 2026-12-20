@@ -1,0 +1,39 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:51:10 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"1fa-nbM2sG9P8zSzquVXi6rFDXRGtvw"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1797760272
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TlPmRO1P%2BBgQ1SsMRU1Y1iIZDTLdG2fVA49evjtQDjJk0%2FiMLjRCibXPTAOXm0zTTXs1K4GsOBa2wazPOYyZICzI1AuTh0fJYFJq7kGs8kEWAvNj21wOQEVRpDsBkM6x"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6cdbf3b8a74c977-IAD
+
+{
+  "id": 3,
+  "title": "changed",
+  "price": 14.99,
+  "discountPercentage": 9.84,
+  "stock": 89,
+  "rating": 4.64,
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+  "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+  "brand": "Velvet Touch",
+  "category": "beauty"
+}

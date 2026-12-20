@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:50141/users -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 9a1c698f004442a4ab1f213e428f8765' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"name": "Valid Name", "email": "a@b"}'

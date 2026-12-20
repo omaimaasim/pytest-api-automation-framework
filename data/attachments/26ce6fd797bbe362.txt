@@ -1,6 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category/beauty?limit=1&select=id
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category/beauty?limit=1&select=id -> 200 in 133 ms (attempts: 1)
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category/fragrances?limit=1&select=id
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category/fragrances?limit=1&select=id -> 200 in 122 ms (attempts: 1)
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category/furniture?limit=1&select=id
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category/furniture?limit=1&select=id -> 200 in 118 ms (attempts: 1)

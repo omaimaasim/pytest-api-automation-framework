@@ -1,1 +1,0 @@
-curl -X POST https://dummyjson.com/auth/login -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: bc94c2a4aca34c89be735e8d2982ef9d' -H 'content-type: application/json' --data-raw '{"username": "emilys", "password": "***MASKED***"}'

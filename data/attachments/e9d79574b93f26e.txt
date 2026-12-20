@@ -1,0 +1,26 @@
+HTTP 404
+date: Sun, 20 Dec 2026 09:51:09 GMT
+content-type: application/json; charset=utf-8
+content-length: 44
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"2c-DNJOAdSQWvPEH0pPoXA5yMKlluo"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 1797760272
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=NlhoVL21PldRqbVsnlK43n%2F7TSO3UKz%2FhzB1N64Tr%2F0jXrZBt4HBi1nX5LTOan0Y41kQkGERwbducYrMuZBBsA%2BUxiy6hebv%2FNxvtMBhzYJ5wYxvmpZGqjj2KKlFHupS"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6cdbf322fd0c977-IAD
+
+{
+  "message": "Product with id '-1' not found"
+}

@@ -1,0 +1,24 @@
+HTTP 200
+date: Sun, 20 Dec 2026 09:50:57 GMT
+server: uvicorn
+content-length: 134
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e25f616fad944930bfb74c964187e787
+
+{
+  "id": 14,
+  "user_id": 13,
+  "items": [
+    {
+      "sku": "ABC-1",
+      "quantity": 3,
+      "unit_price": "0.10"
+    }
+  ],
+  "currency": "USD",
+  "total": "0.30",
+  "status": "cancelled"
+}
