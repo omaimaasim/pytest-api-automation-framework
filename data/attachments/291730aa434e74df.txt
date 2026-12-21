@@ -1,1 +1,0 @@
-curl -X GET 'http://127.0.0.1:38109/users?search=..%2F..%2Fetc%2Fpasswd' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 48e25c735aa84c668f49ab4e88c8e835' -H 'authorization: ***MASKED***'

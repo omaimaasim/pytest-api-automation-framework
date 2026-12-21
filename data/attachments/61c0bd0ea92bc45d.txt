@@ -1,0 +1,18 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 193
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5bc858df84fd48c0b736fcbd3ba7003d
+
+{
+  "id": 3,
+  "name": "Эраст Александрович Куликов",
+  "email": "autotest_1ac82660_gw2_user_3@example.test",
+  "age": 57,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:01.445344+00:00"
+}

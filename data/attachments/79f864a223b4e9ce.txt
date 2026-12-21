@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/1
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e6c67ef5ca1747f796301a34ede232c2
+
+{
+  "id": 1,
+  "name": "Larry Thomas",
+  "email": "autotest_1ac82660_gw3_user_1@example.test",
+  "age": 61,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:01.254795+00:00"
+}

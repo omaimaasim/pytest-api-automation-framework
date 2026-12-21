@@ -1,0 +1,25 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 191
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c79729dbe0f645d59b1932800c62e94c
+
+{
+  "items": [
+    {
+      "id": 6,
+      "name": "Amy Smith",
+      "email": "autotest_1ac82660_gw1_user_8@example.test",
+      "age": 40,
+      "role": "user",
+      "created_at": "2026-12-21T08:00:01.474280+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "total": 1
+}

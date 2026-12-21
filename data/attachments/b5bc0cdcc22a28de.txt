@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:58847/auth/logout -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: fbbc4141fe4440aca879d396255e75bb' -H 'authorization: ***MASKED***'

@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:02 GMT
+server: uvicorn
+content-length: 170
+content-type: application/json
+location: /users/16
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: faec0a378f7b4b9d8becd183f1712b9a
+
+{
+  "id": 16,
+  "name": "N <script>alert(1)</script>",
+  "email": "autotest_1ac82660_gw1_user_21@example.test",
+  "age": 61,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:03.138550+00:00"
+}

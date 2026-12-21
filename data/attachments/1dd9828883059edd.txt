@@ -1,0 +1,36 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:10 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"3a2-hG8TXsyjPTmRAtbRQhQUk1b/+Oc"
+set-cookie: ***MASKED***
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 93
+x-ratelimit-reset: 1797840016
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zxLYuK8tEYVhMhvA9GN67i10lUj1ai3kNFKUjdZCuNaUXNUhUIh4kVjMZnl6wykfRDFeQrMUu4RW3nAa%2B7Nf0baC6NlruQRfQSlhz5DnrI6ucnPMKJSZKFJzPZfGJuWz"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6d559fe6c3a8275-IAD
+
+{
+  "accessToken": "***MASKED***",
+  "refreshToken": "***MASKED***",
+  "id": 1,
+  "username": "emilys",
+  "email": "emily.johnson@x.dummyjson.com",
+  "firstName": "Emily",
+  "lastName": "Johnson",
+  "gender": "female",
+  "image": "https://dummyjson.com/icon/emilys/128"
+}

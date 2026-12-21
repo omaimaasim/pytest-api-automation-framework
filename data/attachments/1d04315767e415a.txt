@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/33
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 1ca067b668b646c3a497ac9ab58412df
+
+{
+  "id": 33,
+  "name": "Tyler Saunders",
+  "email": "autotest_1ac82660_gw3_user_36@example.test",
+  "age": 56,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:02.106600+00:00"
+}

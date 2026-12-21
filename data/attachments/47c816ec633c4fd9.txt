@@ -1,0 +1,26 @@
+HTTP 422
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 198
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ed56b34d6b6249cfa21441c8ecbabff8
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "name",
+        "issue": "String should have at least 2 characters"
+      },
+      {
+        "field": "email",
+        "issue": "Field required"
+      }
+    ]
+  }
+}

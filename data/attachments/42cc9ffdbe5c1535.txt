@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/23
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 41c88da71b91436197569e9d5a4cd580
+
+{
+  "id": 23,
+  "name": "Daniel Carr",
+  "email": "autotest_1ac82660_gw2_user_22@example.test",
+  "age": 18,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:01.969029+00:00"
+}

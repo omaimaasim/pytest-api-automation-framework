@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category/no-such-category
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category/no-such-category -> 200 in 41 ms (attempts: 1)

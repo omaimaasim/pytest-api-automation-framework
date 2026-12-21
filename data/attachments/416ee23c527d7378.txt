@@ -1,0 +1,807 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:16 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+etag: W/"12a4-0Lad9d8P32bi3CKnIVKEy4ODgoU"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 95
+x-ratelimit-reset: 1797840026
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yTFpA%2F64YVAg7IPwgUBHX9TM58hXhyASVKn2n0ns5yaDRoSETbQYOl7jv69VHYvfqYd%2Fv1bEavgNs%2BRGvTCSgfw65ZuBxbMeEVokcxNa0uMRwnKAKKJkurJLyFGnQxiU"}]}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6d55a297d88d840-IAD
+
+{
+  "products": [
+    {
+      "id": 124,
+      "rating": 2.51
+    },
+    {
+      "id": 23,
+      "rating": 2.53
+    },
+    {
+      "id": 116,
+      "rating": 2.53
+    },
+    {
+      "id": 185,
+      "rating": 2.53
+    },
+    {
+      "id": 1,
+      "rating": 2.56
+    },
+    {
+      "id": 138,
+      "rating": 2.57
+    },
+    {
+      "id": 96,
+      "rating": 2.58
+    },
+    {
+      "id": 168,
+      "rating": 2.58
+    },
+    {
+      "id": 32,
+      "rating": 2.61
+    },
+    {
+      "id": 67,
+      "rating": 2.64
+    },
+    {
+      "id": 169,
+      "rating": 2.65
+    },
+    {
+      "id": 82,
+      "rating": 2.67
+    },
+    {
+      "id": 41,
+      "rating": 2.69
+    },
+    {
+      "id": 98,
+      "rating": 2.69
+    },
+    {
+      "id": 174,
+      "rating": 2.71
+    },
+    {
+      "id": 87,
+      "rating": 2.72
+    },
+    {
+      "id": 164,
+      "rating": 2.72
+    },
+    {
+      "id": 10,
+      "rating": 2.74
+    },
+    {
+      "id": 106,
+      "rating": 2.74
+    },
+    {
+      "id": 112,
+      "rating": 2.78
+    },
+    {
+      "id": 68,
+      "rating": 2.79
+    },
+    {
+      "id": 157,
+      "rating": 2.79
+    },
+    {
+      "id": 121,
+      "rating": 2.83
+    },
+    {
+      "id": 146,
+      "rating": 2.85
+    },
+    {
+      "id": 2,
+      "rating": 2.86
+    },
+    {
+      "id": 81,
+      "rating": 2.86
+    },
+    {
+      "id": 192,
+      "rating": 2.86
+    },
+    {
+      "id": 13,
+      "rating": 2.87
+    },
+    {
+      "id": 176,
+      "rating": 2.89
+    },
+    {
+      "id": 86,
+      "rating": 2.9
+    },
+    {
+      "id": 76,
+      "rating": 2.92
+    },
+    {
+      "id": 172,
+      "rating": 2.92
+    },
+    {
+      "id": 190,
+      "rating": 2.93
+    },
+    {
+      "id": 115,
+      "rating": 2.97
+    },
+    {
+      "id": 46,
+      "rating": 3.01
+    },
+    {
+      "id": 158,
+      "rating": 3.02
+    },
+    {
+      "id": 57,
+      "rating": 3.04
+    },
+    {
+      "id": 178,
+      "rating": 3.05
+    },
+    {
+      "id": 188,
+      "rating": 3.05
+    },
+    {
+      "id": 133,
+      "rating": 3.06
+    },
+    {
+      "id": 40,
+      "rating": 3.08
+    },
+    {
+      "id": 55,
+      "rating": 3.09
+    },
+    {
+      "id": 63,
+      "rating": 3.09
+    },
+    {
+      "id": 58,
+      "rating": 3.11
+    },
+    {
+      "id": 18,
+      "rating": 3.13
+    },
+    {
+      "id": 43,
+      "rating": 3.16
+    },
+    {
+      "id": 120,
+      "rating": 3.16
+    },
+    {
+      "id": 143,
+      "rating": 3.17
+    },
+    {
+      "id": 38,
+      "rating": 3.18
+    },
+    {
+      "id": 84,
+      "rating": 3.18
+    },
+    {
+      "id": 159,
+      "rating": 3.18
+    },
+    {
+      "id": 19,
+      "rating": 3.19
+    },
+    {
+      "id": 118,
+      "rating": 3.19
+    },
+    {
+      "id": 60,
+      "rating": 3.21
+    },
+    {
+      "id": 71,
+      "rating": 3.22
+    },
+    {
+      "id": 165,
+      "rating": 3.23
+    },
+    {
+      "id": 25,
+      "rating": 3.25
+    },
+    {
+      "id": 189,
+      "rating": 3.25
+    },
+    {
+      "id": 64,
+      "rating": 3.26
+    },
+    {
+      "id": 187,
+      "rating": 3.26
+    },
+    {
+      "id": 48,
+      "rating": 3.27
+    },
+    {
+      "id": 147,
+      "rating": 3.28
+    },
+    {
+      "id": 131,
+      "rating": 3.3
+    },
+    {
+      "id": 175,
+      "rating": 3.36
+    },
+    {
+      "id": 28,
+      "rating": 3.39
+    },
+    {
+      "id": 72,
+      "rating": 3.4
+    },
+    {
+      "id": 122,
+      "rating": 3.41
+    },
+    {
+      "id": 85,
+      "rating": 3.46
+    },
+    {
+      "id": 101,
+      "rating": 3.47
+    },
+    {
+      "id": 134,
+      "rating": 3.5
+    },
+    {
+      "id": 126,
+      "rating": 3.51
+    },
+    {
+      "id": 194,
+      "rating": 3.52
+    },
+    {
+      "id": 31,
+      "rating": 3.53
+    },
+    {
+      "id": 142,
+      "rating": 3.53
+    },
+    {
+      "id": 47,
+      "rating": 3.55
+    },
+    {
+      "id": 110,
+      "rating": 3.55
+    },
+    {
+      "id": 183,
+      "rating": 3.57
+    },
+    {
+      "id": 15,
+      "rating": 3.59
+    },
+    {
+      "id": 135,
+      "rating": 3.6
+    },
+    {
+      "id": 105,
+      "rating": 3.62
+    },
+    {
+      "id": 108,
+      "rating": 3.62
+    },
+    {
+      "id": 171,
+      "rating": 3.62
+    },
+    {
+      "id": 83,
+      "rating": 3.64
+    },
+    {
+      "id": 177,
+      "rating": 3.64
+    },
+    {
+      "id": 69,
+      "rating": 3.65
+    },
+    {
+      "id": 78,
+      "rating": 3.65
+    },
+    {
+      "id": 26,
+      "rating": 3.66
+    },
+    {
+      "id": 97,
+      "rating": 3.66
+    },
+    {
+      "id": 102,
+      "rating": 3.68
+    },
+    {
+      "id": 53,
+      "rating": 3.7
+    },
+    {
+      "id": 129,
+      "rating": 3.7
+    },
+    {
+      "id": 161,
+      "rating": 3.72
+    },
+    {
+      "id": 24,
+      "rating": 3.78
+    },
+    {
+      "id": 8,
+      "rating": 3.8
+    },
+    {
+      "id": 191,
+      "rating": 3.83
+    },
+    {
+      "id": 153,
+      "rating": 3.84
+    },
+    {
+      "id": 61,
+      "rating": 3.86
+    },
+    {
+      "id": 155,
+      "rating": 3.86
+    },
+    {
+      "id": 94,
+      "rating": 3.87
+    },
+    {
+      "id": 89,
+      "rating": 3.88
+    },
+    {
+      "id": 111,
+      "rating": 3.88
+    },
+    {
+      "id": 50,
+      "rating": 3.9
+    },
+    {
+      "id": 12,
+      "rating": 3.92
+    },
+    {
+      "id": 29,
+      "rating": 3.94
+    },
+    {
+      "id": 117,
+      "rating": 3.94
+    },
+    {
+      "id": 125,
+      "rating": 3.94
+    },
+    {
+      "id": 79,
+      "rating": 3.95
+    },
+    {
+      "id": 9,
+      "rating": 3.96
+    },
+    {
+      "id": 139,
+      "rating": 3.96
+    },
+    {
+      "id": 182,
+      "rating": 3.96
+    },
+    {
+      "id": 27,
+      "rating": 3.97
+    },
+    {
+      "id": 114,
+      "rating": 3.98
+    },
+    {
+      "id": 59,
+      "rating": 4.02
+    },
+    {
+      "id": 74,
+      "rating": 4.03
+    },
+    {
+      "id": 152,
+      "rating": 4.03
+    },
+    {
+      "id": 52,
+      "rating": 4.05
+    },
+    {
+      "id": 166,
+      "rating": 4.05
+    },
+    {
+      "id": 167,
+      "rating": 4.05
+    },
+    {
+      "id": 151,
+      "rating": 4.06
+    },
+    {
+      "id": 21,
+      "rating": 4.07
+    },
+    {
+      "id": 170,
+      "rating": 4.07
+    },
+    {
+      "id": 56,
+      "rating": 4.11
+    },
+    {
+      "id": 123,
+      "rating": 4.12
+    },
+    {
+      "id": 100,
+      "rating": 4.15
+    },
+    {
+      "id": 104,
+      "rating": 4.15
+    },
+    {
+      "id": 162,
+      "rating": 4.17
+    },
+    {
+      "id": 36,
+      "rating": 4.18
+    },
+    {
+      "id": 16,
+      "rating": 4.19
+    },
+    {
+      "id": 93,
+      "rating": 4.19
+    },
+    {
+      "id": 37,
+      "rating": 4.2
+    },
+    {
+      "id": 128,
+      "rating": 4.2
+    },
+    {
+      "id": 77,
+      "rating": 4.24
+    },
+    {
+      "id": 107,
+      "rating": 4.24
+    },
+    {
+      "id": 193,
+      "rating": 4.24
+    },
+    {
+      "id": 127,
+      "rating": 4.25
+    },
+    {
+      "id": 7,
+      "rating": 4.26
+    },
+    {
+      "id": 136,
+      "rating": 4.26
+    },
+    {
+      "id": 148,
+      "rating": 4.3
+    },
+    {
+      "id": 5,
+      "rating": 4.32
+    },
+    {
+      "id": 4,
+      "rating": 4.36
+    },
+    {
+      "id": 6,
+      "rating": 4.37
+    },
+    {
+      "id": 132,
+      "rating": 4.4
+    },
+    {
+      "id": 184,
+      "rating": 4.4
+    },
+    {
+      "id": 149,
+      "rating": 4.41
+    },
+    {
+      "id": 154,
+      "rating": 4.41
+    },
+    {
+      "id": 70,
+      "rating": 4.42
+    },
+    {
+      "id": 109,
+      "rating": 4.43
+    },
+    {
+      "id": 49,
+      "rating": 4.46
+    },
+    {
+      "id": 17,
+      "rating": 4.47
+    },
+    {
+      "id": 181,
+      "rating": 4.48
+    },
+    {
+      "id": 119,
+      "rating": 4.51
+    },
+    {
+      "id": 179,
+      "rating": 4.52
+    },
+    {
+      "id": 44,
+      "rating": 4.53
+    },
+    {
+      "id": 22,
+      "rating": 4.55
+    },
+    {
+      "id": 156,
+      "rating": 4.55
+    },
+    {
+      "id": 51,
+      "rating": 4.56
+    },
+    {
+      "id": 130,
+      "rating": 4.58
+    },
+    {
+      "id": 141,
+      "rating": 4.6
+    },
+    {
+      "id": 75,
+      "rating": 4.62
+    },
+    {
+      "id": 103,
+      "rating": 4.62
+    },
+    {
+      "id": 54,
+      "rating": 4.63
+    },
+    {
+      "id": 3,
+      "rating": 4.64
+    },
+    {
+      "id": 140,
+      "rating": 4.66
+    },
+    {
+      "id": 150,
+      "rating": 4.66
+    },
+    {
+      "id": 45,
+      "rating": 4.67
+    },
+    {
+      "id": 160,
+      "rating": 4.68
+    },
+    {
+      "id": 92,
+      "rating": 4.69
+    },
+    {
+      "id": 144,
+      "rating": 4.69
+    },
+    {
+      "id": 62,
+      "rating": 4.71
+    },
+    {
+      "id": 145,
+      "rating": 4.73
+    },
+    {
+      "id": 39,
+      "rating": 4.75
+    },
+    {
+      "id": 11,
+      "rating": 4.77
+    },
+    {
+      "id": 88,
+      "rating": 4.77
+    },
+    {
+      "id": 91,
+      "rating": 4.77
+    },
+    {
+      "id": 163,
+      "rating": 4.77
+    },
+    {
+      "id": 20,
+      "rating": 4.8
+    },
+    {
+      "id": 35,
+      "rating": 4.81
+    },
+    {
+      "id": 34,
+      "rating": 4.82
+    },
+    {
+      "id": 66,
+      "rating": 4.82
+    },
+    {
+      "id": 73,
+      "rating": 4.87
+    },
+    {
+      "id": 14,
+      "rating": 4.88
+    },
+    {
+      "id": 180,
+      "rating": 4.88
+    },
+    {
+      "id": 90,
+      "rating": 4.9
+    },
+    {
+      "id": 113,
+      "rating": 4.91
+    },
+    {
+      "id": 137,
+      "rating": 4.91
+    },
+    {
+      "id": 173,
+      "rating": 4.92
+    },
+    {
+      "id": 186,
+      "rating": 4.92
+    },
+    {
+      "id": 30,
+      "rating": 4.93
+    },
+    {
+      "id": 65,
+      "rating": 4.93
+    },
+    {
+      "id": 33,
+      "rating": 4.95
+    },
+    {
+      "id": 42,
+      "rating": 4.96
+    },
+    {
+      "id": 95,
+      "rating": 4.97
+    },
+    {
+      "id": 80,
+      "rating": 4.98
+    },
+    {
+      "id": 99,
+      "rating": 4.99
+    }
+  ],
+  "total": 194,
+  "skip": 0,
+  "limit": 194
+}

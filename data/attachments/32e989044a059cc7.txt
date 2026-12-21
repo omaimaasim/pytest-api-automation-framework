@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/1
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 570e4822c880437e82e0f87ea5a081d4
+
+{
+  "id": 1,
+  "name": "Dylan Murphy",
+  "email": "autotest_1ac82660_gw1_user_2@example.test",
+  "age": 25,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:01.340531+00:00"
+}

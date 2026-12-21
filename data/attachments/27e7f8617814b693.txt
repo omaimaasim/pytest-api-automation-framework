@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:45267/graphql -H 'accept: */*' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'x-request-id: ce39efa163e64b7d8426383052fd78e4' -H 'content-type: application/json' --data-raw '{"query": "query GetUser($id: Int!) { user(id: $id) { id name email role } }", "variables": {"id": 1}}'

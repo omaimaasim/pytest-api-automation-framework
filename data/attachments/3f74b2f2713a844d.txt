@@ -1,0 +1,51 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:16 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"10c-47/luvYVfJdYtPlnDEwFZKkevBU"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1797840026
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2BN1rP3ZpTDXdZAmINFeMBiKl7bLBI44glUf8ReHwe6Y4Ek4YopuxmzSVSZp5zt5XgNWnmrjYSnqWpj21XYH0sSXVwGyUJNxnwS2bdPgR68Y5uT9%2B9NsdjpjX1VcATub6"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6d55a24ca69d840-IAD
+
+{
+  "products": [
+    {
+      "id": 190,
+      "title": "IWC Ingenieur Automatic Steel"
+    },
+    {
+      "id": 191,
+      "title": "Rolex Cellini Moonphase"
+    },
+    {
+      "id": 192,
+      "title": "Rolex Datejust Women"
+    },
+    {
+      "id": 193,
+      "title": "Watch Gold for Women"
+    },
+    {
+      "id": 194,
+      "title": "Women's Wrist Watch"
+    }
+  ],
+  "total": 194,
+  "skip": 189,
+  "limit": 5
+}

@@ -1,0 +1,20 @@
+HTTP 200
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 121
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ada5debd61d24f0b9a28a0f748b895ec
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Anthony Kaufman Jr.",
+      "email": "autotest_1ac82660_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

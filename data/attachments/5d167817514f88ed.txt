@@ -1,1 +1,0 @@
-curl -X GET https://dummyjson.com/auth/me -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: e3d8753ff3114e57afe04fa7e786e248' -H 'authorization: ***MASKED***' -H 'cookie: ***MASKED***'

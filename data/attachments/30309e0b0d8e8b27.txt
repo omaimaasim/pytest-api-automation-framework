@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 21 Dec 2026 08:00:01 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/11
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c3bde15af46840078c821181251cd88c
+
+{
+  "id": 11,
+  "name": "Suzanne Marion",
+  "email": "autotest_1ac82660_gw1_user_14@example.test",
+  "age": 24,
+  "role": "user",
+  "created_at": "2026-12-21T08:00:01.740044+00:00"
+}

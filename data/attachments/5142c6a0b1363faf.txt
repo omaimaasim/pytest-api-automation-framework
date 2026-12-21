@@ -1,9 +1,0 @@
-HTTP 204
-date: Sun, 20 Dec 2026 10:10:01 GMT
-server: uvicorn
-x-content-type-options: nosniff
-x-frame-options: DENY
-cache-control: no-store
-x-request-id: 473626be58164647bb581242f467d0cc
-
-<0 bytes of unknown type>

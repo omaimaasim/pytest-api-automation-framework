@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category-list
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category-list -> 200 in 119 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/categories
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/categories -> 200 in 122 ms (attempts: 1)
