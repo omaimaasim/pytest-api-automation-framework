@@ -1,0 +1,26 @@
+HTTP 403
+date: Tue, 22 Dec 2026 08:07:02 GMT
+content-type: application/json; charset=utf-8
+content-length: 35
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"23-pPrdIf6OEYUEvqJKlUDSyBAT260"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1797926828
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Y66LNke%2FvK0vv%2FR4VqtQulr2cMtVceUE5TElj0uOhxNLHmVLxj5cxrpLlgHiCFGQfvHzpytFbKyPljSOulStTTwX2ww9cYAic%2BF0m5hm%2BMnCcBQyWv3%2BTMRarVjVhl%2FN"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6dda16d2b7fa341-SEA
+
+{
+  "message": "Invalid refresh token"
+}

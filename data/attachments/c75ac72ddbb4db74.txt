@@ -1,0 +1,25 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 139
+content-type: application/json
+location: /orders/18
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e939fe92c5af4c73804df08404d1b2ff
+
+{
+  "id": 18,
+  "user_id": 17,
+  "items": [
+    {
+      "sku": "BULK-1",
+      "quantity": 100,
+      "unit_price": "99.99"
+    }
+  ],
+  "currency": "USD",
+  "total": "9999.00",
+  "status": "created"
+}

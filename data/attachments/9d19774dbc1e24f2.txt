@@ -1,1 +1,0 @@
-curl -X GET 'http://127.0.0.1:58847/users?search=%27+OR+%271%27%3D%271' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: b27ee120381d4cfe9f54705792fa30ef' -H 'authorization: ***MASKED***'

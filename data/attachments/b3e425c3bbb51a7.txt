@@ -1,0 +1,16 @@
+HTTP 409
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 79
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 87b6119629e44cd4afd7bc19890fe0f6
+
+{
+  "error": {
+    "code": "invalid_state",
+    "message": "Order is paid and cannot be paid"
+  }
+}

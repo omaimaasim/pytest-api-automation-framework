@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/24
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 84739e336c204fb89374a1822e6f0618
+
+{
+  "id": 24,
+  "name": "Tyler Wilkins",
+  "email": "autotest_34143e9d_gw3_case_19@example.test",
+  "age": 86,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.913156+00:00"
+}

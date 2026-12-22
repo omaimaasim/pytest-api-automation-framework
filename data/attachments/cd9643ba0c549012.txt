@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> POST https://dummyjson.com/auth/refresh
-INFO     apiframework.http:client.py:213 <- POST https://dummyjson.com/auth/refresh -> 403 in 141 ms (attempts: 1)

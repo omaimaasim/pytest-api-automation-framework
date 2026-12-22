@@ -1,1 +1,0 @@
-curl -X PUT http://127.0.0.1:45267/users -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: ef6be52b76624fe88876e278e67c9d68' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{}'

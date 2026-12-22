@@ -1,0 +1,1 @@
+curl -X PATCH http://127.0.0.1:35903/users -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 97f90225070e49d987f09eba8b699ac1' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{}'

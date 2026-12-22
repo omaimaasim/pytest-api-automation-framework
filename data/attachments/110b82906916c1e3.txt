@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> DELETE https://dummyjson.com/products/2
+INFO     apiframework.http:client.py:213 <- DELETE https://dummyjson.com/products/2 -> 200 in 188 ms (attempts: 1)

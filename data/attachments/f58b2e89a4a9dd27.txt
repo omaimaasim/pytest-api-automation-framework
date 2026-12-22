@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/27
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: bb18dd1f1c364581995d1143c7fbc7f9
+
+{
+  "id": 27,
+  "name": "William Singh",
+  "email": "autotest_34143e9d_gw3_user_24@example.test",
+  "age": 28,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.955489+00:00"
+}

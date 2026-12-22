@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+location: /users/17
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 86e1f98702d345c89d7d5f9211996012
+
+{
+  "id": 17,
+  "name": "Barbara Franklin",
+  "email": "autotest_34143e9d_gw2_user_12@example.test",
+  "age": 72,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.860005+00:00"
+}

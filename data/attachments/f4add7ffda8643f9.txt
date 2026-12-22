@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:59893/users?role=root
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:59893/users?role=root -> 422 in 3 ms (attempts: 1)

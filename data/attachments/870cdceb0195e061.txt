@@ -1,1 +1,0 @@
-curl -X GET 'https://dummyjson.com/products/search?q=iphone&limit=0' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 9cac450076ab489fae2b2ac9d3dc5045'

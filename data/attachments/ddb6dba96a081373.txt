@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+location: /users/29
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 02f62571412e48089f25cc9dad31e2a2
+
+{
+  "id": 29,
+  "name": "Sabrina Gonzales",
+  "email": "autotest_34143e9d_gw3_user_26@example.test",
+  "age": 33,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.980177+00:00"
+}

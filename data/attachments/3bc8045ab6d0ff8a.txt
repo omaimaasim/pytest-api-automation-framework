@@ -1,1 +1,0 @@
-curl -X DELETE http://127.0.0.1:35181/users/3 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: d08dc8a33e2f4ff9b2cb9d04031bfe2c' -H 'authorization: ***MASKED***'

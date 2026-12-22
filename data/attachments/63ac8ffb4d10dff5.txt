@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/21
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: af0f646e6bb94a568734310404475447
+
+{
+  "id": 21,
+  "name": "Zachary Rogers",
+  "email": "autotest_34143e9d_gw3_user_15@example.test",
+  "age": 71,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.649548+00:00"
+}

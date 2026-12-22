@@ -1,0 +1,18 @@
+HTTP 200
+date: Tue, 22 Dec 2026 08:06:53 GMT
+server: uvicorn
+content-length: 152
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 35b2dc2cd67f483999ede91558a8b1f6
+
+{
+  "id": 20,
+  "name": "John Cruz",
+  "email": "autotest_34143e9d_gw1_user_25@example.test",
+  "age": 77,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:54.204532+00:00"
+}

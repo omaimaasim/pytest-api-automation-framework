@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 152
+content-type: application/json
+location: /users/22
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: acb1b43a26764e54aaef8021af056897
+
+{
+  "id": 22,
+  "name": "Chad Reed",
+  "email": "autotest_34143e9d_gw3_user_16@example.test",
+  "age": 77,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.687851+00:00"
+}

@@ -1,0 +1,22 @@
+HTTP 422
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 38386c96c3a34c28b6cb4ec87d5e1bcd
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "name",
+        "issue": "String should have at most 50 characters"
+      }
+    ]
+  }
+}

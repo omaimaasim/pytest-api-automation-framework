@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> PUT https://dummyjson.com/products/1
+INFO     apiframework.http:client.py:213 <- PUT https://dummyjson.com/products/1 -> 200 in 202 ms (attempts: 1)

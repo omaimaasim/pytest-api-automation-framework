@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 22 Dec 2026 08:06:52 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/20
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: d4505963e7504ccdaaaaf2a096b03fd2
+
+{
+  "id": 20,
+  "name": "Jeanette Rose",
+  "email": "autotest_34143e9d_gw3_user_14@example.test",
+  "age": 83,
+  "role": "user",
+  "created_at": "2026-12-22T08:06:52.630707+00:00"
+}
