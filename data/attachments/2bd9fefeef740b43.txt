@@ -1,0 +1,17 @@
+HTTP 401
+date: Wed, 23 Dec 2026 07:58:28 GMT
+server: uvicorn
+www-authenticate: Bearer
+content-length: 65
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: bdbc70c6cc3b4a41bc0e7e82c07e550a
+
+{
+  "error": {
+    "code": "invalid_token",
+    "message": "Token is not valid"
+  }
+}

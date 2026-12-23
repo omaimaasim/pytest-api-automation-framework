@@ -1,0 +1,22 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:56515/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:56515/users -> 201 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:56515/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:56515/users -> 201 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:56515/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:56515/users -> 201 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/users?page=1&size=2
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/users?page=1&size=2 -> 200 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/users?page=2&size=2
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/users?page=2&size=2 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/users?page=3&size=2
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/users?page=3&size=2 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/users?page=1&size=2
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/users?page=1&size=2 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/users?page=2&size=2
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/users?page=2&size=2 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:56515/users/30
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:56515/users/30 -> 204 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:56515/users/29
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:56515/users/29 -> 204 in 3 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:56515/users/28
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:56515/users/28 -> 204 in 3 ms (attempts: 1)

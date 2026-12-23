@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/search?q=phone
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/search?q=phone -> 200 in 32 ms (attempts: 1)

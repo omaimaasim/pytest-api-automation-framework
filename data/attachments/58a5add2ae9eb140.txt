@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/26
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 9b29a542813b471da6114b524e617354
+
+{
+  "id": 26,
+  "name": "Casey Prince",
+  "email": "autotest_513364b0_gw3_user_23@example.test",
+  "age": 40,
+  "role": "user",
+  "created_at": "2026-12-23T07:58:28.277395+00:00"
+}

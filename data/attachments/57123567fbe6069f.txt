@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/0
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/0 -> 404 in 190 ms (attempts: 1)

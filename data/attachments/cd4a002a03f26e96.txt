@@ -1,0 +1,20 @@
+HTTP 200
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 114
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5c93072ea9dd4cc0899cd9f1522a5f87
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Bobby Larson",
+      "email": "autotest_513364b0_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

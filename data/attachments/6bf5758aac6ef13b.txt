@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/2
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 58e76c2020174590a81c72ec7fe47bba
+
+{
+  "id": 2,
+  "name": "Erica Anderson",
+  "email": "autotest_513364b0_gw1_user_3@example.test",
+  "age": 26,
+  "role": "user",
+  "created_at": "2026-12-23T07:58:27.642907+00:00"
+}

@@ -1,0 +1,16 @@
+HTTP 415
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 93
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f2f51e33e8a04d3d8f79cb34922d82af
+
+{
+  "error": {
+    "code": "unsupported_media_type",
+    "message": "Content-Type must be application/json"
+  }
+}

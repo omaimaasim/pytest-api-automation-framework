@@ -1,0 +1,16 @@
+HTTP 403
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 77
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c785c5b32eb34ee6b95e04d321c67163
+
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Only admins can create admin users"
+  }
+}

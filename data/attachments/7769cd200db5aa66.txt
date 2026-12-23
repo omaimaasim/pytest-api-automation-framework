@@ -1,4 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/users/filter?key=username&value=emilys&select=username%2Cpassword
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/users/filter?key=username&value=emilys&select=username%2Cpassword -> 200 in 216 ms (attempts: 1)
-INFO     apiframework.http:client.py:203 -> POST https://dummyjson.com/auth/login
-INFO     apiframework.http:client.py:213 <- POST https://dummyjson.com/auth/login -> 400 in 196 ms (attempts: 1)

@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 189
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 31b3c2b9c64746a6a77c702a3492e084
+
+{
+  "id": 3,
+  "name": "Наталья Вадимовна Петрова",
+  "email": "autotest_513364b0_gw2_user_3@example.test",
+  "age": 26,
+  "role": "user",
+  "created_at": "2026-12-23T07:58:27.723843+00:00"
+}

@@ -1,0 +1,26 @@
+HTTP 400
+date: Wed, 23 Dec 2026 07:58:39 GMT
+content-type: application/json; charset=utf-8
+content-length: 59
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"3b-W82Jtubg5UX6wABGYJ7V7EFU7/M"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 94
+x-ratelimit-reset: 1798012729
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nJeUy2yev91aUX%2FXgmp1jVQQRzbftMZyR6OCLMM0DhhR29FE%2FqmcYm91hjQvyaEf34BlkgIJJqDORIlE0nWDICPNWvZS9GiWsOuCZaeLd17j3tyCRAxIEiI9DPz2KPQg"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6e5d28b1a0a8bda-IAD
+
+{
+  "message": "Invalid 'limit' - should be a positive number"
+}

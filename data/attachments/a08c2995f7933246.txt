@@ -1,1 +1,0 @@
-curl -X PATCH http://127.0.0.1:59893/users/34 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: cfaa3f507c064fa2beb0f950e4d12c25' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"email": "autotest_34143e9d_gw3_user_36@example.test"}'

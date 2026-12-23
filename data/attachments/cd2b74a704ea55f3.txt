@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products?sortBy=no_such_field&limit=1
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products?sortBy=no_such_field&limit=1 -> 200 in 24 ms (attempts: 1)

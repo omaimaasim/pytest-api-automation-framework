@@ -1,0 +1,17 @@
+HTTP 401
+date: Wed, 23 Dec 2026 07:58:28 GMT
+server: uvicorn
+www-authenticate: Bearer
+content-length: 69
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: fbbdcfef3efc44b3b1e3814310396680
+
+{
+  "error": {
+    "code": "unauthenticated",
+    "message": "Missing bearer token"
+  }
+}

@@ -1,0 +1,22 @@
+HTTP 422
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6b514f4df228440d9b802827c60829fa
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "items.0.unit_price",
+        "issue": "Input should be greater than 0"
+      }
+    ]
+  }
+}

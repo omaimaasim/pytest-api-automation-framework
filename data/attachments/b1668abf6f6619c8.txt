@@ -1,1 +1,0 @@
-curl -X GET http://127.0.0.1:39931/users/999999 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: bd29ca9f759e4e4699d20469aabe22e5' -H 'authorization: ***MASKED***'

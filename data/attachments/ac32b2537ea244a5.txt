@@ -1,0 +1,22 @@
+HTTP 422
+date: Wed, 23 Dec 2026 07:58:28 GMT
+server: uvicorn
+content-length: 145
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: bd73a3c565de4e40a4c8501f99d8acf8
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "name",
+        "issue": "Input should be a valid string"
+      }
+    ]
+  }
+}

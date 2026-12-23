@@ -1,0 +1,25 @@
+HTTP 200
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 193
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7c39c4fdd2b145a1ba3b5d4ed38d3a79
+
+{
+  "items": [
+    {
+      "id": 6,
+      "name": "Peter Mcgee",
+      "email": "autotest_513364b0_gw1_user_8@example.test",
+      "age": 18,
+      "role": "user",
+      "created_at": "2026-12-23T07:58:27.744615+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "total": 1
+}

@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 23 Dec 2026 07:58:27 GMT
+server: uvicorn
+content-length: 160
+content-type: application/json
+location: /users/23
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 53e0ccd22b4b483c85f14d54f75b853a
+
+{
+  "id": 23,
+  "name": "Kimberly Petersen",
+  "email": "autotest_513364b0_gw2_user_22@example.test",
+  "age": 18,
+  "role": "user",
+  "created_at": "2026-12-23T07:58:28.251964+00:00"
+}
