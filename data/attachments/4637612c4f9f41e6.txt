@@ -1,0 +1,24 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 124
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: fb58e4b379a642d787ab5eb9cdf6f07c
+
+{
+  "data": null,
+  "errors": [
+    {
+      "message": "Cannot query field 'password' on type 'GqlUser'.",
+      "locations": [
+        {
+          "line": 1,
+          "column": 17
+        }
+      ]
+    }
+  ]
+}

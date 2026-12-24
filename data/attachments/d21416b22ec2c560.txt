@@ -1,0 +1,86 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:59:02 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+etag: W/"5f5-koPvwxM7iFLvRpDBF2iftOFDTYE"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 58
+x-ratelimit-reset: 1798099147
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=aqHK1A1IYD2XWSSmK%2BvLdczFH%2BGuaCT5ewunZG%2FYXSYjphIrmHCv8m%2FZvTkxcg6YGOp2Gd4tTvOk0Os6aZ%2FC943IvFaQwpoiCCeeivv5DY%2FzHrML%2BVXKU7dlKqASwFU3"}]}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6ee10782e14072c-MSP
+
+{
+  "id": 3,
+  "title": "Powder Canister",
+  "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+  "category": "beauty",
+  "price": 14.99,
+  "discountPercentage": 9.84,
+  "rating": 4.64,
+  "stock": 89,
+  "tags": [
+    "beauty",
+    "face powder"
+  ],
+  "brand": "Velvet Touch",
+  "sku": "BEA-VEL-POW-003",
+  "weight": 8,
+  "dimensions": {
+    "width": 29.27,
+    "height": 27.93,
+    "depth": 20.59
+  },
+  "warrantyInformation": "3 months warranty",
+  "shippingInformation": "Ships in 1-2 business days",
+  "availabilityStatus": "In Stock",
+  "reviews": [
+    {
+      "rating": 4,
+      "comment": "Would buy again!",
+      "date": "2025-04-30T09:41:02.053Z",
+      "reviewerName": "Alexander Jones",
+      "reviewerEmail": "alexander.jones@x.dummyjson.com"
+    },
+    {
+      "rating": 5,
+      "comment": "Highly impressed!",
+      "date": "2025-04-30T09:41:02.053Z",
+      "reviewerName": "Elijah Cruz",
+      "reviewerEmail": "elijah.cruz@x.dummyjson.com"
+    },
+    {
+      "rating": 1,
+      "comment": "Very dissatisfied!",
+      "date": "2025-04-30T09:41:02.053Z",
+      "reviewerName": "Avery Perez",
+      "reviewerEmail": "avery.perez@x.dummyjson.com"
+    }
+  ],
+  "returnPolicy": "No return policy",
+  "minimumOrderQuantity": 22,
+  "meta": {
+    "createdAt": "2025-01-08T18:30:12.844Z",
+    "updatedAt": "2025-11-26T14:49:26.980Z",
+    "barcode": "8418883906837",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+  },
+  "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  ],
+  "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+  "isDeleted": true,
+  "deletedOn": "2026-12-24T07:59:02.450Z"
+}

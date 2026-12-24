@@ -1,0 +1,16 @@
+HTTP 409
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 99
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 56fabe1cbdc748bc9f40d01fc7fefcf5
+
+{
+  "error": {
+    "code": "has_open_orders",
+    "message": "Cancel or pay open orders before deleting the user"
+  }
+}

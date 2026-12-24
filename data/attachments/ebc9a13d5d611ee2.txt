@@ -1,0 +1,20 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 112
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: b9b27e02887f4727ba9a39257012491d
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Gary Hicks",
+      "email": "autotest_a1336116_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

@@ -1,6 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/unstable?key=autotest_513364b0_gw3_u_17&fail_times=2
-WARNING  apiframework.http:client.py:178 GET /unstable -> 503; retrying in 0.05s
-INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/unstable?key=autotest_513364b0_gw3_u_17&fail_times=2 (retry 1)
-WARNING  apiframework.http:client.py:178 GET /unstable -> 503; retrying in 0.10s
-INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:56515/unstable?key=autotest_513364b0_gw3_u_17&fail_times=2 (retry 2)
-INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:56515/unstable?key=autotest_513364b0_gw3_u_17&fail_times=2 -> 200 in 4 ms (attempts: 3)

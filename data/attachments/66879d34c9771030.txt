@@ -1,1 +1,0 @@
-curl -X POST http://127.0.0.1:53201/orders/10/pay -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: ce1cb7bc46194e3abd6ccb78f823f894' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"method": "card"}'

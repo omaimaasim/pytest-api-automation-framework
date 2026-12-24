@@ -1,0 +1,16 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 41
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: b1861f0af2004b28bfeccbb3ab3104dc
+
+{
+  "items": [],
+  "page": 1,
+  "size": 10,
+  "total": 0
+}

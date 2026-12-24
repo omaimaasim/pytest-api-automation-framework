@@ -1,0 +1,16 @@
+HTTP 401
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 69
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c728cb3cbfa544009ee11b9cf99fc248
+
+{
+  "error": {
+    "code": "invalid_api_key",
+    "message": "API key is not valid"
+  }
+}

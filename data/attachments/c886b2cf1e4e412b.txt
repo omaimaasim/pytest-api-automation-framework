@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 158
+content-type: application/json
+location: /users/11
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 149ff9592e6d4d94ac7f926e3711321a
+
+{
+  "id": 11,
+  "name": "Michael Martinez",
+  "email": "autotest_a1336116_gw3_user_7@example.test",
+  "age": 52,
+  "role": "user",
+  "created_at": "2026-12-24T07:58:47.240694+00:00"
+}

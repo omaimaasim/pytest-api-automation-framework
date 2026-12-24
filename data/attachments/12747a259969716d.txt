@@ -1,1 +1,0 @@
-curl -X GET 'https://dummyjson.com/products/category/fragrances?limit=1&select=id' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 56e28e5d0fb1441198be21ac8f683200'

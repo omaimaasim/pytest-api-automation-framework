@@ -1,0 +1,13 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:47 GMT
+server: uvicorn
+content-length: 15
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 9ef2673819f94ae78c17c9bf07445ac1
+
+{
+  "status": "ok"
+}

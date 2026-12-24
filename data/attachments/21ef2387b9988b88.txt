@@ -1,0 +1,18 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 172
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 909c472db69547cd9254f821a2636a75
+
+{
+  "id": 2,
+  "name": "प्रभु खत्री",
+  "email": "autotest_a1336116_gw2_user_2@example.test",
+  "age": 74,
+  "role": "user",
+  "created_at": "2026-12-24T07:58:47.113149+00:00"
+}

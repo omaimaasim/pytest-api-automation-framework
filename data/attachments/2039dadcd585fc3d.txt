@@ -1,0 +1,26 @@
+HTTP 400
+date: Thu, 24 Dec 2026 07:58:59 GMT
+content-type: application/json; charset=utf-8
+content-length: 33
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"21-dBEoW0UmTF+EGUMaprEp9/8zNNA"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1798099147
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=l62GVZF3DrJR7EWZnAWbB19iYLFYuTZXCoFBJYF%2FEnkcjwGGYVvKBv1%2BmT9gPCdIgu8u%2Fh4a4FY7hSpTJBfaOHqnTSTtu4oUPuUAMfDDTmr9fURvSx%2BVKP0jXbI2vRCL"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ee10632e114ca9-MSP
+
+{
+  "message": "Invalid credentials"
+}

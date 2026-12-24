@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:47721/users
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:47721/users -> 405 in 3 ms (attempts: 1)

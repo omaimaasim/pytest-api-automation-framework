@@ -1,0 +1,22 @@
+HTTP 422
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 130
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f8a9aed3b4c040c997508cd20ab07e80
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "email",
+        "issue": "Field required"
+      }
+    ]
+  }
+}

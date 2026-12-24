@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 24 Dec 2026 07:58:46 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/1
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4cdcbdb57e43460f86e26f7cae4aa09c
+
+{
+  "id": 1,
+  "name": "William Tanner",
+  "email": "autotest_a1336116_gw3_user_1@example.test",
+  "age": 90,
+  "role": "user",
+  "created_at": "2026-12-24T07:58:46.988594+00:00"
+}

@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> PATCH https://dummyjson.com/products/1
-INFO     apiframework.http:client.py:213 <- PATCH https://dummyjson.com/products/1 -> 200 in 10 ms (attempts: 1)

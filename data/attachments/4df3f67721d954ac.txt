@@ -1,0 +1,31 @@
+HTTP 201
+date: Thu, 24 Dec 2026 07:59:02 GMT
+content-type: application/json; charset=utf-8
+content-length: 152
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"98-YuN1w2fQk7KVz/0XGWpIh+1ZQdA"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 59
+x-ratelimit-reset: 1798099147
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GxXWFz4HEeCAOzaQw%2FXlxgLE7ac8SX3Qz5pULglwGmSSz65ZdDqfMEF8Iy9GT9OI6i0rMlM1GhpWvMHCqYrsT56vQPWc965Z1H4YnMwI%2BWxTIcZovDSoQWBB1iHV%2F2pk"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6ee1077e9c3e18a-MSP
+
+{
+  "id": 195,
+  "title": "autotest_bcc8dd48_gw1_Pencil_1",
+  "price": 12.5,
+  "stock": 10,
+  "description": "Word can agreement protect ten nice but.",
+  "category": "beauty"
+}

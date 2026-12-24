@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:51357/files -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 601c7e04fe594c5e8b7be8b183b1f817' -H 'content-type: multipart/form-data; boundary=98c760e22a9304d4e1e84ee9f7ec58e8' -H 'authorization: ***MASKED***' --data-raw '<multipart body, 1210 bytes>'

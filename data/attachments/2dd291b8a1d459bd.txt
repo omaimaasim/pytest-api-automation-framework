@@ -1,0 +1,25 @@
+HTTP 200
+date: Thu, 24 Dec 2026 07:58:47 GMT
+server: uvicorn
+content-length: 193
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a8c2dbb94a714a26b39e57615aff8ab6
+
+{
+  "items": [
+    {
+      "id": 30,
+      "name": "Amber Lara",
+      "email": "autotest_a1336116_gw3_user_27@example.test",
+      "age": 40,
+      "role": "user",
+      "created_at": "2026-12-24T07:58:47.872166+00:00"
+    }
+  ],
+  "page": 2,
+  "size": 2,
+  "total": 3
+}

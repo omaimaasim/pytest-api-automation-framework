@@ -1,0 +1,8 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:46793/users
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:46793/users -> 201 in 5 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:46793/users/15
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:46793/users/15 -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:46793/users?search=Robert%27%29%3B+DROP+TABLE+users%3B--
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:46793/users?search=Robert%27%29%3B+DROP+TABLE+users%3B-- -> 200 in 4 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:46793/users/15
+INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:46793/users/15 -> 204 in 4 ms (attempts: 1)

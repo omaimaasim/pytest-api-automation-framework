@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 24 Dec 2026 07:58:47 GMT
+server: uvicorn
+content-length: 152
+content-type: application/json
+location: /users/33
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 61ada018f1ab48728239f3d90bae2269
+
+{
+  "id": 33,
+  "name": "Ana Kelly",
+  "email": "autotest_a1336116_gw3_user_36@example.test",
+  "age": 33,
+  "role": "user",
+  "created_at": "2026-12-24T07:58:48.104268+00:00"
+}
