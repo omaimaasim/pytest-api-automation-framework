@@ -1,1 +1,0 @@
-curl -X PATCH https://dummyjson.com/products/1 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: fb09524d5eb1425c9341c17369d213ea' -H 'content-type: application/json' --data-raw '{"title": "Renamed"}'

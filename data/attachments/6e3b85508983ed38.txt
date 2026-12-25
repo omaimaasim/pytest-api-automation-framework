@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/30
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 857e05bcb9d14a3dadd8a382b0711c10
+
+{
+  "id": 30,
+  "name": "William Pierce",
+  "email": "autotest_3ad9b5dc_gw3_user_27@example.test",
+  "age": 22,
+  "role": "user",
+  "created_at": "2026-12-25T08:16:08.935227+00:00"
+}

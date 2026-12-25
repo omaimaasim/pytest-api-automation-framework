@@ -1,0 +1,25 @@
+HTTP 200
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 194
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: d64e5ee3f4b8443fa1b8ab7b38bc66f4
+
+{
+  "items": [
+    {
+      "id": 4,
+      "name": "Tracy Powell",
+      "email": "autotest_3ad9b5dc_gw2_user_4@example.test",
+      "age": 66,
+      "role": "user",
+      "created_at": "2026-12-25T08:16:08.439292+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "total": 1
+}

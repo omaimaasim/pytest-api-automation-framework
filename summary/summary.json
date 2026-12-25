@@ -1,16 +1,16 @@
 {
   "environment": "dummyjson",
-  "run_id": "bcc8dd48",
-  "faker_seed": 705785,
-  "started_at": "2026-12-24T07:58:53+00:00",
-  "duration_s": 12.628995482999997,
+  "run_id": "e206e01d",
+  "faker_seed": 675704,
+  "started_at": "2026-12-25T08:16:12+00:00",
+  "duration_s": 11.232567041000003,
   "commit": "39e5c5e07ff5edbc54176fd74876669d89e13525",
   "report_url": "https://omaimaasim.github.io/pytest-api-automation-framework/",
   "tests": [
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[list]",
       "outcome": "passed",
-      "duration_s": 1.2886144510000008,
+      "duration_s": 0.32072144800000046,
       "markers": [
         "",
         "dummyjson",
@@ -30,7 +30,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[get]",
       "outcome": "passed",
-      "duration_s": 0.23091262799999868,
+      "duration_s": 0.2356025729999942,
       "markers": [
         "",
         "dummyjson",
@@ -50,7 +50,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_login_returns_the_user_and_a_token_pair",
       "outcome": "passed",
-      "duration_s": 1.5541914740000067,
+      "duration_s": 0.6058498650000033,
       "markers": [
         "",
         "auth",
@@ -71,7 +71,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[search]",
       "outcome": "passed",
-      "duration_s": 0.28337349999999617,
+      "duration_s": 0.28126177799999397,
       "markers": [
         "",
         "dummyjson",
@@ -91,7 +91,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_login_response_never_contains_the_password",
       "outcome": "passed",
-      "duration_s": 0.2463481970000032,
+      "duration_s": 0.24620827499999365,
       "markers": [
         "",
         "auth",
@@ -111,7 +111,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[category-list]",
       "outcome": "passed",
-      "duration_s": 0.24370420299998585,
+      "duration_s": 0.24046747100000943,
       "markers": [
         "",
         "category-list",
@@ -129,28 +129,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_me_returns_the_logged_in_user",
-      "outcome": "passed",
-      "duration_s": 0.487500606999987,
-      "markers": [
-        "",
-        "auth",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_auth_and_workflows.py",
-        "test_me_returns_the_logged_in_user",
-        "tests"
-      ],
-      "tc_id": "DJ-AUTH-003",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_delay_parameter_slows_the_response_as_documented",
       "outcome": "passed",
-      "duration_s": 1.2376844620000043,
+      "duration_s": 1.2416529210000036,
       "markers": [
         "",
         "dummyjson",
@@ -167,9 +148,28 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_me_returns_the_logged_in_user",
+      "outcome": "passed",
+      "duration_s": 0.490811788000002,
+      "markers": [
+        "",
+        "auth",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_auth_and_workflows.py",
+        "test_me_returns_the_logged_in_user",
+        "tests"
+      ],
+      "tc_id": "DJ-AUTH-003",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_products_reject_missing_or_invalid_tokens[no-token]",
       "outcome": "passed",
-      "duration_s": 0.09798468900000756,
+      "duration_s": 0.08291190500000312,
       "markers": [
         "",
         "auth",
@@ -190,7 +190,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_products_reject_missing_or_invalid_tokens[invalid-token]",
       "outcome": "passed",
-      "duration_s": 0.09115400300000687,
+      "duration_s": 0.08347899299999995,
       "markers": [
         "",
         "auth",
@@ -211,7 +211,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_product_with_a_token_equals_the_public_product",
       "outcome": "passed",
-      "duration_s": 0.4230910990000041,
+      "duration_s": 0.5767159999999976,
       "markers": [
         "",
         "auth",
@@ -230,7 +230,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_invalid_refresh_token_is_rejected",
       "outcome": "passed",
-      "duration_s": 0.06232716300000618,
+      "duration_s": 0.06249996099999322,
       "markers": [
         "",
         "auth",
@@ -250,7 +250,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_session_workflow_login_use_refresh_and_use_again",
       "outcome": "passed",
-      "duration_s": 0.9877170350000029,
+      "duration_s": 0.9871085300000004,
       "markers": [
         "",
         "auth",
@@ -270,7 +270,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_security_headers_are_present",
       "outcome": "passed",
-      "duration_s": 0.06364708599998892,
+      "duration_s": 0.04740213400000215,
       "markers": [
         "",
         "dummyjson",
@@ -289,7 +289,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_errors_do_not_leak_stack_traces",
       "outcome": "passed",
-      "duration_s": 0.24593370499999168,
+      "duration_s": 0.26237417500000504,
       "markers": [
         "",
         "dummyjson",
@@ -308,7 +308,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_product_matches_the_product_contract",
       "outcome": "passed",
-      "duration_s": 0.35732801600000386,
+      "duration_s": 0.3313766820000055,
       "markers": [
         "",
         "contract",
@@ -325,29 +325,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_browse_workflow_category_to_product_to_search",
-      "outcome": "passed",
-      "duration_s": 0.800839259,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "smoke",
-        "test_auth_and_workflows.py",
-        "test_browse_workflow_category_to_product_to_search",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "DJ-WF-002",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_ids_are_unique_and_skus_are_unique",
       "outcome": "passed",
-      "duration_s": 0.0009654039999986708,
+      "duration_s": 0.0007519970000018361,
       "markers": [
         "",
         "dummyjson",
@@ -365,7 +345,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_add_rejects_a_non_numeric_price",
       "outcome": "xfailed",
-      "duration_s": 0.12611616000000225,
+      "duration_s": 0.1520863349999999,
       "markers": [
         "",
         "dummyjson",
@@ -383,9 +363,29 @@
       "message": "BUG: DJ-002 POST /products/add accepts a text price (201)"
     },
     {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_browse_workflow_category_to_product_to_search",
+      "outcome": "passed",
+      "duration_s": 0.8089353169999995,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_auth_and_workflows.py",
+        "test_browse_workflow_category_to_product_to_search",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "DJ-WF-002",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_rejects_a_negative_price",
       "outcome": "xfailed",
-      "duration_s": 0.20904347999999828,
+      "duration_s": 0.2138075590000028,
       "markers": [
         "",
         "dummyjson",
@@ -405,7 +405,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_login_with_a_wrong_password_returns_401",
       "outcome": "xfailed",
-      "duration_s": 0.3089950049999999,
+      "duration_s": 0.31275470799999994,
       "markers": [
         "",
         "auth",
@@ -426,7 +426,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_unknown_category_returns_404",
       "outcome": "xfailed",
-      "duration_s": 0.049976707000006115,
+      "duration_s": 0.0504918339999918,
       "markers": [
         "",
         "dummyjson",
@@ -446,7 +446,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_unknown_sort_field_returns_400",
       "outcome": "xfailed",
-      "duration_s": 0.24455172499999378,
+      "duration_s": 0.24759742300000198,
       "markers": [
         "",
         "dummyjson",
@@ -466,7 +466,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_same_stock_level_always_has_the_same_availability_status",
       "outcome": "xfailed",
-      "duration_s": 0.0012139710000056425,
+      "duration_s": 0.001001755000004323,
       "markers": [
         "",
         "dummyjson",
@@ -486,7 +486,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_returns_the_full_product[put]",
       "outcome": "xfailed",
-      "duration_s": 0.3294892830000009,
+      "duration_s": 0.34764721799999165,
       "markers": [
         "",
         "dummyjson",
@@ -507,7 +507,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_product_category_is_a_known_category",
       "outcome": "passed",
-      "duration_s": 0.24884552999999698,
+      "duration_s": 0.24536277999999356,
       "markers": [
         "",
         "dummyjson",
@@ -525,7 +525,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_category_has_products",
       "outcome": "passed",
-      "duration_s": 0.0007872409999976071,
+      "duration_s": 0.0006946540000001278,
       "markers": [
         "",
         "dummyjson",
@@ -543,7 +543,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_prices_discounts_ratings_and_quantities_are_in_range",
       "outcome": "passed",
-      "duration_s": 0.0009059150000041427,
+      "duration_s": 0.0007494390000033491,
       "markers": [
         "",
         "dummyjson",
@@ -561,7 +561,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_out_of_stock_means_zero_stock",
       "outcome": "passed",
-      "duration_s": 0.0005892020000075604,
+      "duration_s": 0.0005152380000055246,
       "markers": [
         "",
         "dummyjson",
@@ -579,7 +579,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_reviews_have_ratings_from_1_to_5_and_valid_emails",
       "outcome": "passed",
-      "duration_s": 0.0009993800000032138,
+      "duration_s": 0.0007811589999988655,
       "markers": [
         "",
         "dummyjson",
@@ -597,7 +597,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_created_at_is_not_after_updated_at",
       "outcome": "passed",
-      "duration_s": 0.0006504899999981717,
+      "duration_s": 0.0005601929999983213,
       "markers": [
         "",
         "dummyjson",
@@ -615,7 +615,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_all_media_links_use_https",
       "outcome": "passed",
-      "duration_s": 0.000964925999994648,
+      "duration_s": 0.0006937189999973725,
       "markers": [
         "",
         "dummyjson",
@@ -634,7 +634,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_list_total_matches_the_sum_over_categories",
       "outcome": "passed",
-      "duration_s": 0.7469064140000015,
+      "duration_s": 0.728507479000001,
       "markers": [
         "",
         "dummyjson",
@@ -652,7 +652,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_returns_the_full_product[patch]",
       "outcome": "xfailed",
-      "duration_s": 0.16301616600000557,
+      "duration_s": 0.14465351999999854,
       "markers": [
         "",
         "dummyjson",
@@ -673,7 +673,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[0]",
       "outcome": "passed",
-      "duration_s": 0.2349486970000072,
+      "duration_s": 0.23718687999999588,
       "markers": [
         "",
         "0",
@@ -693,7 +693,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[-1]",
       "outcome": "passed",
-      "duration_s": 0.2595888589999973,
+      "duration_s": 0.24868080600000297,
       "markers": [
         "",
         "-1",
@@ -713,7 +713,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_add_rejects_a_product_without_a_title",
       "outcome": "xfailed",
-      "duration_s": 0.23795825800000614,
+      "duration_s": 0.2457402739999992,
       "markers": [
         "",
         "dummyjson",
@@ -733,7 +733,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[999999]",
       "outcome": "passed",
-      "duration_s": 0.23655297199999836,
+      "duration_s": 0.2502823629999966,
       "markers": [
         "",
         "999999",
@@ -753,7 +753,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[sideways]",
       "outcome": "passed",
-      "duration_s": 0.21208115699999297,
+      "duration_s": 0.21572393099999942,
       "markers": [
         "",
         "dummyjson",
@@ -773,7 +773,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[abc]",
       "outcome": "passed",
-      "duration_s": 0.24911721300001233,
+      "duration_s": 0.2485074470000015,
       "markers": [
         "",
         "abc",
@@ -793,7 +793,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[ASCENDING]",
       "outcome": "passed",
-      "duration_s": 0.24581075900000116,
+      "duration_s": 0.257252218000005,
       "markers": [
         "",
         "ASCENDING",
@@ -813,7 +813,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-1]",
       "outcome": "passed",
-      "duration_s": 0.24889300599999586,
+      "duration_s": 0.2586766659999924,
       "markers": [
         "",
         "-1",
@@ -833,7 +833,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[up]",
       "outcome": "passed",
-      "duration_s": 0.24702197799999936,
+      "duration_s": 0.25462081100000233,
       "markers": [
         "",
         "dummyjson",
@@ -853,7 +853,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[abc]",
       "outcome": "passed",
-      "duration_s": 0.24804690199999868,
+      "duration_s": 0.23867216400000046,
       "markers": [
         "",
         "abc",
@@ -873,7 +873,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_malformed_json_body_returns_400",
       "outcome": "passed",
-      "duration_s": 0.2542356259999963,
+      "duration_s": 0.24943504400000194,
       "markers": [
         "",
         "dummyjson",
@@ -892,7 +892,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-0.5]",
       "outcome": "passed",
-      "duration_s": 0.24866066699999578,
+      "duration_s": 0.2497635500000044,
       "markers": [
         "",
         "-0.5",
@@ -912,7 +912,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[put]",
       "outcome": "passed",
-      "duration_s": 0.25503364400000095,
+      "duration_s": 0.23603277899999853,
       "markers": [
         "",
         "dummyjson",
@@ -932,7 +932,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[patch]",
       "outcome": "passed",
-      "duration_s": 0.24751533500000988,
+      "duration_s": 0.26226636899999534,
       "markers": [
         "",
         "dummyjson",
@@ -952,7 +952,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_delete_returns_the_product_marked_as_deleted",
       "outcome": "passed",
-      "duration_s": 0.23735551300000424,
+      "duration_s": 0.24578137500000707,
       "markers": [
         "",
         "dummyjson",
@@ -970,7 +970,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[delete]",
       "outcome": "passed",
-      "duration_s": 0.24818067399998966,
+      "duration_s": 0.2458798059999978,
       "markers": [
         "",
         "delete",
@@ -990,7 +990,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_simulated_writes_leave_the_catalogue_unchanged",
       "outcome": "passed",
-      "duration_s": 1.2461582169999943,
+      "duration_s": 1.263675691000003,
       "markers": [
         "",
         "dummyjson",
@@ -1009,7 +1009,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_add_returns_201_with_the_new_id_and_the_sent_fields",
       "outcome": "passed",
-      "duration_s": 0.24894242500000274,
+      "duration_s": 0.2377098849999939,
       "markers": [
         "",
         "dummyjson",
@@ -1028,7 +1028,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_update_returns_the_new_value_and_keeps_the_other_returned_fields[put]",
       "outcome": "passed",
-      "duration_s": 0.24266466399999587,
+      "duration_s": 0.2528495030000073,
       "markers": [
         "",
         "dummyjson",
@@ -1047,7 +1047,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_update_returns_the_new_value_and_keeps_the_other_returned_fields[patch]",
       "outcome": "passed",
-      "duration_s": 0.2547947139999991,
+      "duration_s": 0.24699631399999333,
       "markers": [
         "",
         "dummyjson",
@@ -1066,7 +1066,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[first-page]",
       "outcome": "passed",
-      "duration_s": 0.24878276899999463,
+      "duration_s": 0.24644252399998834,
       "markers": [
         "",
         "dummyjson",
@@ -1085,7 +1085,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[second-page]",
       "outcome": "passed",
-      "duration_s": 0.24722989300000364,
+      "duration_s": 0.2476081800000003,
       "markers": [
         "",
         "dummyjson",
@@ -1104,7 +1104,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_list_returns_the_first_page_of_30_products",
       "outcome": "passed",
-      "duration_s": 0.2287506150000027,
+      "duration_s": 0.22258963899999173,
       "markers": [
         "",
         "contract",
@@ -1124,7 +1124,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[single-item]",
       "outcome": "passed",
-      "duration_s": 0.25203069700000214,
+      "duration_s": 0.2508929379999998,
       "markers": [
         "",
         "dummyjson",
@@ -1143,7 +1143,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_get_product_returns_the_same_data_as_the_catalogue",
       "outcome": "passed",
-      "duration_s": 0.28390778100000347,
+      "duration_s": 0.26069934599999556,
       "markers": [
         "",
         "contract",
@@ -1163,7 +1163,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[near-the-end]",
       "outcome": "passed",
-      "duration_s": 0.24541859299999658,
+      "duration_s": 0.24852977700000167,
       "markers": [
         "",
         "dummyjson",
@@ -1182,7 +1182,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_skip_past_the_end_returns_an_empty_page",
       "outcome": "passed",
-      "duration_s": 0.23209962399999995,
+      "duration_s": 0.24704584700000254,
       "markers": [
         "",
         "dummyjson",
@@ -1200,7 +1200,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_zero_returns_every_product",
       "outcome": "passed",
-      "duration_s": 0.0007237619999997946,
+      "duration_s": 0.0005063950000021578,
       "markers": [
         "",
         "dummyjson",
@@ -1218,7 +1218,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[price-asc]",
       "outcome": "passed",
-      "duration_s": 0.25031711599999795,
+      "duration_s": 0.2654785550000014,
       "markers": [
         "",
         "dummyjson",
@@ -1237,7 +1237,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_select_returns_only_the_id_and_the_chosen_fields",
       "outcome": "passed",
-      "duration_s": 0.2475608870000059,
+      "duration_s": 0.2611288209999927,
       "markers": [
         "",
         "dummyjson",
@@ -1255,7 +1255,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[price-desc]",
       "outcome": "passed",
-      "duration_s": 0.2613331999999886,
+      "duration_s": 0.23203354400000364,
       "markers": [
         "",
         "dummyjson",
@@ -1274,7 +1274,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[rating-asc]",
       "outcome": "passed",
-      "duration_s": 0.25333229999999674,
+      "duration_s": 0.24805687099999574,
       "markers": [
         "",
         "dummyjson",
@@ -1293,7 +1293,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[rating-desc]",
       "outcome": "passed",
-      "duration_s": 0.23576205799999173,
+      "duration_s": 0.2501611339999954,
       "markers": [
         "",
         "dummyjson",
@@ -1312,7 +1312,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[title-asc]",
       "outcome": "passed",
-      "duration_s": 0.2511550669999991,
+      "duration_s": 0.2453222820000036,
       "markers": [
         "",
         "dummyjson",
@@ -1331,7 +1331,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[title-desc]",
       "outcome": "passed",
-      "duration_s": 0.24789878500000384,
+      "duration_s": 0.2477780480000007,
       "markers": [
         "",
         "dummyjson",
@@ -1350,7 +1350,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_search_finds_products_by_a_word_from_their_title",
       "outcome": "passed",
-      "duration_s": 0.26130258999999967,
+      "duration_s": 0.24746775999999926,
       "markers": [
         "",
         "dummyjson",
@@ -1369,7 +1369,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_search_without_matches_returns_an_empty_page",
       "outcome": "passed",
-      "duration_s": 0.25485449400000704,
+      "duration_s": 0.2442588050000012,
       "markers": [
         "",
         "dummyjson",
@@ -1387,7 +1387,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_categories_and_category_list_describe_the_same_categories",
       "outcome": "passed",
-      "duration_s": 0.22871461599999066,
+      "duration_s": 0.2441511250000019,
       "markers": [
         "",
         "contract",
@@ -1406,7 +1406,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_modified_after_returns_products_updated_at_or_after_that_time",
       "outcome": "passed",
-      "duration_s": 0.25590286899999626,
+      "duration_s": 0.25412549999999356,
       "markers": [
         "",
         "dummyjson",
@@ -1424,7 +1424,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_category_returns_exactly_the_products_of_that_category",
       "outcome": "passed",
-      "duration_s": 0.4911423179999943,
+      "duration_s": 0.5003219570000041,
       "markers": [
         "",
         "dummyjson",

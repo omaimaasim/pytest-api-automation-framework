@@ -1,0 +1,17 @@
+HTTP 201
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 100
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 99f25ab13c0645719f013a53666c89bb
+
+{
+  "payment_id": "pay_61b95cca1c36",
+  "order_id": 3,
+  "amount": "30.97",
+  "currency": "USD",
+  "status": "captured"
+}

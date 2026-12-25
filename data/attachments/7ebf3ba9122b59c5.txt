@@ -1,1 +1,0 @@
-curl -X POST http://127.0.0.1:40443/orders -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 7238e85a80224d3da2294dc61642f639' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"user_id": 16, "items": [], "currency": "USD"}'

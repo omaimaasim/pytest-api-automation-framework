@@ -1,0 +1,16 @@
+HTTP 409
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 84
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 94736786a47945e8a6bec0aa60d3faaf
+
+{
+  "error": {
+    "code": "invalid_state",
+    "message": "Order is cancelled and cannot be paid"
+  }
+}

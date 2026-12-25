@@ -1,0 +1,22 @@
+HTTP 422
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6f51a0a11f004628841680eda061fc61
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "age",
+        "issue": "Input should be greater than or equal to 18"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+HTTP 200
+date: Fri, 25 Dec 2026 08:16:21 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"1bd-bnW9Ya2KLcc+wy6ThL5U/scMRbg"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 63
+x-ratelimit-reset: 1798186583
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9tq4Zn%2F7zxVEjG8ZZ1w%2BFVZCqXJI%2BECih7M4p08zDvB3Atv0a1H1%2BLkgUarBDr%2BRlPSjAGlPAjNzdk0y9NiK4cktEta21mFm4h1oytIoorHJ9WjtE1RWjy20mLDNu9rf"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6f66737385b9181-MSP
+
+{
+  "products": [
+    {
+      "id": 11,
+      "title": "Annibale Colombo Bed"
+    },
+    {
+      "id": 12,
+      "title": "Annibale Colombo Sofa"
+    },
+    {
+      "id": 13,
+      "title": "Bedside Table African Cherry"
+    },
+    {
+      "id": 14,
+      "title": "Knoll Saarinen Executive Conference Chair"
+    },
+    {
+      "id": 15,
+      "title": "Wooden Bathroom Sink With Mirror"
+    },
+    {
+      "id": 16,
+      "title": "Apple"
+    },
+    {
+      "id": 17,
+      "title": "Beef Steak"
+    },
+    {
+      "id": 18,
+      "title": "Cat Food"
+    },
+    {
+      "id": 19,
+      "title": "Chicken Meat"
+    },
+    {
+      "id": 20,
+      "title": "Cooking Oil"
+    }
+  ],
+  "total": 194,
+  "skip": 10,
+  "limit": 10
+}

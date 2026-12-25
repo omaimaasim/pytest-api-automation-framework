@@ -1,0 +1,20 @@
+HTTP 200
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 113
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 343d6716b8c9449d8b79cd042cee7db3
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Karen Meyer",
+      "email": "autotest_3ad9b5dc_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

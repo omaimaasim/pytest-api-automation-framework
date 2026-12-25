@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 25 Dec 2026 08:16:08 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/15
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 651c65760b764105ae82c1cc7a7e2cbf
+
+{
+  "id": 15,
+  "name": "Evan Jones Jr.",
+  "email": "autotest_3ad9b5dc_gw2_user_11@example.test",
+  "age": 69,
+  "role": "user",
+  "created_at": "2026-12-25T08:16:08.690438+00:00"
+}

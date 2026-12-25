@@ -1,0 +1,27 @@
+HTTP 401
+date: Fri, 25 Dec 2026 08:16:15 GMT
+content-type: application/json; charset=utf-8
+content-length: 36
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"24-xqucZbgfFI1MEKHBW2jR/IjHNdY"
+set-cookie: ***MASKED***
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 97
+x-ratelimit-reset: 1798186583
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=eMb2bXgQClHhxsnb7mSgyTLw%2F9%2F%2ByypX6XCa0wTh67xvJdaiNTwqefuuqmESCxnrTYWPtNxIhCCmH13trGvso6%2Fq7tJHB9NUSBRtwFaeptUX1RehoRXf5mqAWil6laxV"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6f6670e9fd3aced-MSP
+
+{
+  "message": "Invalid/Expired Token!"
+}

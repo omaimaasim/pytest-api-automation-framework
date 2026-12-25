@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 25 Dec 2026 08:16:09 GMT
+server: uvicorn
+content-length: 161
+content-type: application/json
+location: /users/18
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 3fd9ef5e43b74b3a974e3d6329ddcdb2
+
+{
+  "id": 18,
+  "name": "N ../../etc/passwd",
+  "email": "autotest_3ad9b5dc_gw1_user_23@example.test",
+  "age": 38,
+  "role": "user",
+  "created_at": "2026-12-25T08:16:10.048533+00:00"
+}

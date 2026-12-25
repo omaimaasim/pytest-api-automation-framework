@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products?limit=0&select=title&sortBy=title&order=asc
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products?limit=0&select=title&sortBy=title&order=asc -> 200 in 45 ms (attempts: 1)
