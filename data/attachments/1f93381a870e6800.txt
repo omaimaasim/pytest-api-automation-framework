@@ -1,0 +1,1 @@
+curl -X GET 'https://dummyjson.com/users/filter?key=username&value=emilys&select=username%2Cpassword' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 58cd82e6183a4dddbc154451c3e5b7c8'

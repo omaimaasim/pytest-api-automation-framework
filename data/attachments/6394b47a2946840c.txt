@@ -1,0 +1,1 @@
+curl -X POST https://dummyjson.com/products/add -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 7db48cc71c034525a8eb9c116a1d5dcd' -H 'content-type: application/json' --data-raw '{not json'

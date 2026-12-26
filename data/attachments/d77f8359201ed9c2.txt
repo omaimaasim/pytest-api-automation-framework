@@ -1,0 +1,8 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category-list
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category-list -> 200 in 120 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/category/womens-watches?limit=1
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/category/womens-watches?limit=1 -> 200 in 133 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/190
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/190 -> 200 in 126 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products/search?q=IWC+Ingenieur+Automatic+Steel&select=title
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products/search?q=IWC+Ingenieur+Automatic+Steel&select=title -> 200 in 121 ms (attempts: 1)

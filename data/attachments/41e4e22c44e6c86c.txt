@@ -1,0 +1,27 @@
+HTTP 401
+date: Sat, 26 Dec 2026 07:55:22 GMT
+content-type: application/json; charset=utf-8
+content-length: 38
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"26-TtDLQtfPAa5hR/eRnAb5xDEDYiA"
+set-cookie: ***MASKED***
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 98
+x-ratelimit-reset: 1798271730
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LznaMkZwmfKRA13zmvyENlCbayvBP9FGFpKQInR5DQFOUyol47EAVCgHXTeHyUAjMyv4bOSvD%2BvYajUUSnwa7goQyuhGsl2RPfkcU43y052dKv%2B7Y%2FlESx%2BmWtoNsUpN"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe85d84d8dd6cb-IAD
+
+{
+  "message": "Access Token is required"
+}

@@ -1,0 +1,15 @@
+HTTP 200
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 91
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 72d5459d46da4c3d9af2ebb36ceec907
+
+{
+  "access_token": "***MASKED***",
+  "token_type": "Bearer",
+  "expires_in": 3600
+}

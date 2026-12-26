@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products?sortBy=price&order=sideways&limit=1
+INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products?sortBy=price&order=sideways&limit=1 -> 400 in 121 ms (attempts: 1)

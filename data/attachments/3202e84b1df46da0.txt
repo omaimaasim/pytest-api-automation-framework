@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/18
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e56a5b088dfb4990addd7a1626b26182
+
+{
+  "id": 18,
+  "name": "Ryan Burns",
+  "email": "autotest_27a14bd9_gw3_user_12@example.test",
+  "age": 48,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:15.131559+00:00"
+}

@@ -1,0 +1,36 @@
+HTTP 200
+date: Sat, 26 Dec 2026 07:55:25 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"5d-XabXDcK8B98qv2tE55Be5dV/rKI"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 82
+x-ratelimit-reset: 1798271730
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Lj3tWIf1NRTHmQYCxciW%2B2Gn0K2LlwULakmVX1NGnrG5bqWP7gVjBfa1P5Wo2cFyUQwGTY%2B7NDEgt0mMd3jdKzJQGyuBA9BcSjbqVonbLoXKr7HbW35iO3rCBR05wyqD"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a6fe85ee2941f6e6-IAD
+
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "emilys",
+      "password": "***MASKED***"
+    }
+  ],
+  "total": 1,
+  "skip": 0,
+  "limit": 1
+}

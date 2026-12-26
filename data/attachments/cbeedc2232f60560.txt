@@ -1,0 +1,15 @@
+HTTP 200
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 71
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f96020e4b21b4212914adf814bc5d491
+
+{
+  "job_id": "0b15fcb42445b17a",
+  "type": "users_summary",
+  "status": "pending"
+}

@@ -1,0 +1,18 @@
+HTTP 200
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 84
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 07a036669d5f4d57969a5eb830cbd514
+
+{
+  "data": {
+    "createUser": {
+      "id": 7,
+      "email": "autotest_27a14bd9_gw2_user_6@example.test"
+    }
+  }
+}

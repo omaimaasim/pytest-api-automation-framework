@@ -1,0 +1,22 @@
+HTTP 422
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 168
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 77909480ae824f36b7213d5a60cdc9ca
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "items.0.quantity",
+        "issue": "Input should be less than or equal to 100"
+      }
+    ]
+  }
+}

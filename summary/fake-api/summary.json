@@ -1,35 +1,16 @@
 {
   "environment": "local",
-  "run_id": "3ad9b5dc",
-  "faker_seed": 949760,
-  "started_at": "2026-12-25T08:16:05+00:00",
-  "duration_s": 6.970578567000004,
+  "run_id": "27a14bd9",
+  "faker_seed": 246363,
+  "started_at": "2026-12-26T07:55:12+00:00",
+  "duration_s": 6.027003899999997,
   "commit": "39e5c5e07ff5edbc54176fd74876669d89e13525",
   "report_url": "https://omaimaasim.github.io/pytest-api-automation-framework/",
   "tests": [
     {
-      "nodeid": "tests/fake_api/test_auth.py::test_expired_token_returns_401_token_expired",
-      "outcome": "passed",
-      "duration_s": 0.36002944599999864,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_auth.py",
-        "test_expired_token_returns_401_token_expired",
-        "tests"
-      ],
-      "tc_id": "AUTH-005",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_report_job_is_accepted_then_completes_when_polled",
       "outcome": "passed",
-      "duration_s": 0.643643179999998,
+      "duration_s": 0.533443982999998,
       "markers": [
         "",
         "async_flow",
@@ -48,7 +29,7 @@
     {
       "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[ar_AA]",
       "outcome": "passed",
-      "duration_s": 0.4097449119999972,
+      "duration_s": 0.2912182770000058,
       "markers": [
         "",
         "ar_AA",
@@ -65,9 +46,47 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[hi_IN]",
+      "outcome": "passed",
+      "duration_s": 0.02873854900000339,
+      "markers": [
+        "",
+        "fake_api",
+        "hi_IN",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[hi_IN]",
+        "tests"
+      ],
+      "tc_id": "I18N-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[ru_RU]",
+      "outcome": "passed",
+      "duration_s": 0.05682564199999973,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "ru_RU",
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[ru_RU]",
+        "tests"
+      ],
+      "tc_id": "I18N-001",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_keeps_the_requested_currency[EUR]",
       "outcome": "passed",
-      "duration_s": 0.4000791349999986,
+      "duration_s": 0.36381116300000116,
       "markers": [
         "",
         "EUR",
@@ -85,9 +104,28 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_auth.py::test_expired_token_returns_401_token_expired",
+      "outcome": "passed",
+      "duration_s": 0.3531187249999945,
+      "markers": [
+        "",
+        "auth",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_auth.py",
+        "test_expired_token_returns_401_token_expired",
+        "tests"
+      ],
+      "tc_id": "AUTH-005",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_auth.py::test_token_cannot_be_used_after_logout",
       "outcome": "passed",
-      "duration_s": 0.016573033000000237,
+      "duration_s": 0.013296197999999038,
       "markers": [
         "",
         "auth",
@@ -104,47 +142,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_auth.py::test_api_key_client_can_read_but_not_write",
-      "outcome": "passed",
-      "duration_s": 0.019502034000002055,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_api_key_client_can_read_but_not_write",
-        "test_auth.py",
-        "tests"
-      ],
-      "tc_id": "AUTH-007",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_auth.py::test_invalid_api_key_returns_401",
-      "outcome": "passed",
-      "duration_s": 0.004426623000004071,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_auth.py",
-        "test_invalid_api_key_returns_401",
-        "tests"
-      ],
-      "tc_id": "AUTH-008",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_keeps_the_requested_currency[PKR]",
       "outcome": "passed",
-      "duration_s": 0.025836865000002263,
+      "duration_s": 0.013761647999999127,
       "markers": [
         "",
         "PKR",
@@ -162,28 +162,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[hi_IN]",
+      "nodeid": "tests/fake_api/test_auth.py::test_api_key_client_can_read_but_not_write",
       "outcome": "passed",
-      "duration_s": 0.03734955799999895,
-      "markers": [
-        "",
-        "fake_api",
-        "hi_IN",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[hi_IN]",
-        "tests"
-      ],
-      "tc_id": "I18N-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_auth.py::test_user_cannot_read_change_or_delete_another_users_record",
-      "outcome": "passed",
-      "duration_s": 0.04471347300000161,
+      "duration_s": 0.01818105000000969,
       "markers": [
         "",
         "auth",
@@ -191,19 +172,18 @@
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "security",
+        "test_api_key_client_can_read_but_not_write",
         "test_auth.py",
-        "test_user_cannot_read_change_or_delete_another_users_record",
         "tests"
       ],
-      "tc_id": "AUTH-009",
+      "tc_id": "AUTH-007",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_cancelled_order_cannot_be_paid",
       "outcome": "passed",
-      "duration_s": 0.03117896999999914,
+      "duration_s": 0.021388119999997457,
       "markers": [
         "",
         "fake_api",
@@ -221,125 +201,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[ru_RU]",
-      "outcome": "passed",
-      "duration_s": 0.07603107999999992,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "ru_RU",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[ru_RU]",
-        "tests"
-      ],
-      "tc_id": "I18N-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_auth.py::test_users_only_see_their_own_records_in_lists",
-      "outcome": "passed",
-      "duration_s": 0.017643631999998632,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_auth.py",
-        "test_users_only_see_their_own_records_in_lists",
-        "tests"
-      ],
-      "tc_id": "AUTH-010",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_paid_order_cannot_be_cancelled_or_paid_twice",
-      "outcome": "passed",
-      "duration_s": 0.04023476200000076,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_orders_workflow.py",
-        "test_paid_order_cannot_be_cancelled_or_paid_twice",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "WF-N02",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_auth.py::test_admin_can_see_every_users_records",
-      "outcome": "passed",
-      "duration_s": 0.025478171000003158,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_admin_can_see_every_users_records",
-        "test_auth.py",
-        "tests"
-      ],
-      "tc_id": "AUTH-011",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_auth.py::test_normal_user_cannot_escalate_privileges",
-      "outcome": "passed",
-      "duration_s": 0.028311059999996502,
-      "markers": [
-        "",
-        "auth",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "security",
-        "test_auth.py",
-        "test_normal_user_cannot_escalate_privileges",
-        "tests"
-      ],
-      "tc_id": "AUTH-012",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_retrying_a_payment_with_the_same_idempotency_key_does_not_charge_twice",
-      "outcome": "passed",
-      "duration_s": 0.03465930400000161,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_orders_workflow.py",
-        "test_retrying_a_payment_with_the_same_idempotency_key_does_not_charge_twice",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "WF-003",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_key_endpoints_respond_within_the_sla",
       "outcome": "passed",
-      "duration_s": 0.03357065300000173,
+      "duration_s": 0.02496820800000421,
       "markers": [
         "",
         "fake_api",
@@ -357,9 +221,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_auth.py::test_admin_can_create_admin_users",
+      "nodeid": "tests/fake_api/test_auth.py::test_invalid_api_key_returns_401",
       "outcome": "passed",
-      "duration_s": 0.012599644999994553,
+      "duration_s": 0.0033151439999983268,
       "markers": [
         "",
         "auth",
@@ -367,18 +231,152 @@
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_admin_can_create_admin_users",
+        "test_auth.py",
+        "test_invalid_api_key_returns_401",
+        "tests"
+      ],
+      "tc_id": "AUTH-008",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_auth.py::test_user_cannot_read_change_or_delete_another_users_record",
+      "outcome": "passed",
+      "duration_s": 0.03056022599999153,
+      "markers": [
+        "",
+        "auth",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "security",
+        "test_auth.py",
+        "test_user_cannot_read_change_or_delete_another_users_record",
+        "tests"
+      ],
+      "tc_id": "AUTH-009",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_paid_order_cannot_be_cancelled_or_paid_twice",
+      "outcome": "passed",
+      "duration_s": 0.028565402000005236,
+      "markers": [
+        "",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_orders_workflow.py",
+        "test_paid_order_cannot_be_cancelled_or_paid_twice",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "WF-N02",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_graphql.py::test_query_returns_a_user_created_over_rest",
+      "outcome": "passed",
+      "duration_s": 0.030285213000006195,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_graphql.py",
+        "test_query_returns_a_user_created_over_rest",
+        "tests"
+      ],
+      "tc_id": "GQL-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_auth.py::test_users_only_see_their_own_records_in_lists",
+      "outcome": "passed",
+      "duration_s": 0.012494863999990002,
+      "markers": [
+        "",
+        "auth",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_auth.py",
+        "test_users_only_see_their_own_records_in_lists",
+        "tests"
+      ],
+      "tc_id": "AUTH-010",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_retrying_a_payment_with_the_same_idempotency_key_does_not_charge_twice",
+      "outcome": "passed",
+      "duration_s": 0.01886598499999792,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_orders_workflow.py",
+        "test_retrying_a_payment_with_the_same_idempotency_key_does_not_charge_twice",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "WF-003",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_graphql.py::test_mutation_creates_a_user_visible_over_rest",
+      "outcome": "passed",
+      "duration_s": 0.01332779599999867,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_graphql.py",
+        "test_mutation_creates_a_user_visible_over_rest",
+        "tests"
+      ],
+      "tc_id": "GQL-002",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_auth.py::test_admin_can_see_every_users_records",
+      "outcome": "passed",
+      "duration_s": 0.020896773000004032,
+      "markers": [
+        "",
+        "auth",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_admin_can_see_every_users_records",
         "test_auth.py",
         "tests"
       ],
-      "tc_id": "AUTH-013",
+      "tc_id": "AUTH-011",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_payment_above_the_single_payment_limit_is_declined",
       "outcome": "passed",
-      "duration_s": 0.029183480999996902,
+      "duration_s": 0.016708528000002332,
       "markers": [
         "",
         "fake_api",
@@ -396,29 +394,67 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_contract.py::test_success_responses_match_their_schemas",
+      "nodeid": "tests/fake_api/test_graphql.py::test_mutation_applies_the_same_validation_as_rest",
       "outcome": "passed",
-      "duration_s": 0.039689136999999874,
+      "duration_s": 0.007478863999999419,
       "markers": [
         "",
-        "contract",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_graphql.py",
+        "test_mutation_applies_the_same_validation_as_rest",
+        "tests"
+      ],
+      "tc_id": "GQL-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_graphql.py::test_invalid_query_and_wrong_variable_type_are_reported_as_errors",
+      "outcome": "passed",
+      "duration_s": 0.011149834000001135,
+      "markers": [
+        "",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_graphql.py",
+        "test_invalid_query_and_wrong_variable_type_are_reported_as_errors",
+        "tests"
+      ],
+      "tc_id": "GQL-N02",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_auth.py::test_normal_user_cannot_escalate_privileges",
+      "outcome": "passed",
+      "duration_s": 0.020586059000002876,
+      "markers": [
+        "",
+        "auth",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "smoke",
-        "test_contract.py",
-        "test_success_responses_match_their_schemas",
+        "security",
+        "test_auth.py",
+        "test_normal_user_cannot_escalate_privileges",
         "tests"
       ],
-      "tc_id": "CON-001",
+      "tc_id": "AUTH-012",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_for_another_users_customer_is_rejected",
       "outcome": "passed",
-      "duration_s": 0.02613649499999582,
+      "duration_s": 0.01571028099999694,
       "markers": [
         "",
         "fake_api",
@@ -436,47 +472,47 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_graphql.py::test_query_returns_a_user_created_over_rest",
+      "nodeid": "tests/fake_api/test_graphql.py::test_query_without_token_returns_an_auth_error",
       "outcome": "passed",
-      "duration_s": 0.041248626000001565,
+      "duration_s": 0.012880473999999253,
       "markers": [
         "",
+        "auth",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "smoke",
         "test_graphql.py",
-        "test_query_returns_a_user_created_over_rest",
+        "test_query_without_token_returns_an_auth_error",
         "tests"
       ],
-      "tc_id": "GQL-001",
+      "tc_id": "GQL-N03",
       "category": null,
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_contract.py::test_every_error_status_uses_the_common_error_schema",
+      "nodeid": "tests/fake_api/test_auth.py::test_admin_can_create_admin_users",
       "outcome": "passed",
-      "duration_s": 0.04703295700000254,
+      "duration_s": 0.010113877999991416,
       "markers": [
         "",
-        "contract",
+        "auth",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_contract.py",
-        "test_every_error_status_uses_the_common_error_schema",
+        "test_admin_can_create_admin_users",
+        "test_auth.py",
         "tests"
       ],
-      "tc_id": "CON-002",
+      "tc_id": "AUTH-013",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_user_with_an_open_order_cannot_be_deleted",
       "outcome": "passed",
-      "duration_s": 0.025398003000002944,
+      "duration_s": 0.016845007999997108,
       "markers": [
         "",
         "fake_api",
@@ -494,27 +530,48 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_graphql.py::test_mutation_creates_a_user_visible_over_rest",
+      "nodeid": "tests/fake_api/test_graphql.py::test_query_cannot_read_another_users_record",
       "outcome": "passed",
-      "duration_s": 0.019363110000004014,
+      "duration_s": 0.02328574999999944,
       "markers": [
         "",
+        "auth",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
         "test_graphql.py",
-        "test_mutation_creates_a_user_visible_over_rest",
+        "test_query_cannot_read_another_users_record",
         "tests"
       ],
-      "tc_id": "GQL-002",
+      "tc_id": "GQL-N04",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_contract.py::test_success_responses_match_their_schemas",
+      "outcome": "passed",
+      "duration_s": 0.02805070800000209,
+      "markers": [
+        "",
+        "contract",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_contract.py",
+        "test_success_responses_match_their_schemas",
+        "tests"
+      ],
+      "tc_id": "CON-001",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[no-items]",
       "outcome": "passed",
-      "duration_s": 0.01956689299999681,
+      "duration_s": 0.011104263000007109,
       "markers": [
         "",
         "fake_api",
@@ -533,105 +590,29 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_graphql.py::test_mutation_applies_the_same_validation_as_rest",
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_checkout_workflow_user_order_payment",
       "outcome": "passed",
-      "duration_s": 0.009011170999997375,
+      "duration_s": 0.026035030000002735,
       "markers": [
         "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_graphql.py",
-        "test_mutation_applies_the_same_validation_as_rest",
-        "tests"
-      ],
-      "tc_id": "GQL-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[en_US]",
-      "outcome": "passed",
-      "duration_s": 0.016049183999999883,
-      "markers": [
-        "",
-        "en_US",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[en_US]",
-        "tests"
-      ],
-      "tc_id": "I18N-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_graphql.py::test_invalid_query_and_wrong_variable_type_are_reported_as_errors",
-      "outcome": "passed",
-      "duration_s": 0.013933152999999976,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_graphql.py",
-        "test_invalid_query_and_wrong_variable_type_are_reported_as_errors",
-        "tests"
-      ],
-      "tc_id": "GQL-N02",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_async_and_files.py::test_payment_sends_a_webhook_to_the_callback_url",
-      "outcome": "passed",
-      "duration_s": 0.5392174989999958,
-      "markers": [
-        "",
-        "async_flow",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_async_and_files.py",
-        "test_payment_sends_a_webhook_to_the_callback_url",
+        "smoke",
+        "test_checkout_workflow_user_order_payment",
+        "test_orders_workflow.py",
         "tests",
         "workflow"
       ],
-      "tc_id": "ASYNC-002",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[de_DE]",
-      "outcome": "passed",
-      "duration_s": 0.05872159300000135,
-      "markers": [
-        "",
-        "de_DE",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[de_DE]",
-        "tests"
-      ],
-      "tc_id": "I18N-001",
+      "tc_id": "WF-001",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[zero-quantity]",
       "outcome": "passed",
-      "duration_s": 0.01780426399999513,
+      "duration_s": 0.014712665000004677,
       "markers": [
         "",
         "fake_api",
@@ -650,47 +631,48 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_graphql.py::test_query_without_token_returns_an_auth_error",
+      "nodeid": "tests/fake_api/test_contract.py::test_every_error_status_uses_the_common_error_schema",
       "outcome": "passed",
-      "duration_s": 0.013581822000002575,
+      "duration_s": 0.03540412099999912,
       "markers": [
         "",
-        "auth",
+        "contract",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_graphql.py",
-        "test_query_without_token_returns_an_auth_error",
+        "test_contract.py",
+        "test_every_error_status_uses_the_common_error_schema",
         "tests"
       ],
-      "tc_id": "GQL-N03",
+      "tc_id": "CON-002",
       "category": null,
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_graphql.py::test_query_cannot_read_another_users_record",
+      "nodeid": "tests/fake_api/test_async_and_files.py::test_payment_sends_a_webhook_to_the_callback_url",
       "outcome": "passed",
-      "duration_s": 0.02647120900000033,
+      "duration_s": 0.5361102900000034,
       "markers": [
         "",
-        "auth",
+        "async_flow",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_graphql.py",
-        "test_query_cannot_read_another_users_record",
-        "tests"
+        "test_async_and_files.py",
+        "test_payment_sends_a_webhook_to_the_callback_url",
+        "tests",
+        "workflow"
       ],
-      "tc_id": "GQL-N04",
+      "tc_id": "ASYNC-002",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[quantity-over-max]",
       "outcome": "passed",
-      "duration_s": 0.013119147000001163,
+      "duration_s": 0.013287319999996328,
       "markers": [
         "",
         "fake_api",
@@ -709,9 +691,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[single-item]",
+      "outcome": "passed",
+      "duration_s": 0.024701348000007783,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "single-item",
+        "test_order_total_is_sum_of_quantity_times_unit_price[single-item]",
+        "test_orders_workflow.py",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "BR-ORD-01",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[zero-price]",
       "outcome": "passed",
-      "duration_s": 0.016667640000001427,
+      "duration_s": 0.016212251000006006,
       "markers": [
         "",
         "fake_api",
@@ -730,29 +732,28 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_checkout_workflow_user_order_payment",
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[en_US]",
       "outcome": "passed",
-      "duration_s": 0.031531541000003216,
+      "duration_s": 0.011807331999996507,
       "markers": [
         "",
+        "en_US",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "smoke",
-        "test_checkout_workflow_user_order_payment",
-        "test_orders_workflow.py",
-        "tests",
-        "workflow"
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[en_US]",
+        "tests"
       ],
-      "tc_id": "WF-001",
+      "tc_id": "I18N-001",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[three-decimals]",
       "outcome": "passed",
-      "duration_s": 0.01631260499999243,
+      "duration_s": 0.01196523000000127,
       "markers": [
         "",
         "fake_api",
@@ -771,18 +772,38 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[fr_FR]",
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[quantity-multiplies]",
       "outcome": "passed",
-      "duration_s": 0.048950211000001076,
+      "duration_s": 0.018057739000006734,
       "markers": [
         "",
         "fake_api",
-        "fr_FR",
+        "pytest-api-automation-framework",
+        "quantity-multiplies",
+        "regression",
+        "requires_service",
+        "test_order_total_is_sum_of_quantity_times_unit_price[quantity-multiplies]",
+        "test_orders_workflow.py",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "BR-ORD-01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[de_DE]",
+      "outcome": "passed",
+      "duration_s": 0.05483910499999922,
+      "markers": [
+        "",
+        "de_DE",
+        "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
         "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[fr_FR]",
+        "test_names_from_different_locales_round_trip_unchanged[de_DE]",
         "tests"
       ],
       "tc_id": "I18N-001",
@@ -792,7 +813,7 @@
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_invalid_order_lines_are_rejected[invalid-sku]",
       "outcome": "passed",
-      "duration_s": 0.016259018000003067,
+      "duration_s": 0.011482164000000239,
       "markers": [
         "",
         "fake_api",
@@ -811,106 +832,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[single-item]",
-      "outcome": "passed",
-      "duration_s": 0.021221497000002643,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "single-item",
-        "test_order_total_is_sum_of_quantity_times_unit_price[single-item]",
-        "test_orders_workflow.py",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "BR-ORD-01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_deleted_user_cannot_receive_new_orders",
-      "outcome": "passed",
-      "duration_s": 0.017724381000000733,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_deleted_user_cannot_receive_new_orders",
-        "test_orders_workflow.py",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "WF-N06",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[quantity-multiplies]",
-      "outcome": "passed",
-      "duration_s": 0.017314276000004014,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "quantity-multiplies",
-        "regression",
-        "requires_service",
-        "test_order_total_is_sum_of_quantity_times_unit_price[quantity-multiplies]",
-        "test_orders_workflow.py",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "BR-ORD-01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_transient_503_on_get_is_retried_until_success",
-      "outcome": "passed",
-      "duration_s": 0.16226329799999917,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_resilience_and_security.py",
-        "test_transient_503_on_get_is_retried_until_success",
-        "tests"
-      ],
-      "tc_id": "RES-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[ja_JP]",
-      "outcome": "passed",
-      "duration_s": 0.03485831500000458,
-      "markers": [
-        "",
-        "fake_api",
-        "ja_JP",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[ja_JP]",
-        "tests"
-      ],
-      "tc_id": "I18N-001",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[several-items]",
       "outcome": "passed",
-      "duration_s": 0.016407759000003352,
+      "duration_s": 0.016788869999992073,
       "markers": [
         "",
         "fake_api",
@@ -928,9 +852,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_orders_workflow.py::test_deleted_user_cannot_receive_new_orders",
+      "outcome": "passed",
+      "duration_s": 0.014712359999997204,
+      "markers": [
+        "",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_deleted_user_cannot_receive_new_orders",
+        "test_orders_workflow.py",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "WF-N06",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_total_is_sum_of_quantity_times_unit_price[max-quantity]",
       "outcome": "passed",
-      "duration_s": 0.015439334999999943,
+      "duration_s": 0.01623390799999669,
       "markers": [
         "",
         "fake_api",
@@ -948,28 +892,27 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[zh_CN]",
+      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_transient_503_on_get_is_retried_until_success",
       "outcome": "passed",
-      "duration_s": 0.045801339000000496,
+      "duration_s": 0.15996794500000533,
       "markers": [
         "",
         "fake_api",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_data_driven_and_performance.py",
-        "test_names_from_different_locales_round_trip_unchanged[zh_CN]",
-        "tests",
-        "zh_CN"
+        "test_resilience_and_security.py",
+        "test_transient_503_on_get_is_retried_until_success",
+        "tests"
       ],
-      "tc_id": "I18N-001",
+      "tc_id": "RES-001",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_orders_workflow.py::test_order_keeps_the_requested_currency[USD]",
       "outcome": "passed",
-      "duration_s": 0.01679226999999983,
+      "duration_s": 0.014250257000000488,
       "markers": [
         "",
         "USD",
@@ -987,9 +930,292 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[fr_FR]",
+      "outcome": "passed",
+      "duration_s": 0.05126184200000239,
+      "markers": [
+        "",
+        "fake_api",
+        "fr_FR",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[fr_FR]",
+        "tests"
+      ],
+      "tc_id": "I18N-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_get_user_returns_the_same_representation",
+      "outcome": "passed",
+      "duration_s": 0.013585262999995962,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_get_user_returns_the_same_representation",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-002",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_email_is_normalised_to_lowercase",
+      "outcome": "passed",
+      "duration_s": 0.007713879999997175,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_email_is_normalised_to_lowercase",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-003",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_put_replaces_the_whole_resource",
+      "outcome": "passed",
+      "duration_s": 0.010182878999991374,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_put_replaces_the_whole_resource",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-004",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_patch_changes_only_the_given_fields",
+      "outcome": "passed",
+      "duration_s": 0.009063010000005534,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_patch_changes_only_the_given_fields",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-005",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[ja_JP]",
+      "outcome": "passed",
+      "duration_s": 0.03764413600000438,
+      "markers": [
+        "",
+        "fake_api",
+        "ja_JP",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[ja_JP]",
+        "tests"
+      ],
+      "tc_id": "I18N-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_delete_removes_the_user_and_is_idempotent_in_effect",
+      "outcome": "passed",
+      "duration_s": 0.014559655999995869,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_delete_removes_the_user_and_is_idempotent_in_effect",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-006",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_list_is_paginated_and_counts_all_visible_users",
+      "outcome": "passed",
+      "duration_s": 0.03142886600000594,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_list_is_paginated_and_counts_all_visible_users",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-007",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_data_driven_and_performance.py::test_names_from_different_locales_round_trip_unchanged[zh_CN]",
+      "outcome": "passed",
+      "duration_s": 0.0444402729999922,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_driven_and_performance.py",
+        "test_names_from_different_locales_round_trip_unchanged[zh_CN]",
+        "tests",
+        "zh_CN"
+      ],
+      "tc_id": "I18N-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_crud.py::test_list_supports_search_filter",
+      "outcome": "passed",
+      "duration_s": 0.01411270900000261,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_list_supports_search_filter",
+        "test_users_crud.py",
+        "tests"
+      ],
+      "tc_id": "USR-008",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-short]",
+      "outcome": "passed",
+      "duration_s": 0.0037295310000047266,
+      "markers": [
+        "",
+        "fake_api",
+        "name-too-short",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-short]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-long]",
+      "outcome": "passed",
+      "duration_s": 0.003859977000004733,
+      "markers": [
+        "",
+        "fake_api",
+        "name-too-long",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-long]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-missing]",
+      "outcome": "passed",
+      "duration_s": 0.0045532809999997426,
+      "markers": [
+        "",
+        "fake_api",
+        "name-missing",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-missing]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-null]",
+      "outcome": "passed",
+      "duration_s": 0.005229219000000285,
+      "markers": [
+        "",
+        "fake_api",
+        "name-null",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-null]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_retries_are_bounded_and_the_last_failure_is_reported",
+      "outcome": "passed",
+      "duration_s": 0.16184864499999208,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_resilience_and_security.py",
+        "test_retries_are_bounded_and_the_last_failure_is_reported",
+        "tests"
+      ],
+      "tc_id": "RES-002",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[email-missing]",
       "outcome": "passed",
-      "duration_s": 0.004839590000003113,
+      "duration_s": 0.0053891579999998385,
       "markers": [
         "",
         "email-missing",
@@ -1007,9 +1233,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-wrong-type]",
+      "outcome": "passed",
+      "duration_s": 0.004157704000000706,
+      "markers": [
+        "",
+        "fake_api",
+        "name-wrong-type",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-wrong-type]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[email-no-at]",
       "outcome": "passed",
-      "duration_s": 0.004656820999997535,
+      "duration_s": 0.004692312999999615,
       "markers": [
         "",
         "email-no-at",
@@ -1027,9 +1273,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_boundary_values_that_are_valid_are_accepted[maximums]",
+      "outcome": "passed",
+      "duration_s": 0.0077567189999996344,
+      "markers": [
+        "",
+        "fake_api",
+        "maximums",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_boundary_values_that_are_valid_are_accepted[maximums]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N02",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[email-no-tld]",
       "outcome": "passed",
-      "duration_s": 0.004632771000000702,
+      "duration_s": 0.005093553999998335,
       "markers": [
         "",
         "email-no-tld",
@@ -1047,27 +1313,28 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_retries_are_bounded_and_the_last_failure_is_reported",
+      "nodeid": "tests/fake_api/test_users_negative.py::test_duplicate_email_returns_409",
       "outcome": "passed",
-      "duration_s": 0.16299213699999981,
+      "duration_s": 0.01110699399999504,
       "markers": [
         "",
         "fake_api",
+        "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_resilience_and_security.py",
-        "test_retries_are_bounded_and_the_last_failure_is_reported",
+        "test_duplicate_email_returns_409",
+        "test_users_negative.py",
         "tests"
       ],
-      "tc_id": "RES-002",
+      "tc_id": "USR-N03",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[email-empty]",
       "outcome": "passed",
-      "duration_s": 0.00534734200000031,
+      "duration_s": 0.004562166999996009,
       "markers": [
         "",
         "email-empty",
@@ -1087,7 +1354,7 @@
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-below-min]",
       "outcome": "passed",
-      "duration_s": 0.004482134000003413,
+      "duration_s": 0.004095558999999582,
       "markers": [
         "",
         "age-below-min",
@@ -1107,7 +1374,7 @@
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-above-max]",
       "outcome": "passed",
-      "duration_s": 0.004468371999998055,
+      "duration_s": 0.004174323999997398,
       "markers": [
         "",
         "age-above-max",
@@ -1125,148 +1392,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-negative]",
-      "outcome": "passed",
-      "duration_s": 0.004453784999999044,
-      "markers": [
-        "",
-        "age-negative",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-negative]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-wrong-type]",
-      "outcome": "passed",
-      "duration_s": 0.004448812999999774,
-      "markers": [
-        "",
-        "age-wrong-type",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-wrong-type]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[role-unknown]",
-      "outcome": "passed",
-      "duration_s": 0.004486288999999033,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "role-unknown",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[role-unknown]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[unknown-field]",
-      "outcome": "passed",
-      "duration_s": 0.004545317999998133,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[unknown-field]",
-        "test_users_negative.py",
-        "tests",
-        "unknown-field"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_boundary_values_that_are_valid_are_accepted[minimums]",
-      "outcome": "passed",
-      "duration_s": 0.009063733000001406,
-      "markers": [
-        "",
-        "fake_api",
-        "minimums",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_boundary_values_that_are_valid_are_accepted[minimums]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N02",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_boundary_values_that_are_valid_are_accepted[maximums]",
-      "outcome": "passed",
-      "duration_s": 0.009121039000003606,
-      "markers": [
-        "",
-        "fake_api",
-        "maximums",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_boundary_values_that_are_valid_are_accepted[maximums]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N02",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_duplicate_email_returns_409",
-      "outcome": "passed",
-      "duration_s": 0.012280482999997844,
-      "markers": [
-        "",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_duplicate_email_returns_409",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N03",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_malformed_json_returns_400",
       "outcome": "passed",
-      "duration_s": 0.004435364999995528,
+      "duration_s": 0.0033286439999997697,
       "markers": [
         "",
         "fake_api",
@@ -1283,28 +1411,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_get_user_returns_the_same_representation",
-      "outcome": "passed",
-      "duration_s": 0.0156721200000014,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "smoke",
-        "test_get_user_returns_the_same_representation",
-        "test_users_crud.py",
-        "tests"
-      ],
-      "tc_id": "USR-002",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_non_json_content_type_returns_415[text/plain]",
       "outcome": "passed",
-      "duration_s": 0.004156328000000542,
+      "duration_s": 0.003124592999995457,
       "markers": [
         "",
         "fake_api",
@@ -1322,9 +1431,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-negative]",
+      "outcome": "passed",
+      "duration_s": 0.003907463999993865,
+      "markers": [
+        "",
+        "age-negative",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-negative]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_non_json_content_type_returns_415[application/xml]",
       "outcome": "passed",
-      "duration_s": 0.004257483999996481,
+      "duration_s": 0.003234006000006673,
       "markers": [
         "",
         "application/xml",
@@ -1342,9 +1471,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-wrong-type]",
+      "outcome": "passed",
+      "duration_s": 0.003638966000004018,
+      "markers": [
+        "",
+        "age-wrong-type",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[age-wrong-type]",
+        "test_users_negative.py",
+        "tests"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_non_json_content_type_returns_415[application/x-www-form-urlencoded]",
       "outcome": "passed",
-      "duration_s": 0.004361030999998405,
+      "duration_s": 0.0029180820000007657,
       "markers": [
         "",
         "application/x-www-form-urlencoded",
@@ -1362,27 +1511,29 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_email_is_normalised_to_lowercase",
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[role-unknown]",
       "outcome": "passed",
-      "duration_s": 0.010407099000001807,
+      "duration_s": 0.0037605979999995043,
       "markers": [
         "",
         "fake_api",
+        "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_email_is_normalised_to_lowercase",
-        "test_users_crud.py",
+        "role-unknown",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[role-unknown]",
+        "test_users_negative.py",
         "tests"
       ],
-      "tc_id": "USR-003",
+      "tc_id": "USR-N01",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_unsupported_method_on_collection_returns_405[PUT]",
       "outcome": "passed",
-      "duration_s": 0.004474265999999005,
+      "duration_s": 0.0034482190000062474,
       "markers": [
         "",
         "PUT",
@@ -1400,9 +1551,29 @@
       "message": ""
     },
     {
+      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[unknown-field]",
+      "outcome": "passed",
+      "duration_s": 0.004123753000001784,
+      "markers": [
+        "",
+        "fake_api",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[unknown-field]",
+        "test_users_negative.py",
+        "tests",
+        "unknown-field"
+      ],
+      "tc_id": "USR-N01",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_unsupported_method_on_collection_returns_405[PATCH]",
       "outcome": "passed",
-      "duration_s": 0.00486364100000003,
+      "duration_s": 0.003061031000001435,
       "markers": [
         "",
         "PATCH",
@@ -1420,27 +1591,29 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_put_replaces_the_whole_resource",
+      "nodeid": "tests/fake_api/test_users_negative.py::test_boundary_values_that_are_valid_are_accepted[minimums]",
       "outcome": "passed",
-      "duration_s": 0.01511733300000273,
+      "duration_s": 0.007384864999998797,
       "markers": [
         "",
         "fake_api",
+        "minimums",
+        "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_put_replaces_the_whole_resource",
-        "test_users_crud.py",
+        "test_boundary_values_that_are_valid_are_accepted[minimums]",
+        "test_users_negative.py",
         "tests"
       ],
-      "tc_id": "USR-004",
+      "tc_id": "USR-N02",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_unsupported_method_on_collection_returns_405[DELETE]",
       "outcome": "passed",
-      "duration_s": 0.004400052000001153,
+      "duration_s": 0.003155493999997816,
       "markers": [
         "",
         "DELETE",
@@ -1460,7 +1633,7 @@
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_unknown_or_invalid_user_id[999999999-404]",
       "outcome": "passed",
-      "duration_s": 0.005455060000002732,
+      "duration_s": 0.0041322559999983355,
       "markers": [
         "",
         "999999999-404",
@@ -1478,47 +1651,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_patch_changes_only_the_given_fields",
-      "outcome": "passed",
-      "duration_s": 0.014459282999997214,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_patch_changes_only_the_given_fields",
-        "test_users_crud.py",
-        "tests"
-      ],
-      "tc_id": "USR-005",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_unknown_or_invalid_user_id[abc-422]",
-      "outcome": "passed",
-      "duration_s": 0.006775958999998721,
-      "markers": [
-        "",
-        "abc-422",
-        "fake_api",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_unknown_or_invalid_user_id[abc-422]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N07",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_unknown_or_invalid_user_id[-1-404]",
       "outcome": "passed",
-      "duration_s": 0.005122803000002563,
+      "duration_s": 0.003903853000004176,
       "markers": [
         "",
         "-1-404",
@@ -1536,28 +1671,29 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_delete_removes_the_user_and_is_idempotent_in_effect",
+      "nodeid": "tests/fake_api/test_users_negative.py::test_unknown_or_invalid_user_id[abc-422]",
       "outcome": "passed",
-      "duration_s": 0.01920720200000048,
+      "duration_s": 0.00389439799999991,
       "markers": [
         "",
+        "abc-422",
         "fake_api",
+        "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "smoke",
-        "test_delete_removes_the_user_and_is_idempotent_in_effect",
-        "test_users_crud.py",
+        "test_unknown_or_invalid_user_id[abc-422]",
+        "test_users_negative.py",
         "tests"
       ],
-      "tc_id": "USR-006",
+      "tc_id": "USR-N07",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_pagination_and_filters_return_422[params0]",
       "outcome": "passed",
-      "duration_s": 0.005480110999997123,
+      "duration_s": 0.0037802779999935865,
       "markers": [
         "",
         "fake_api",
@@ -1575,9 +1711,43 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-None0]",
+      "outcome": "passed",
+      "duration_s": 0.001820152999997049,
+      "markers": [
+        "",
+        "<lambda>-None0",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_health_check_statuses[<lambda>-None0]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-None1]",
+      "outcome": "passed",
+      "duration_s": 0.0016223959999877025,
+      "markers": [
+        "",
+        "<lambda>-None1",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_health_check_statuses[<lambda>-None1]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_pagination_and_filters_return_422[params1]",
       "outcome": "passed",
-      "duration_s": 0.004990249999998753,
+      "duration_s": 0.004613118999998278,
       "markers": [
         "",
         "fake_api",
@@ -1595,9 +1765,42 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-returned HTTP 503]",
+      "outcome": "passed",
+      "duration_s": 0.0017989520000014636,
+      "markers": [
+        "",
+        "<lambda>-returned HTTP 503",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_health_check_statuses[<lambda>-returned HTTP 503]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_unreachable_and_skipped_without_path",
+      "outcome": "passed",
+      "duration_s": 0.0007874619999981292,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_health_check_unreachable_and_skipped_without_path",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_pagination_and_filters_return_422[params2]",
       "outcome": "passed",
-      "duration_s": 0.005590241000000162,
+      "duration_s": 0.0036869770000009794,
       "markers": [
         "",
         "fake_api",
@@ -1615,27 +1818,41 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_list_is_paginated_and_counts_all_visible_users",
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_allure_categories_and_environment_files",
       "outcome": "passed",
-      "duration_s": 0.040104747000000884,
+      "duration_s": 0.0018354160000058073,
       "markers": [
         "",
-        "fake_api",
         "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_list_is_paginated_and_counts_all_visible_users",
-        "test_users_crud.py",
-        "tests"
+        "test_adapters_and_factory.py",
+        "test_allure_categories_and_environment_files",
+        "tests",
+        "unit"
       ],
-      "tc_id": "USR-007",
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_passing_chain",
+      "outcome": "passed",
+      "duration_s": 0.000709825999997804,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_passing_chain",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_pagination_and_filters_return_422[params3]",
       "outcome": "passed",
-      "duration_s": 0.0053762909999974795,
+      "duration_s": 0.005185513999990121,
       "markers": [
         "",
         "fake_api",
@@ -1653,27 +1870,43 @@
       "message": ""
     },
     {
-      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_429_is_retried_after_the_retry_after_delay",
+      "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-Expected status 200, got 404]",
       "outcome": "passed",
-      "duration_s": 1.0103790539999977,
+      "duration_s": 0.0021848410000089302,
       "markers": [
         "",
-        "fake_api",
+        "<lambda>-Expected status 200, got 404",
         "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_429_is_retried_after_the_retry_after_delay",
-        "test_resilience_and_security.py",
-        "tests"
+        "test_assertions.py",
+        "test_failures_explain_what_went_wrong[<lambda>-Expected status 200, got 404]",
+        "tests",
+        "unit"
       ],
-      "tc_id": "RES-003",
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-Expected 2xx]",
+      "outcome": "passed",
+      "duration_s": 0.001676857999996173,
+      "markers": [
+        "",
+        "<lambda>-Expected 2xx",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_failures_explain_what_went_wrong[<lambda>-Expected 2xx]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/fake_api/test_users_negative.py::test_patch_to_an_email_that_belongs_to_someone_else_returns_409",
       "outcome": "passed",
-      "duration_s": 0.017311093,
+      "duration_s": 0.015374474000005023,
       "markers": [
         "",
         "fake_api",
@@ -1690,264 +1923,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_graphql_client_splits_data_and_errors",
-      "outcome": "passed",
-      "duration_s": 0.00327993900000223,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_graphql_client_splits_data_and_errors",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_unimplemented_protocols_fail_loudly",
-      "outcome": "passed",
-      "duration_s": 0.001165908000000826,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_unimplemented_protocols_fail_loudly",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_client_factory_caches_per_service_and_role",
-      "outcome": "passed",
-      "duration_s": 0.009352505999999039,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_client_factory_caches_per_service_and_role",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_crud.py::test_list_supports_search_filter",
-      "outcome": "passed",
-      "duration_s": 0.02135717399999848,
-      "markers": [
-        "",
-        "fake_api",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_list_supports_search_filter",
-        "test_users_crud.py",
-        "tests"
-      ],
-      "tc_id": "USR-008",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_base_service_builds_paths",
-      "outcome": "passed",
-      "duration_s": 0.0008669049999987521,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_base_service_builds_paths",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-None0]",
-      "outcome": "passed",
-      "duration_s": 0.002254740999998006,
-      "markers": [
-        "",
-        "<lambda>-None0",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_health_check_statuses[<lambda>-None0]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-None1]",
-      "outcome": "passed",
-      "duration_s": 0.002080710999997848,
-      "markers": [
-        "",
-        "<lambda>-None1",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_health_check_statuses[<lambda>-None1]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_statuses[<lambda>-returned HTTP 503]",
-      "outcome": "passed",
-      "duration_s": 0.0022836680000040133,
-      "markers": [
-        "",
-        "<lambda>-returned HTTP 503",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_health_check_statuses[<lambda>-returned HTTP 503]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_health_check_unreachable_and_skipped_without_path",
-      "outcome": "passed",
-      "duration_s": 0.0011305569999997545,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_health_check_unreachable_and_skipped_without_path",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_adapters_and_factory.py::test_allure_categories_and_environment_files",
-      "outcome": "passed",
-      "duration_s": 0.0031789619999962326,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_adapters_and_factory.py",
-        "test_allure_categories_and_environment_files",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-short]",
-      "outcome": "passed",
-      "duration_s": 0.006495722000003923,
-      "markers": [
-        "",
-        "fake_api",
-        "name-too-short",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-short]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_passing_chain",
-      "outcome": "passed",
-      "duration_s": 0.0009652060000000517,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_passing_chain",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-Expected status 200, got 404]",
-      "outcome": "passed",
-      "duration_s": 0.0025581690000002766,
-      "markers": [
-        "",
-        "<lambda>-Expected status 200, got 404",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_failures_explain_what_went_wrong[<lambda>-Expected status 200, got 404]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-long]",
-      "outcome": "passed",
-      "duration_s": 0.0054264489999980015,
-      "markers": [
-        "",
-        "fake_api",
-        "name-too-long",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-too-long]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-Expected 2xx]",
-      "outcome": "passed",
-      "duration_s": 0.0021598330000038857,
-      "markers": [
-        "",
-        "<lambda>-Expected 2xx",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_failures_explain_what_went_wrong[<lambda>-Expected 2xx]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-to be present]",
       "outcome": "passed",
-      "duration_s": 0.001807785000004003,
+      "duration_s": 0.0014322809999924857,
       "markers": [
         "",
         "<lambda>-to be present",
@@ -1962,197 +1940,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_assertions.py::test_soft_assertions_collect_all_failures",
-      "outcome": "passed",
-      "duration_s": 0.0012185859999966908,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_soft_assertions_collect_all_failures",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-missing]",
-      "outcome": "passed",
-      "duration_s": 0.005661444000004678,
-      "markers": [
-        "",
-        "fake_api",
-        "name-missing",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-missing]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_get_path_handles_lists_and_missing",
-      "outcome": "passed",
-      "duration_s": 0.0006220589999976767,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_get_path_handles_lists_and_missing",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_schema_resolves_relative_refs_to_sibling_files",
-      "outcome": "passed",
-      "duration_s": 0.0031475790000037307,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_schema_resolves_relative_refs_to_sibling_files",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-null]",
-      "outcome": "passed",
-      "duration_s": 0.006149009000001371,
-      "markers": [
-        "",
-        "fake_api",
-        "name-null",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-null]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_assertions.py::test_schema_refuses_remote_refs",
-      "outcome": "passed",
-      "duration_s": 0.0013744809999955976,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_assertions.py",
-        "test_schema_refuses_remote_refs",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_no_auth_and_api_key_header_and_query",
-      "outcome": "passed",
-      "duration_s": 0.0015307509999971103,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_no_auth_and_api_key_header_and_query",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_bearer_token_sent_and_expired_token_fails_with_clear_message",
-      "outcome": "passed",
-      "duration_s": 0.0012858229999999082,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_bearer_token_sent_and_expired_token_fails_with_clear_message",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/fake_api/test_users_negative.py::test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-wrong-type]",
-      "outcome": "passed",
-      "duration_s": 0.005892017000000749,
-      "markers": [
-        "",
-        "fake_api",
-        "name-wrong-type",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_user_payload_is_rejected_with_422_pointing_at_the_field[name-wrong-type]",
-        "test_users_negative.py",
-        "tests"
-      ],
-      "tc_id": "USR-N01",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_jwt_expiry_reads_exp_claim_and_ignores_non_jwt",
-      "outcome": "passed",
-      "duration_s": 0.0009036110000018027,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_jwt_expiry_reads_exp_claim_and_ignores_non_jwt",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_logs_in_once_and_reuses_cached_token",
-      "outcome": "passed",
-      "duration_s": 0.0018888990000043293,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_token_endpoint_logs_in_once_and_reuses_cached_token",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-expected 'other']",
       "outcome": "passed",
-      "duration_s": 0.0024039040000012335,
+      "duration_s": 0.0015043499999976007,
       "markers": [
         "",
         "<lambda>-expected 'other'",
@@ -2167,25 +1957,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_token_is_refetched_once_after_server_side_revocation",
-      "outcome": "passed",
-      "duration_s": 0.001749516000000284,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_token_is_refetched_once_after_server_side_revocation",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-missing]",
       "outcome": "passed",
-      "duration_s": 0.0018380600000007519,
+      "duration_s": 0.001470098999995173,
       "markers": [
         "",
         "<lambda>-missing",
@@ -2200,41 +1974,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_expired_cached_token_is_refreshed_before_use",
-      "outcome": "passed",
-      "duration_s": 0.0016661130000024116,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_expired_cached_token_is_refreshed_before_use",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_failure_raises_auth_error",
-      "outcome": "passed",
-      "duration_s": 0.0012672490000014136,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_token_endpoint_failure_raises_auth_error",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-must not be present]",
       "outcome": "passed",
-      "duration_s": 0.0018662209999966706,
+      "duration_s": 0.0013820459999891455,
       "markers": [
         "",
         "<lambda>-must not be present",
@@ -2249,25 +1991,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_token_response_without_access_token_is_rejected",
-      "outcome": "passed",
-      "duration_s": 0.0013895689999969818,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_token_response_without_access_token_is_rejected",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-SLA is 5 ms]",
       "outcome": "passed",
-      "duration_s": 0.0023997300000004884,
+      "duration_s": 0.0013560470000015812,
       "markers": [
         "",
         "<lambda>-SLA is 5 ms",
@@ -2282,25 +2008,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_oauth2_client_credentials_and_refresh_token_grant",
-      "outcome": "passed",
-      "duration_s": 0.0019244410000034406,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_oauth2_client_credentials_and_refresh_token_grant",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_failures_explain_what_went_wrong[<lambda>-must not contain]",
       "outcome": "passed",
-      "duration_s": 0.0017854819999989502,
+      "duration_s": 0.0013133029999963242,
       "markers": [
         "",
         "<lambda>-must not contain",
@@ -2315,25 +2025,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_oauth2_password_grant_and_invalid_grant",
-      "outcome": "passed",
-      "duration_s": 0.0010550380000005077,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_oauth2_password_grant_and_invalid_grant",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_assertions.py::test_schema_validation_lists_every_violation",
       "outcome": "passed",
-      "duration_s": 0.001245043999997364,
+      "duration_s": 0.0009006129999917789,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2347,14 +2041,14 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_refresh_token_rejection_falls_back_to_full_login",
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_graphql_client_splits_data_and_errors",
       "outcome": "passed",
-      "duration_s": 0.0032639220000021396,
+      "duration_s": 0.0028042209999981083,
       "markers": [
         "",
         "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_refresh_token_rejection_falls_back_to_full_login",
+        "test_adapters_and_factory.py",
+        "test_graphql_client_splits_data_and_errors",
         "tests",
         "unit"
       ],
@@ -2365,7 +2059,7 @@
     {
       "nodeid": "tests/unit/test_assertions.py::test_schema_files_are_resolved_from_registered_dirs",
       "outcome": "passed",
-      "duration_s": 0.0021897739999978683,
+      "duration_s": 0.001552992000000586,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2381,7 +2075,7 @@
     {
       "nodeid": "tests/unit/test_assertions.py::test_model_parsing_returns_typed_object_or_fails",
       "outcome": "passed",
-      "duration_s": 0.0010712039999951628,
+      "duration_s": 0.0009052999999923372,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2395,14 +2089,30 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_cookie_session_login_sets_cookie_and_csrf_header",
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_unimplemented_protocols_fail_loudly",
       "outcome": "passed",
-      "duration_s": 0.0022925759999985473,
+      "duration_s": 0.0007403729999992947,
       "markers": [
         "",
         "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_cookie_session_login_sets_cookie_and_csrf_header",
+        "test_adapters_and_factory.py",
+        "test_unimplemented_protocols_fail_loudly",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_client_factory_caches_per_service_and_role",
+      "outcome": "passed",
+      "duration_s": 0.00710364799999752,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_client_factory_caches_per_service_and_role",
         "tests",
         "unit"
       ],
@@ -2413,7 +2123,7 @@
     {
       "nodeid": "tests/unit/test_assertions.py::test_non_json_body_gives_readable_error",
       "outcome": "passed",
-      "duration_s": 0.0010478479999989077,
+      "duration_s": 0.0007881720000000314,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2427,9 +2137,233 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_auth.py::test_token_is_refetched_once_after_server_side_revocation",
+      "outcome": "passed",
+      "duration_s": 0.0015932530000029033,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_token_is_refetched_once_after_server_side_revocation",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_expired_cached_token_is_refreshed_before_use",
+      "outcome": "passed",
+      "duration_s": 0.0010729319999995823,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_expired_cached_token_is_refreshed_before_use",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_failure_raises_auth_error",
+      "outcome": "passed",
+      "duration_s": 0.0008666619999999625,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_token_endpoint_failure_raises_auth_error",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_adapters_and_factory.py::test_base_service_builds_paths",
+      "outcome": "passed",
+      "duration_s": 0.0005127409999943211,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_adapters_and_factory.py",
+        "test_base_service_builds_paths",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_token_response_without_access_token_is_rejected",
+      "outcome": "passed",
+      "duration_s": 0.0011551460000021052,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_token_response_without_access_token_is_rejected",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_soft_assertions_collect_all_failures",
+      "outcome": "passed",
+      "duration_s": 0.0009169219999876077,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_soft_assertions_collect_all_failures",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_oauth2_client_credentials_and_refresh_token_grant",
+      "outcome": "passed",
+      "duration_s": 0.0014303170000076193,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_oauth2_client_credentials_and_refresh_token_grant",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_get_path_handles_lists_and_missing",
+      "outcome": "passed",
+      "duration_s": 0.0004890749999972854,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_get_path_handles_lists_and_missing",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_oauth2_password_grant_and_invalid_grant",
+      "outcome": "passed",
+      "duration_s": 0.0007086039999961713,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_oauth2_password_grant_and_invalid_grant",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_schema_resolves_relative_refs_to_sibling_files",
+      "outcome": "passed",
+      "duration_s": 0.0026628400000063834,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_schema_resolves_relative_refs_to_sibling_files",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_refresh_token_rejection_falls_back_to_full_login",
+      "outcome": "passed",
+      "duration_s": 0.0011869320000030825,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_refresh_token_rejection_falls_back_to_full_login",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_assertions.py::test_schema_refuses_remote_refs",
+      "outcome": "passed",
+      "duration_s": 0.0008274720000045477,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_assertions.py",
+        "test_schema_refuses_remote_refs",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_cookie_session_login_sets_cookie_and_csrf_header",
+      "outcome": "passed",
+      "duration_s": 0.0017784420000097612,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_cookie_session_login_sets_cookie_and_csrf_header",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_no_auth_and_api_key_header_and_query",
+      "outcome": "passed",
+      "duration_s": 0.001290196999995885,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_no_auth_and_api_key_header_and_query",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/unit/test_auth.py::test_cookie_session_login_failure",
       "outcome": "passed",
-      "duration_s": 0.001215180999999177,
+      "duration_s": 0.0009097960000090666,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2443,15 +2377,14 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth4-TokenEndpointAuth]",
+      "nodeid": "tests/unit/test_auth.py::test_bearer_token_sent_and_expired_token_fails_with_clear_message",
       "outcome": "passed",
-      "duration_s": 0.0016375300000035509,
+      "duration_s": 0.0010262609999998062,
       "markers": [
         "",
-        "auth4-TokenEndpointAuth",
         "pytest-api-automation-framework",
         "test_auth.py",
-        "test_factory_builds_each_strategy[auth4-TokenEndpointAuth]",
+        "test_bearer_token_sent_and_expired_token_fails_with_clear_message",
         "tests",
         "unit"
       ],
@@ -2462,7 +2395,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_hmac_signature_is_deterministic_and_verifiable",
       "outcome": "passed",
-      "duration_s": 0.0013775729999991881,
+      "duration_s": 0.0010653719999993427,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2476,15 +2409,30 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth5-OAuth2Auth]",
+      "nodeid": "tests/unit/test_auth.py::test_jwt_expiry_reads_exp_claim_and_ignores_non_jwt",
       "outcome": "passed",
-      "duration_s": 0.0016559980000039332,
+      "duration_s": 0.0005366070000007994,
       "markers": [
         "",
-        "auth5-OAuth2Auth",
         "pytest-api-automation-framework",
         "test_auth.py",
-        "test_factory_builds_each_strategy[auth5-OAuth2Auth]",
+        "test_jwt_expiry_reads_exp_claim_and_ignores_non_jwt",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_logs_in_once_and_reuses_cached_token",
+      "outcome": "passed",
+      "duration_s": 0.001354014000007453,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_token_endpoint_logs_in_once_and_reuses_cached_token",
         "tests",
         "unit"
       ],
@@ -2495,7 +2443,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_token_cache_validity_and_invalidation",
       "outcome": "passed",
-      "duration_s": 0.0007477579999992656,
+      "duration_s": 0.0005383890000061342,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2509,26 +2457,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth6-CookieSessionAuth]",
-      "outcome": "passed",
-      "duration_s": 0.0016537539999958994,
-      "markers": [
-        "",
-        "auth6-CookieSessionAuth",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_factory_builds_each_strategy[auth6-CookieSessionAuth]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth0-NoAuth]",
       "outcome": "passed",
-      "duration_s": 0.0022225520000027643,
+      "duration_s": 0.0015092269999996688,
       "markers": [
         "",
         "auth0-NoAuth",
@@ -2543,15 +2474,15 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth7-HmacAuth]",
+      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth4-TokenEndpointAuth]",
       "outcome": "passed",
-      "duration_s": 0.0017410529999963842,
+      "duration_s": 0.0012980799999979808,
       "markers": [
         "",
-        "auth7-HmacAuth",
+        "auth4-TokenEndpointAuth",
         "pytest-api-automation-framework",
         "test_auth.py",
-        "test_factory_builds_each_strategy[auth7-HmacAuth]",
+        "test_factory_builds_each_strategy[auth4-TokenEndpointAuth]",
         "tests",
         "unit"
       ],
@@ -2562,7 +2493,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth1-ApiKeyAuth]",
       "outcome": "passed",
-      "duration_s": 0.001789807000001531,
+      "duration_s": 0.0012932530000071552,
       "markers": [
         "",
         "auth1-ApiKeyAuth",
@@ -2577,14 +2508,15 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_factory_errors_and_custom_registration",
+      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth5-OAuth2Auth]",
       "outcome": "passed",
-      "duration_s": 0.0008846240000011107,
+      "duration_s": 0.0011922609999999167,
       "markers": [
         "",
+        "auth5-OAuth2Auth",
         "pytest-api-automation-framework",
         "test_auth.py",
-        "test_factory_errors_and_custom_registration",
+        "test_factory_builds_each_strategy[auth5-OAuth2Auth]",
         "tests",
         "unit"
       ],
@@ -2595,7 +2527,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth2-BasicAuth]",
       "outcome": "passed",
-      "duration_s": 0.0017553660000011462,
+      "duration_s": 0.0013203319999917085,
       "markers": [
         "",
         "auth2-BasicAuth",
@@ -2610,30 +2542,15 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_supports_custom_field_names_and_extra_login_fields",
+      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth6-CookieSessionAuth]",
       "outcome": "passed",
-      "duration_s": 0.0014706960000019365,
+      "duration_s": 0.001598932000000275,
       "markers": [
         "",
+        "auth6-CookieSessionAuth",
         "pytest-api-automation-framework",
         "test_auth.py",
-        "test_token_endpoint_supports_custom_field_names_and_extra_login_fields",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_names_the_missing_custom_field",
-      "outcome": "passed",
-      "duration_s": 0.0013301060000010523,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_auth.py",
-        "test_token_endpoint_names_the_missing_custom_field",
+        "test_factory_builds_each_strategy[auth6-CookieSessionAuth]",
         "tests",
         "unit"
       ],
@@ -2644,7 +2561,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth3-BearerAuth]",
       "outcome": "passed",
-      "duration_s": 0.002177009000000396,
+      "duration_s": 0.0012939050000042585,
       "markers": [
         "",
         "auth3-BearerAuth",
@@ -2659,14 +2576,31 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_client.py::test_transport_error_retried_for_get_and_raised_for_post",
+      "nodeid": "tests/unit/test_auth.py::test_factory_builds_each_strategy[auth7-HmacAuth]",
       "outcome": "passed",
-      "duration_s": 0.002904386000000869,
+      "duration_s": 0.0012679849999983617,
+      "markers": [
+        "",
+        "auth7-HmacAuth",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_factory_builds_each_strategy[auth7-HmacAuth]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_auth.py::test_factory_errors_and_custom_registration",
+      "outcome": "passed",
+      "duration_s": 0.0006430050000005849,
       "markers": [
         "",
         "pytest-api-automation-framework",
-        "test_client.py",
-        "test_transport_error_retried_for_get_and_raised_for_post",
+        "test_auth.py",
+        "test_factory_errors_and_custom_registration",
         "tests",
         "unit"
       ],
@@ -2677,7 +2611,7 @@
     {
       "nodeid": "tests/unit/test_auth.py::test_credentials_never_show_the_password",
       "outcome": "passed",
-      "duration_s": 0.0008341469999955109,
+      "duration_s": 0.0005325210000108882,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2691,9 +2625,25 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_supports_custom_field_names_and_extra_login_fields",
+      "outcome": "passed",
+      "duration_s": 0.0009129309999948987,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_auth.py",
+        "test_token_endpoint_supports_custom_field_names_and_extra_login_fields",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/unit/test_client.py::test_request_uses_base_url_default_headers_and_correlation_id",
       "outcome": "passed",
-      "duration_s": 0.0028128070000050798,
+      "duration_s": 0.0020793029999950363,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2707,14 +2657,14 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_client.py::test_body_encodings",
+      "nodeid": "tests/unit/test_auth.py::test_token_endpoint_names_the_missing_custom_field",
       "outcome": "passed",
-      "duration_s": 0.0033504109999995535,
+      "duration_s": 0.0009085449999943762,
       "markers": [
         "",
         "pytest-api-automation-framework",
-        "test_body_encodings",
-        "test_client.py",
+        "test_auth.py",
+        "test_token_endpoint_names_the_missing_custom_field",
         "tests",
         "unit"
       ],
@@ -2725,7 +2675,7 @@
     {
       "nodeid": "tests/unit/test_client.py::test_get_is_retried_on_503_then_succeeds",
       "outcome": "passed",
-      "duration_s": 0.0031704130000029807,
+      "duration_s": 0.0022282859999975813,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2739,14 +2689,14 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_client.py::test_body_without_content_type_is_a_usage_error",
+      "nodeid": "tests/unit/test_client.py::test_transport_error_retried_for_get_and_raised_for_post",
       "outcome": "passed",
-      "duration_s": 0.0018739760000023864,
+      "duration_s": 0.0021919729999950732,
       "markers": [
         "",
         "pytest-api-automation-framework",
-        "test_body_without_content_type_is_a_usage_error",
         "test_client.py",
+        "test_transport_error_retried_for_get_and_raised_for_post",
         "tests",
         "unit"
       ],
@@ -2757,7 +2707,7 @@
     {
       "nodeid": "tests/unit/test_client.py::test_post_is_not_retried_on_503_to_avoid_duplicates",
       "outcome": "passed",
-      "duration_s": 0.002839178999998637,
+      "duration_s": 0.0020166589999988105,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2771,9 +2721,91 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_client.py::test_body_encodings",
+      "outcome": "passed",
+      "duration_s": 0.0027536160000067866,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_body_encodings",
+        "test_client.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/fake_api/test_resilience_and_security.py::test_429_is_retried_after_the_retry_after_delay",
+      "outcome": "passed",
+      "duration_s": 1.0084789899999933,
+      "markers": [
+        "",
+        "fake_api",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_429_is_retried_after_the_retry_after_delay",
+        "test_resilience_and_security.py",
+        "tests"
+      ],
+      "tc_id": "RES-003",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_post_is_retried_on_429_honouring_retry_after",
+      "outcome": "passed",
+      "duration_s": 0.0021238000000067814,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_post_is_retried_on_429_honouring_retry_after",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_body_without_content_type_is_a_usage_error",
+      "outcome": "passed",
+      "duration_s": 0.0012919600000032005,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_body_without_content_type_is_a_usage_error",
+        "test_client.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_retry_can_be_disabled_per_request",
+      "outcome": "passed",
+      "duration_s": 0.001614854999999693,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_retry_can_be_disabled_per_request",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/unit/test_client.py::test_unknown_content_type_is_rejected",
       "outcome": "passed",
-      "duration_s": 0.0026954929999973842,
+      "duration_s": 0.0014936949999935223,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -2787,9 +2819,482 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_client.py::test_all_verbs_and_context_manager",
+      "outcome": "passed",
+      "duration_s": 0.0027420280000001185,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_all_verbs_and_context_manager",
+        "test_client.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_per_request_auth_overrides_client_default",
+      "outcome": "passed",
+      "duration_s": 0.001915787999998031,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_per_request_auth_overrides_client_default",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_every_request_has_a_timeout",
+      "outcome": "passed",
+      "duration_s": 0.0018026080000055344,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_every_request_has_a_timeout",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_min_interval_throttles_consecutive_requests",
+      "outcome": "passed",
+      "duration_s": 0.0017843400000074894,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_min_interval_throttles_consecutive_requests",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_unknown_env_lists_available_envs",
+      "outcome": "passed",
+      "duration_s": 0.0016092180000057965,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_unknown_env_lists_available_envs",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_client.py::test_no_throttle_by_default",
+      "outcome": "passed",
+      "duration_s": 0.0016878040000065653,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_client.py",
+        "test_no_throttle_by_default",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {}-at least one service]",
+      "outcome": "passed",
+      "duration_s": 0.002476110000003473,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "services: {}-at least one service",
+        "test_config.py",
+        "test_invalid_config_is_rejected[services: {}-at least one service]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_interpolate_uses_env_value_then_default",
+      "outcome": "passed",
+      "duration_s": 0.0005391200000062213,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_interpolate_uses_env_value_then_default",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_interpolate_missing_required_var_names_the_variable",
+      "outcome": "passed",
+      "duration_s": 0.0005521989999976995,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_interpolate_missing_required_var_names_the_variable",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config]",
+      "outcome": "passed",
+      "duration_s": 0.0025113909999987527,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config",
+        "test_config.py",
+        "test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_load_environment_builds_services",
+      "outcome": "passed",
+      "duration_s": 0.0021910710000057065,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_load_environment_builds_services",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_run_settings_read_env_vars",
+      "outcome": "passed",
+      "duration_s": 0.0022428780000041115,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_run_settings_read_env_vars",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config]",
+      "outcome": "passed",
+      "duration_s": 0.002352422000008403,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config",
+        "test_config.py",
+        "test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_sensitive_headers_are_masked_case_insensitively",
+      "outcome": "passed",
+      "duration_s": 0.0005045279999933427,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_sensitive_headers_are_masked_case_insensitively",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_config.py::test_unknown_service_and_role_errors_list_known_names",
+      "outcome": "passed",
+      "duration_s": 0.0021246199999893634,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_config.py",
+        "test_unknown_service_and_role_errors_list_known_names",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_nested_json_secrets_are_masked",
+      "outcome": "passed",
+      "duration_s": 0.00048301599999689415,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_nested_json_secrets_are_masked",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_text_bodies_are_masked_structurally_or_by_pattern",
+      "outcome": "passed",
+      "duration_s": 0.0006292050000027416,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_text_bodies_are_masked_structurally_or_by_pattern",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_curl_masks_secrets_and_summarises_binary_and_multipart",
+      "outcome": "passed",
+      "duration_s": 0.0036120050000008064,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_curl_masks_secrets_and_summarises_binary_and_multipart",
+        "test_masking.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_query_string_secrets_are_masked",
+      "outcome": "passed",
+      "duration_s": 0.000508413000005703,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_query_string_secrets_are_masked",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[newPassword]",
+      "outcome": "passed",
+      "duration_s": 0.0008722990000009645,
+      "markers": [
+        "",
+        "newPassword",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[newPassword]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[clientSecret]",
+      "outcome": "passed",
+      "duration_s": 0.0009473429999999894,
+      "markers": [
+        "",
+        "clientSecret",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[clientSecret]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[accessToken]",
+      "outcome": "passed",
+      "duration_s": 0.0010482949999968127,
+      "markers": [
+        "",
+        "accessToken",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[accessToken]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_ordinary_keys_that_mention_secret_words_are_kept",
+      "outcome": "passed",
+      "duration_s": 0.0005971870000038848,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_ordinary_keys_that_mention_secret_words_are_kept",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[refreshToken]",
+      "outcome": "passed",
+      "duration_s": 0.0009657399999980498,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "refreshToken",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[refreshToken]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_jwts_are_masked_wherever_they_appear",
+      "outcome": "passed",
+      "duration_s": 0.0006270919999948887,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_jwts_are_masked_wherever_they_appear",
+        "test_masking.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[Refresh-Token]",
+      "outcome": "passed",
+      "duration_s": 0.0009751649999927281,
+      "markers": [
+        "",
+        "Refresh-Token",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[Refresh-Token]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_pytest_plugin.py::test_run_stops_with_clear_message_when_a_service_is_down",
+      "outcome": "passed",
+      "duration_s": 0.6617667050000051,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_pytest_plugin.py",
+        "test_run_stops_with_clear_message_when_a_service_is_down",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[X_Auth_Token]",
+      "outcome": "passed",
+      "duration_s": 0.0009652200000047628,
+      "markers": [
+        "",
+        "X_Auth_Token",
+        "pytest-api-automation-framework",
+        "test_masking.py",
+        "test_secret_keys_are_masked_in_any_naming_style[X_Auth_Token]",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/unit/test_pytest_plugin.py::test_executive_summary_classifies_every_outcome",
+      "outcome": "passed",
+      "duration_s": 0.564294739999994,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_executive_summary_classifies_every_outcome",
+        "test_pytest_plugin.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_uploaded_file_downloads_byte_for_byte[1-byte]",
       "outcome": "passed",
-      "duration_s": 0.01225208800000388,
+      "duration_s": 0.009818097000000137,
       "markers": [
         "",
         "1-byte",
@@ -2806,105 +3311,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_client.py::test_per_request_auth_overrides_client_default",
-      "outcome": "passed",
-      "duration_s": 0.002848066999998622,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_per_request_auth_overrides_client_default",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_post_is_retried_on_429_honouring_retry_after",
-      "outcome": "passed",
-      "duration_s": 0.0029208099999991077,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_post_is_retried_on_429_honouring_retry_after",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_every_request_has_a_timeout",
-      "outcome": "passed",
-      "duration_s": 0.0026253890000020874,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_every_request_has_a_timeout",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_retry_can_be_disabled_per_request",
-      "outcome": "passed",
-      "duration_s": 0.002673111000000006,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_retry_can_be_disabled_per_request",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_all_verbs_and_context_manager",
-      "outcome": "passed",
-      "duration_s": 0.00452958600000386,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_all_verbs_and_context_manager",
-        "test_client.py",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_unknown_env_lists_available_envs",
-      "outcome": "passed",
-      "duration_s": 0.002494429000002185,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_unknown_env_lists_available_envs",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_uploaded_file_downloads_byte_for_byte[1-kb]",
       "outcome": "passed",
-      "duration_s": 0.009948047000001736,
+      "duration_s": 0.008386126999994303,
       "markers": [
         "",
         "1-kb",
@@ -2921,91 +3330,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {}-at least one service]",
-      "outcome": "passed",
-      "duration_s": 0.003770631000001856,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "services: {}-at least one service",
-        "test_config.py",
-        "test_invalid_config_is_rejected[services: {}-at least one service]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_min_interval_throttles_consecutive_requests",
-      "outcome": "passed",
-      "duration_s": 0.0025878649999988568,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_min_interval_throttles_consecutive_requests",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_client.py::test_no_throttle_by_default",
-      "outcome": "passed",
-      "duration_s": 0.0028262559999951975,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_client.py",
-        "test_no_throttle_by_default",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config]",
-      "outcome": "passed",
-      "duration_s": 0.004598097000002355,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config",
-        "test_config.py",
-        "test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', timeout_s: -1}}-Invalid service config]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_interpolate_uses_env_value_then_default",
-      "outcome": "passed",
-      "duration_s": 0.0008197909999978492,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_interpolate_uses_env_value_then_default",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_uploaded_file_downloads_byte_for_byte[just-under-limit]",
       "outcome": "passed",
-      "duration_s": 0.02017284800000141,
+      "duration_s": 0.016769366000005448,
       "markers": [
         "",
         "fake_api",
@@ -3022,188 +3349,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_config.py::test_interpolate_missing_required_var_names_the_variable",
-      "outcome": "passed",
-      "duration_s": 0.0010591249999976071,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_interpolate_missing_required_var_names_the_variable",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config]",
-      "outcome": "passed",
-      "duration_s": 0.003291240999999445,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config",
-        "test_config.py",
-        "test_invalid_config_is_rejected[services: {a: {base_url: 'http://a', unknown_key: 1}}-Invalid service config]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_load_environment_builds_services",
-      "outcome": "passed",
-      "duration_s": 0.004268843999998495,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_load_environment_builds_services",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_unknown_service_and_role_errors_list_known_names",
-      "outcome": "passed",
-      "duration_s": 0.0022920400000003838,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_unknown_service_and_role_errors_list_known_names",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_config.py::test_run_settings_read_env_vars",
-      "outcome": "passed",
-      "duration_s": 0.0029453050000007863,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_config.py",
-        "test_run_settings_read_env_vars",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_curl_masks_secrets_and_summarises_binary_and_multipart",
-      "outcome": "passed",
-      "duration_s": 0.005194065999997832,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_curl_masks_secrets_and_summarises_binary_and_multipart",
-        "test_masking.py",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_sensitive_headers_are_masked_case_insensitively",
-      "outcome": "passed",
-      "duration_s": 0.0009089919999993867,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_sensitive_headers_are_masked_case_insensitively",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_nested_json_secrets_are_masked",
-      "outcome": "passed",
-      "duration_s": 0.0007915769999975453,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_nested_json_secrets_are_masked",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[accessToken]",
-      "outcome": "passed",
-      "duration_s": 0.0016969200000005458,
-      "markers": [
-        "",
-        "accessToken",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[accessToken]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_text_bodies_are_masked_structurally_or_by_pattern",
-      "outcome": "passed",
-      "duration_s": 0.001928702000000726,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_text_bodies_are_masked_structurally_or_by_pattern",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[refreshToken]",
-      "outcome": "passed",
-      "duration_s": 0.0023444059999988553,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "refreshToken",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[refreshToken]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_file_size_limits[empty]",
       "outcome": "passed",
-      "duration_s": 0.008625348999999005,
+      "duration_s": 0.007401135999998587,
       "markers": [
         "",
         "empty",
@@ -3221,93 +3369,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_masking.py::test_query_string_secrets_are_masked",
-      "outcome": "passed",
-      "duration_s": 0.0008885549999995135,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_query_string_secrets_are_masked",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[newPassword]",
-      "outcome": "passed",
-      "duration_s": 0.0015922659999958455,
-      "markers": [
-        "",
-        "newPassword",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[newPassword]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[Refresh-Token]",
-      "outcome": "passed",
-      "duration_s": 0.0016115929999998002,
-      "markers": [
-        "",
-        "Refresh-Token",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[Refresh-Token]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[clientSecret]",
-      "outcome": "passed",
-      "duration_s": 0.0015316910000002792,
-      "markers": [
-        "",
-        "clientSecret",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[clientSecret]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_secret_keys_are_masked_in_any_naming_style[X_Auth_Token]",
-      "outcome": "passed",
-      "duration_s": 0.0016385769999978095,
-      "markers": [
-        "",
-        "X_Auth_Token",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_secret_keys_are_masked_in_any_naming_style[X_Auth_Token]",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_async_and_files.py::test_file_size_limits[over-limit]",
       "outcome": "passed",
-      "duration_s": 0.009898329999998623,
+      "duration_s": 0.009732417999998688,
       "markers": [
         "",
         "fake_api",
@@ -3325,73 +3389,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_masking.py::test_ordinary_keys_that_mention_secret_words_are_kept",
-      "outcome": "passed",
-      "duration_s": 0.0008458440000040923,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_masking.py",
-        "test_ordinary_keys_that_mention_secret_words_are_kept",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_pytest_plugin.py::test_run_stops_with_clear_message_when_a_service_is_down",
-      "outcome": "passed",
-      "duration_s": 0.7244686879999982,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_pytest_plugin.py",
-        "test_run_stops_with_clear_message_when_a_service_is_down",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_masking.py::test_jwts_are_masked_wherever_they_appear",
-      "outcome": "passed",
-      "duration_s": 0.0012869189999982211,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_jwts_are_masked_wherever_they_appear",
-        "test_masking.py",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/unit/test_pytest_plugin.py::test_executive_summary_classifies_every_outcome",
-      "outcome": "passed",
-      "duration_s": 0.6301621249999982,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_executive_summary_classifies_every_outcome",
-        "test_pytest_plugin.py",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_auth.py::test_login_with_valid_credentials_returns_a_bearer_token",
       "outcome": "passed",
-      "duration_s": 0.010966237000001655,
+      "duration_s": 0.011349375999998301,
       "markers": [
         "",
         "auth",
@@ -3411,7 +3411,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_login_with_bad_credentials_returns_401_without_saying_which_part_was_wrong[wrong-password]",
       "outcome": "passed",
-      "duration_s": 0.006348851000002043,
+      "duration_s": 0.005579640999997082,
       "markers": [
         "",
         "auth",
@@ -3431,7 +3431,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_login_with_bad_credentials_returns_401_without_saying_which_part_was_wrong[unknown-user]",
       "outcome": "passed",
-      "duration_s": 0.00624626899999825,
+      "duration_s": 0.005374822000000279,
       "markers": [
         "",
         "auth",
@@ -3451,7 +3451,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_login_with_bad_credentials_returns_401_without_saying_which_part_was_wrong[username-is-case-sensitive]",
       "outcome": "passed",
-      "duration_s": 0.006242033000006586,
+      "duration_s": 0.0056576680000048896,
       "markers": [
         "",
         "auth",
@@ -3471,7 +3471,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_request_without_token_returns_401_with_challenge",
       "outcome": "passed",
-      "duration_s": 0.005330445999998545,
+      "duration_s": 0.004323124000002565,
       "markers": [
         "",
         "auth",
@@ -3491,7 +3491,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_invalid_credentials_in_header_return_401[Bearer not-a-real-token]",
       "outcome": "passed",
-      "duration_s": 0.005310064999999753,
+      "duration_s": 0.004313158000002204,
       "markers": [
         "",
         "Bearer not-a-real-token",
@@ -3511,7 +3511,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_invalid_credentials_in_header_return_401[Basic YWxpY2U6YWxpY2UtcGFzcw==]",
       "outcome": "passed",
-      "duration_s": 0.00546883900000239,
+      "duration_s": 0.003932036999998445,
       "markers": [
         "",
         "Basic YWxpY2U6YWxpY2UtcGFzcw==",
@@ -3531,7 +3531,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_invalid_credentials_in_header_return_401[Bearer]",
       "outcome": "passed",
-      "duration_s": 0.005288945000003764,
+      "duration_s": 0.004399667000001273,
       "markers": [
         "",
         "Bearer",
@@ -3551,7 +3551,7 @@
     {
       "nodeid": "tests/fake_api/test_auth.py::test_invalid_credentials_in_header_return_401[bearer valid-looking]",
       "outcome": "passed",
-      "duration_s": 0.005241361000003053,
+      "duration_s": 0.003906096999997999,
       "markers": [
         "",
         "auth",
@@ -3571,7 +3571,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_parse_retry_after[None-None]",
       "outcome": "passed",
-      "duration_s": 0.002386793999995973,
+      "duration_s": 0.0016984510000028763,
       "markers": [
         "",
         "None-None",
@@ -3588,7 +3588,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_parse_retry_after[-None]",
       "outcome": "passed",
-      "duration_s": 0.0020632240000004742,
+      "duration_s": 0.0015498590000007084,
       "markers": [
         "",
         "-None",
@@ -3605,7 +3605,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_parse_retry_after[soon-None]",
       "outcome": "passed",
-      "duration_s": 0.002717254000003777,
+      "duration_s": 0.0017497969999951124,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3622,7 +3622,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_parse_retry_after[Wed, 21 Oct 2026 07:28:10 GMT-10.0]",
       "outcome": "passed",
-      "duration_s": 0.002094763999998861,
+      "duration_s": 0.001428495999995505,
       "markers": [
         "",
         "Wed, 21 Oct 2026 07:28:10 GMT-10.0",
@@ -3639,7 +3639,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_past_http_date_means_retry_now",
       "outcome": "passed",
-      "duration_s": 0.001299363999997638,
+      "duration_s": 0.000595914999998115,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3655,7 +3655,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_transient_errors_are_retried_only_for_idempotent_methods",
       "outcome": "passed",
-      "duration_s": 0.0011561780000022281,
+      "duration_s": 0.0008394099999975424,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3671,7 +3671,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_429_is_retried_for_any_method_and_respects_retry_after_cap",
       "outcome": "passed",
-      "duration_s": 0.0010815079999950683,
+      "duration_s": 0.000712679999999466,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3687,7 +3687,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_transport_errors_retry_only_idempotent_methods",
       "outcome": "passed",
-      "duration_s": 0.000902705999997977,
+      "duration_s": 0.0005870119999968892,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3703,7 +3703,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_non_transient_transport_errors_are_never_retried",
       "outcome": "passed",
-      "duration_s": 0.0009298800000010488,
+      "duration_s": 0.0006195509999997739,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3719,7 +3719,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_json_and_vendor_json_roundtrip",
       "outcome": "passed",
-      "duration_s": 0.00090062599999996,
+      "duration_s": 0.0006728010000003337,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3735,7 +3735,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_form_encoding",
       "outcome": "passed",
-      "duration_s": 0.0012827639999990481,
+      "duration_s": 0.0008376080000047637,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3751,7 +3751,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_xml_roundtrip_with_repeated_elements",
       "outcome": "passed",
-      "duration_s": 0.0016335029999936523,
+      "duration_s": 0.0012346440000001735,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3767,7 +3767,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_xml_decoder_blocks_entity_expansion_attacks",
       "outcome": "passed",
-      "duration_s": 0.0010882469999984323,
+      "duration_s": 0.0008121490000050358,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3783,7 +3783,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_text_binary_and_unknown_types",
       "outcome": "passed",
-      "duration_s": 0.001103543999995793,
+      "duration_s": 0.0006398210000000404,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3799,7 +3799,7 @@
     {
       "nodeid": "tests/unit/test_serializers.py::test_custom_codec_registration",
       "outcome": "passed",
-      "duration_s": 0.0008572800000052894,
+      "duration_s": 0.0005800520000036613,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3815,7 +3815,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[passed-call--None]",
       "outcome": "passed",
-      "duration_s": 0.0031788699999992787,
+      "duration_s": 0.0024617159999991145,
       "markers": [
         "",
         "passed-call--None",
@@ -3832,7 +3832,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[failed-call-AssertionError-Product defect]",
       "outcome": "passed",
-      "duration_s": 0.0030484780000001876,
+      "duration_s": 0.0023437200000060443,
       "markers": [
         "",
         "failed-call-AssertionError-Product defect",
@@ -3849,7 +3849,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[failed-call-httpx.ConnectError: refused-Environment issue]",
       "outcome": "passed",
-      "duration_s": 0.0029463669999998388,
+      "duration_s": 0.0023487380000020153,
       "markers": [
         "",
         "failed-call-httpx.ConnectError: refused-Environment issue",
@@ -3866,7 +3866,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[broken-setup-EnvironmentUnavailableError-Environment issue]",
       "outcome": "passed",
-      "duration_s": 0.0029900069999975187,
+      "duration_s": 0.0027595449999964217,
       "markers": [
         "",
         "broken-setup-EnvironmentUnavailableError-Environment issue",
@@ -3883,7 +3883,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[broken-setup-ConfigError: Environment variable 'X'-Configuration / credentials]",
       "outcome": "passed",
-      "duration_s": 0.0030533200000029126,
+      "duration_s": 0.002510100000002069,
       "markers": [
         "",
         "broken-setup-ConfigError: Environment variable 'X'-Configuration / credentials",
@@ -3900,7 +3900,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[failed-call-TokenExpiredError: expired-Configuration / credentials]",
       "outcome": "passed",
-      "duration_s": 0.0029411899999978175,
+      "duration_s": 0.0023533159999971076,
       "markers": [
         "",
         "failed-call-TokenExpiredError: expired-Configuration / credentials",
@@ -3917,7 +3917,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_classify[broken-setup-KeyError-Test defect]",
       "outcome": "passed",
-      "duration_s": 0.0034311410000036346,
+      "duration_s": 0.0023541779999973755,
       "markers": [
         "",
         "broken-setup-KeyError-Test defect",
@@ -3934,7 +3934,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_short_message_takes_the_first_error_line_and_truncates",
       "outcome": "passed",
-      "duration_s": 0.000884082999995428,
+      "duration_s": 0.0006226550000008046,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3950,7 +3950,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests0-NO TESTS RAN]",
       "outcome": "passed",
-      "duration_s": 0.002206931999999995,
+      "duration_s": 0.0017238699999992946,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3967,7 +3967,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests1-READY]",
       "outcome": "passed",
-      "duration_s": 0.002096377999997401,
+      "duration_s": 0.0014207839999968996,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -3984,7 +3984,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests2-NOT READY]",
       "outcome": "passed",
-      "duration_s": 0.0021165660000015407,
+      "duration_s": 0.0015380809999996359,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4001,7 +4001,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests3-NOT READY]",
       "outcome": "passed",
-      "duration_s": 0.0020706599999975595,
+      "duration_s": 0.0015334930000037161,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4018,7 +4018,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests4-BLOCKED]",
       "outcome": "passed",
-      "duration_s": 0.002099016000002507,
+      "duration_s": 0.0015721910000010553,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4035,7 +4035,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests5-AT RISK]",
       "outcome": "passed",
-      "duration_s": 0.002079038999998062,
+      "duration_s": 0.001805402000002232,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4052,7 +4052,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_verdict[tests6-READY]",
       "outcome": "passed",
-      "duration_s": 0.0023400259999988293,
+      "duration_s": 0.001658249999998418,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4069,7 +4069,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_numbers_exclude_framework_self_tests_from_api_results",
       "outcome": "passed",
-      "duration_s": 0.0010782440000021154,
+      "duration_s": 0.000814742999999396,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4085,7 +4085,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_only_self_tests_are_reported_as_the_scope",
       "outcome": "passed",
-      "duration_s": 0.0009031680000006759,
+      "duration_s": 0.0006397810000038362,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4101,7 +4101,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_renders_markdown_and_html_with_problems_bugs_and_orphans",
       "outcome": "passed",
-      "duration_s": 0.0041774609999976065,
+      "duration_s": 0.0034954400000017927,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4117,7 +4117,7 @@
     {
       "nodeid": "tests/unit/test_summary.py::test_renders_clean_run_without_optional_sections",
       "outcome": "passed",
-      "duration_s": 0.0013102720000013335,
+      "duration_s": 0.0009319999999988227,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4133,7 +4133,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_wait_until_returns_as_soon_as_condition_holds",
       "outcome": "passed",
-      "duration_s": 0.0008947589999941385,
+      "duration_s": 0.0006702270000076282,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4149,7 +4149,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_wait_until_times_out_with_last_value",
       "outcome": "passed",
-      "duration_s": 0.0013849239999998986,
+      "duration_s": 0.0010500479999961954,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4165,7 +4165,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_data_context_unique_and_reproducible",
       "outcome": "passed",
-      "duration_s": 0.03241036900000083,
+      "duration_s": 0.02706101599999755,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4181,7 +4181,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_load_data_supports_json_yaml_csv",
       "outcome": "passed",
-      "duration_s": 0.0032105239999964397,
+      "duration_s": 0.0029147779999973977,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4197,7 +4197,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_cleanup_runs_in_reverse_and_records_orphans",
       "outcome": "passed",
-      "duration_s": 0.0011993239999981142,
+      "duration_s": 0.0008377879999912352,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4213,7 +4213,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_workflow_reports_failing_step_and_context_requires_values",
       "outcome": "passed",
-      "duration_s": 0.002741231000001676,
+      "duration_s": 0.0020256619999940995,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4229,7 +4229,7 @@
     {
       "nodeid": "tests/unit/test_utils.py::test_webhook_receiver_captures_calls",
       "outcome": "passed",
-      "duration_s": 0.518936784000001,
+      "duration_s": 0.5141511309999984,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4245,7 +4245,7 @@
     {
       "nodeid": "tests/unit/test_pytest_plugin.py::test_suites_run_only_in_environments_that_define_their_service",
       "outcome": "passed",
-      "duration_s": 0.5945992619999991,
+      "duration_s": 0.46879749000000004,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4261,7 +4261,7 @@
     {
       "nodeid": "tests/unit/test_pytest_plugin.py::test_header_prints_env_and_reproducible_seed",
       "outcome": "passed",
-      "duration_s": 0.5992253550000015,
+      "duration_s": 0.5483452779999922,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4275,9 +4275,25 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_utils.py::test_file_helpers_are_deterministic",
+      "outcome": "passed",
+      "duration_s": 0.14990129400000285,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_file_helpers_are_deterministic",
+        "test_utils.py",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_security_headers_are_present_on_success_and_error_responses",
       "outcome": "passed",
-      "duration_s": 0.01361232799999712,
+      "duration_s": 0.010984379000007038,
       "markers": [
         "",
         "fake_api",
@@ -4296,7 +4312,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[' OR '1'='1]",
       "outcome": "passed",
-      "duration_s": 0.02127132599999726,
+      "duration_s": 0.01739325999999153,
       "markers": [
         "",
         "' OR '1'='1",
@@ -4316,7 +4332,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[Robert'); DROP TABLE users;--]",
       "outcome": "passed",
-      "duration_s": 0.019447902000003126,
+      "duration_s": 0.01558810500000618,
       "markers": [
         "",
         "Robert'); DROP TABLE users;--",
@@ -4334,25 +4350,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_utils.py::test_file_helpers_are_deterministic",
-      "outcome": "passed",
-      "duration_s": 0.18986332699999764,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_file_helpers_are_deterministic",
-        "test_utils.py",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[<script>alert(1)</script>]",
       "outcome": "passed",
-      "duration_s": 0.02049065300000308,
+      "duration_s": 0.018488259999998036,
       "markers": [
         "",
         "<script>alert(1)</script>",
@@ -4370,9 +4370,25 @@
       "message": ""
     },
     {
+      "nodeid": "tests/unit/test_pytest_plugin.py::test_values_from_dotenv_reach_config_interpolation",
+      "outcome": "passed",
+      "duration_s": 0.5560334359999999,
+      "markers": [
+        "",
+        "pytest-api-automation-framework",
+        "test_pytest_plugin.py",
+        "test_values_from_dotenv_reach_config_interpolation",
+        "tests",
+        "unit"
+      ],
+      "tc_id": null,
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[{{7*7}}]",
       "outcome": "passed",
-      "duration_s": 0.019804661000002,
+      "duration_s": 0.01551122900000479,
       "markers": [
         "",
         "fake_api",
@@ -4392,7 +4408,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[../../etc/passwd]",
       "outcome": "passed",
-      "duration_s": 0.020289635000001027,
+      "duration_s": 0.01764817899999116,
       "markers": [
         "",
         "../../etc/passwd",
@@ -4412,7 +4428,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_injection_strings_are_stored_as_plain_data[${jndi:ldap://x.test/a}]",
       "outcome": "passed",
-      "duration_s": 0.02063003200000324,
+      "duration_s": 0.01654458100000511,
       "markers": [
         "",
         "${jndi:ldap://x.test/a}",
@@ -4432,7 +4448,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_error_responses_do_not_leak_internals",
       "outcome": "passed",
-      "duration_s": 0.012884953999996895,
+      "duration_s": 0.010523587000001555,
       "markers": [
         "",
         "fake_api",
@@ -4451,7 +4467,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_responses_do_not_expose_internal_fields",
       "outcome": "passed",
-      "duration_s": 0.015127835999997785,
+      "duration_s": 0.013143101000004265,
       "markers": [
         "",
         "fake_api",
@@ -4470,7 +4486,7 @@
     {
       "nodeid": "tests/fake_api/test_resilience_and_security.py::test_correlation_id_is_echoed_for_tracing",
       "outcome": "passed",
-      "duration_s": 0.0057341879999981415,
+      "duration_s": 0.005440702000008457,
       "markers": [
         "",
         "fake_api",
@@ -4488,7 +4504,7 @@
     {
       "nodeid": "tests/fake_api/test_users_crud.py::test_create_user_returns_201_with_location_and_persists",
       "outcome": "passed",
-      "duration_s": 0.1546216199999968,
+      "duration_s": 0.18966947699999537,
       "markers": [
         "",
         "fake_api",
@@ -4505,25 +4521,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/unit/test_pytest_plugin.py::test_values_from_dotenv_reach_config_interpolation",
-      "outcome": "passed",
-      "duration_s": 0.559001667999997,
-      "markers": [
-        "",
-        "pytest-api-automation-framework",
-        "test_pytest_plugin.py",
-        "test_values_from_dotenv_reach_config_interpolation",
-        "tests",
-        "unit"
-      ],
-      "tc_id": null,
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/unit/test_pytest_plugin.py::test_quarantine_without_ticket_is_a_usage_error",
       "outcome": "passed",
-      "duration_s": 0.542948507000002,
+      "duration_s": 0.4791100029999953,
       "markers": [
         "",
         "pytest-api-automation-framework",
@@ -4539,7 +4539,7 @@
     {
       "nodeid": "tests/unit/test_retry.py::test_parse_retry_after[5-5.0]",
       "outcome": "passed",
-      "duration_s": 0.13681424399999997,
+      "duration_s": 0.12882520699999134,
       "markers": [
         "",
         "5-5.0",
@@ -4556,7 +4556,7 @@
     {
       "nodeid": "tests/unit/test_pytest_plugin.py::test_failed_cleanup_is_reported_as_orphaned_data",
       "outcome": "passed",
-      "duration_s": 0.763012904,
+      "duration_s": 0.6382169570000045,
       "markers": [
         "",
         "pytest-api-automation-framework",

@@ -1,2 +1,0 @@
-INFO     apiframework.http:client.py:203 -> GET https://dummyjson.com/products?limit=0&modifiedAfter=2026-05-03T21%3A22%3A56.994Z&select=meta
-INFO     apiframework.http:client.py:213 <- GET https://dummyjson.com/products?limit=0&modifiedAfter=2026-05-03T21%3A22%3A56.994Z&select=meta -> 200 in 43 ms (attempts: 1)

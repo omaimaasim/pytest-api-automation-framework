@@ -1,0 +1,1 @@
+curl -X PUT https://dummyjson.com/products/1 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 7433780c619f4740a110891dd7ae4d2d' -H 'content-type: application/json' --data-raw '{"title": "autotest_12557749_gw0_Renamed_2"}'

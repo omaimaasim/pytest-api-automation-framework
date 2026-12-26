@@ -1,0 +1,31 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:28 GMT
+content-type: application/json; charset=utf-8
+content-length: 132
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"84-j5UJG3EPvaDZct+B1ws1/F7FvkU"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 85
+x-ratelimit-reset: 1798271730
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=My1HXvsDn8fsZ7dCtsyaS%2FQm0tqETlnjg%2FF0W158ewuXbeGpS4wN20BUiXrNweOy%2B1iKlppfPCpUWU6l4vBW55WbsGqJw%2BQJi%2Fwyrua1338NFIxp%2Bb6UYR5P1Repzn4W"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe85fd3822ff4d-IAD
+
+{
+  "id": 195,
+  "title": "autotest_12557749_gw0_Pencil_1",
+  "price": 12.5,
+  "stock": 10,
+  "description": "Sing character time.",
+  "category": "beauty"
+}

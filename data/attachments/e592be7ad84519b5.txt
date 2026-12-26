@@ -1,0 +1,18 @@
+HTTP 200
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 149
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5a84da5ccbd9432ba22fed3f09f473d2
+
+{
+  "id": 13,
+  "name": "游林",
+  "email": "autotest_27a14bd9_gw1_user_16@example.test",
+  "age": 41,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:15.355950+00:00"
+}

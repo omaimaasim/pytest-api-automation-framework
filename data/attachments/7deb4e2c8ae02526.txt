@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 190
+content-type: application/json
+location: /users/2
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7974591d35b945aab428488a50e510a9
+
+{
+  "id": 2,
+  "name": "दिनेश सेनगुप्ताजी",
+  "email": "autotest_27a14bd9_gw2_user_2@example.test",
+  "age": 33,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:14.902586+00:00"
+}

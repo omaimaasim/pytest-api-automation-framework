@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 20b815bfca6a41348101344080fe52a7
+
+{
+  "id": 3,
+  "name": "Tommy Hansen",
+  "email": "autotest_27a14bd9_gw3_user_2@example.test",
+  "age": 33,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:14.956775+00:00"
+}

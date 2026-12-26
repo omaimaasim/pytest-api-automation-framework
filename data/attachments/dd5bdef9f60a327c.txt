@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:58687/users -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: feb34a594b6d4bc180545aad8029d206' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"name": null, "email": "autotest_27a14bd9_gw2_user_30@example.test"}'

@@ -1,0 +1,1 @@
+curl -X DELETE https://dummyjson.com/products/2 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: ea7b3231033c4d3a880d2a982fb0c137'

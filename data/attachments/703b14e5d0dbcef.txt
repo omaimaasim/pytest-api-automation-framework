@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/6
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a9f5efcde1354527acc7c5aaf818dc0c
+
+{
+  "id": 6,
+  "name": "Michael Wells",
+  "email": "autotest_27a14bd9_gw2_user_5@example.test",
+  "age": 50,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:15.012946+00:00"
+}

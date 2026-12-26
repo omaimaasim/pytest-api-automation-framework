@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 189
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c59e1302238f4178b3e8ae7fccd5aa4f
+
+{
+  "id": 3,
+  "name": "Иванна Вадимовна Суворова",
+  "email": "autotest_27a14bd9_gw2_user_3@example.test",
+  "age": 70,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:14.958319+00:00"
+}

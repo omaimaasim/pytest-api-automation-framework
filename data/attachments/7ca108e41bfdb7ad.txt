@@ -1,6 +1,0 @@
-INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:44705/users
-INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:44705/users -> 201 in 5 ms (attempts: 1)
-INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:44705/graphql
-INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:44705/graphql -> 200 in 10 ms (attempts: 1)
-INFO     apiframework.http:client.py:203 -> DELETE http://127.0.0.1:44705/users/6
-INFO     apiframework.http:client.py:213 <- DELETE http://127.0.0.1:44705/users/6 -> 204 in 5 ms (attempts: 1)

@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 26 Dec 2026 07:55:14 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/27
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 735b0215df1c48e2a698df9627fea540
+
+{
+  "id": 27,
+  "name": "Ronald Everett",
+  "email": "autotest_27a14bd9_gw2_user_22@example.test",
+  "age": 41,
+  "role": "user",
+  "created_at": "2026-12-26T07:55:15.305288+00:00"
+}

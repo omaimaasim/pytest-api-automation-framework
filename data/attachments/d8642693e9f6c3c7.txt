@@ -1,1 +1,0 @@
-curl -X GET 'https://dummyjson.com/products/search?q=IWC+Ingenieur+Automatic+Steel&select=title' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: a03fc40d56f34f1bb96a5642ec76d0a9'

@@ -1,0 +1,26 @@
+HTTP 404
+date: Sat, 26 Dec 2026 07:55:27 GMT
+content-type: application/json; charset=utf-8
+content-length: 45
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"2d-Wewfn7FihcU50JnGsoRyvM1zS38"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 1798271730
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=95jLGgNTId9EX6Rbh217mgut3vdfx9a9Kr5vH5Xdwa51JXta%2F16C1tJqqnSTrgrFZrB6Ou2TbQCHE925QP5OxGxlsvn0pP17EIzcKBzSWoHpeDbz%2BH47t3MX1STJJ0Yf"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a6fe85f6f839ff4d-IAD
+
+{
+  "message": "Product with id 'abc' not found"
+}
