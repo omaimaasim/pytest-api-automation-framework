@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+location: /users/15
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 95eb6e5572d34909b4f68f04f8be321f
+
+{
+  "id": 15,
+  "name": "Alicia Gutierrez",
+  "email": "autotest_02f37036_gw1_user_11@example.test",
+  "age": 53,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.358624+00:00"
+}

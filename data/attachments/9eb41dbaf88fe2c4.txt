@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 160
+content-type: application/json
+location: /users/24
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7dff05da2d1748aaa9b7e35346a7a7c2
+
+{
+  "id": 24,
+  "name": "Jennifer Martinez",
+  "email": "autotest_02f37036_gw3_case_19@example.test",
+  "age": 65,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.511315+00:00"
+}

@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/1
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ddf494e1b14c4e0da127b2939503d715
+
+{
+  "id": 1,
+  "name": "Charles Walker",
+  "email": "autotest_02f37036_gw2_user_2@example.test",
+  "age": 87,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:11.976534+00:00"
+}

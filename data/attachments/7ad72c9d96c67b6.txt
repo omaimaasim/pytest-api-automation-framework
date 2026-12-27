@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/25
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: fd720fc00f3449a3a76dc071c28c95dd
+
+{
+  "id": 25,
+  "name": "Terry Brown",
+  "email": "autotest_02f37036_gw1_user_25@example.test",
+  "age": 46,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.617316+00:00"
+}

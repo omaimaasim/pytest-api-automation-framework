@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 158
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6082b627732f45b7a2dc672ead76eff7
+
+{
+  "id": 26,
+  "name": "Savannah Flores",
+  "email": "autotest_02f37036_gw3_user_23@example.test",
+  "age": 41,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.538946+00:00"
+}

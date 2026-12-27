@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 178
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6e20c2e617d5450faae5db303bc8a6a8
+
+{
+  "id": 2,
+  "name": "तारा तिवारीजी",
+  "email": "autotest_02f37036_gw1_user_2@example.test",
+  "age": 87,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.005902+00:00"
+}

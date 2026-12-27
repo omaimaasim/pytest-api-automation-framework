@@ -1,0 +1,16 @@
+HTTP 402
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 89
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a8f3891d72cc4c6e9f646367db9b646c
+
+{
+  "error": {
+    "code": "payment_declined",
+    "message": "Amount exceeds the single-payment limit"
+  }
+}

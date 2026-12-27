@@ -1,0 +1,4 @@
+INFO     apiframework.http:client.py:203 -> POST http://127.0.0.1:36339/files
+INFO     apiframework.http:client.py:213 <- POST http://127.0.0.1:36339/files -> 201 in 8 ms (attempts: 1)
+INFO     apiframework.http:client.py:203 -> GET http://127.0.0.1:36339/files/f36e888b209351c4
+INFO     apiframework.http:client.py:213 <- GET http://127.0.0.1:36339/files/f36e888b209351c4 -> 200 in 4 ms (attempts: 1)

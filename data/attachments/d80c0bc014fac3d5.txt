@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/8
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 89469c6d1abb4f89ab6e7ff115fd247b
+
+{
+  "id": 8,
+  "name": "Cynthia Sosa",
+  "email": "autotest_02f37036_gw1_user_7@example.test",
+  "age": 25,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.251720+00:00"
+}

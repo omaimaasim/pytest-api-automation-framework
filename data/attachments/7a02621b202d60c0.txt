@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/9
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4e31bd90498a46369d7dd87132728b18
+
+{
+  "id": 9,
+  "name": "Brittany Torres",
+  "email": "autotest_02f37036_gw2_user_12@example.test",
+  "age": 37,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.178264+00:00"
+}

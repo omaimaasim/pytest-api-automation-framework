@@ -1,0 +1,16 @@
+HTTP 401
+date: Sun, 27 Dec 2026 07:55:12 GMT
+server: uvicorn
+content-length: 86
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 34e45b9444874ef3a3774478b9edf1d2
+
+{
+  "error": {
+    "code": "invalid_credentials",
+    "message": "Username or password is incorrect"
+  }
+}

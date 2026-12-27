@@ -1,0 +1,19 @@
+HTTP 201
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 1e233e7772414072af715f8af5f16581
+
+{
+  "id": 3,
+  "name": "Angela Molina",
+  "email": "autotest_02f37036_gw2_user_4@example.test",
+  "age": 40,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:12.027975+00:00"
+}

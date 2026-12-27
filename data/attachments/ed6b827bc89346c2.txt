@@ -1,0 +1,33 @@
+HTTP 200
+date: Sun, 27 Dec 2026 07:55:11 GMT
+server: uvicorn
+content-length: 354
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 65074fdd93a24acd8dd626cab50364fb
+
+{
+  "items": [
+    {
+      "id": 28,
+      "name": "Matthew Martin",
+      "email": "autotest_02f37036_gw3_user_25@example.test",
+      "age": 58,
+      "role": "user",
+      "created_at": "2026-12-27T07:55:12.577502+00:00"
+    },
+    {
+      "id": 29,
+      "name": "Curtis Murphy",
+      "email": "autotest_02f37036_gw3_user_26@example.test",
+      "age": 50,
+      "role": "user",
+      "created_at": "2026-12-27T07:55:12.581643+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 2,
+  "total": 3
+}

@@ -1,0 +1,18 @@
+HTTP 200
+date: Sun, 27 Dec 2026 07:55:12 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: c1bd69cc8dfa43f1b27b8a8fb0476673
+
+{
+  "id": 21,
+  "name": "Stacey Smith",
+  "email": "autotest_02f37036_gw2_user_26@example.test",
+  "age": 30,
+  "role": "user",
+  "created_at": "2026-12-27T07:55:13.786768+00:00"
+}
