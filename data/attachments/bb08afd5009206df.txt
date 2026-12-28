@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 28 Dec 2026 08:57:43 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/11
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 442f8b88fcf64852b99ffc21709f61e9
+
+{
+  "id": 11,
+  "name": "Diana Morris",
+  "email": "autotest_45f1e169_gw3_user_7@example.test",
+  "age": 80,
+  "role": "user",
+  "created_at": "2026-12-28T08:57:43.715461+00:00"
+}

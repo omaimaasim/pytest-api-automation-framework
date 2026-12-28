@@ -1,0 +1,19 @@
+HTTP 201
+date: Mon, 28 Dec 2026 08:57:43 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/6
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f0fdebe89cef46f78a2c0f27e85c72d1
+
+{
+  "id": 6,
+  "name": "Sara Alexander",
+  "email": "autotest_45f1e169_gw2_user_5@example.test",
+  "age": 55,
+  "role": "user",
+  "created_at": "2026-12-28T08:57:43.739269+00:00"
+}

@@ -1,0 +1,25 @@
+HTTP 200
+date: Mon, 28 Dec 2026 08:57:44 GMT
+server: uvicorn
+content-length: 202
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 24bd4eb05de141a8b6165ad44f471a95
+
+{
+  "items": [
+    {
+      "id": 18,
+      "name": "N ../../etc/passwd",
+      "email": "autotest_45f1e169_gw1_user_23@example.test",
+      "age": 59,
+      "role": "user",
+      "created_at": "2026-12-28T08:57:45.358631+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "total": 1
+}

@@ -1,0 +1,16 @@
+HTTP 409
+date: Mon, 28 Dec 2026 08:57:43 GMT
+server: uvicorn
+content-length: 86
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6714fd9f22be493595c0271a7eb1eb44
+
+{
+  "error": {
+    "code": "duplicate_email",
+    "message": "A user with this email already exists"
+  }
+}
