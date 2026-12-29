@@ -1,0 +1,18 @@
+HTTP 200
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f933896e9c7d445ea58331105e79b31c
+
+{
+  "id": 26,
+  "name": "David Romero",
+  "email": "autotest_c0c5260b_gw3_user_23@example.test",
+  "age": 41,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:24.702787+00:00"
+}

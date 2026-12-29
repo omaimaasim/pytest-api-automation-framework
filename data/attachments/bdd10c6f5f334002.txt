@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 160
+content-type: application/json
+location: /users/25
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 8474de473c4947fcbc67574cce65eabd
+
+{
+  "id": 25,
+  "name": "Dr. Mark Bautista",
+  "email": "autotest_c0c5260b_gw3_user_21@example.test",
+  "age": 40,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:24.680621+00:00"
+}

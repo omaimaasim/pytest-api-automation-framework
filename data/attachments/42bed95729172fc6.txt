@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:25 GMT
+server: uvicorn
+content-length: 174
+content-type: application/json
+location: /users/15
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: d5a788ef24034b2ea2d123ff1161bcfb
+
+{
+  "id": 15,
+  "name": "N Robert'); DROP TABLE users;--",
+  "email": "autotest_c0c5260b_gw1_user_20@example.test",
+  "age": 57,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:25.927443+00:00"
+}

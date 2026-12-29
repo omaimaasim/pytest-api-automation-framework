@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/1
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: d2322fd68ed6475d80203a007f5d3529
+
+{
+  "id": 1,
+  "name": "Christine Logan",
+  "email": "autotest_c0c5260b_gw0_user_1@example.test",
+  "age": 40,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:23.971786+00:00"
+}

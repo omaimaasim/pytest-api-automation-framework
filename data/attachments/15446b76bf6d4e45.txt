@@ -1,0 +1,29 @@
+HTTP 200
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 121
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 1f19178fa0e44312abc9a7738df0b3a1
+
+{
+  "data": {
+    "user": null
+  },
+  "errors": [
+    {
+      "message": "Missing bearer token",
+      "locations": [
+        {
+          "line": 1,
+          "column": 28
+        }
+      ],
+      "path": [
+        "user"
+      ]
+    }
+  ]
+}

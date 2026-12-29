@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/13
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5c935c548c9b4367bb899a645da7d3ee
+
+{
+  "id": 13,
+  "name": "Daniel Garcia",
+  "email": "autotest_c0c5260b_gw3_user_8@example.test",
+  "age": 21,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:24.206227+00:00"
+}

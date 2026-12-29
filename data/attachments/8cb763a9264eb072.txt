@@ -1,0 +1,2 @@
+INFO     apiframework.http:client.py:203 -> PUT http://127.0.0.1:44625/users
+INFO     apiframework.http:client.py:213 <- PUT http://127.0.0.1:44625/users -> 405 in 3 ms (attempts: 1)

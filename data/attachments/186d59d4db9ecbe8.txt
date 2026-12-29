@@ -1,0 +1,19 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:23 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: d4e5a4557bcb4b6484ad594ed534e123
+
+{
+  "id": 3,
+  "name": "Alexander Butler",
+  "email": "autotest_c0c5260b_gw3_user_2@example.test",
+  "age": 31,
+  "role": "user",
+  "created_at": "2026-12-29T08:54:24.014985+00:00"
+}

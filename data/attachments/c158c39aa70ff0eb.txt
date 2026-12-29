@@ -1,0 +1,16 @@
+HTTP 201
+date: Tue, 29 Dec 2026 08:54:24 GMT
+server: uvicorn
+content-length: 137
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7584a630240240789011b091418cc8d9
+
+{
+  "id": "02482ed3f2fe8b07",
+  "filename": "report.bin",
+  "size": 1024,
+  "sha256": "f686532e2ada5ec1ccd051116180fdaf61f43b974114b2f8b15f07633f1329a6"
+}
