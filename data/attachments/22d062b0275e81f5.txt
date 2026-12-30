@@ -1,0 +1,1 @@
+curl -X PATCH https://dummyjson.com/products/1 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 60103b391bb447ea8d7def4598b37b9e' -H 'content-type: application/json' --data-raw '{"title": "autotest_cacf3ed3_gw0_Renamed_3"}'

@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 30 Dec 2026 08:45:56 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/8
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7231bcce2c74440d9c8642bdc2994417
+
+{
+  "id": 8,
+  "name": "Stephanie Levine",
+  "email": "autotest_6a8aa6e9_gw2_user_7@example.test",
+  "age": 35,
+  "role": "user",
+  "created_at": "2026-12-30T08:45:57.058861+00:00"
+}

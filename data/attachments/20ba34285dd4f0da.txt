@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 30 Dec 2026 08:45:56 GMT
+server: uvicorn
+content-length: 162
+content-type: application/json
+location: /users/10
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 29a7dc8c86f7462c8b691717c0848008
+
+{
+  "id": 10,
+  "name": "Burkard Ernst B.Sc.",
+  "email": "autotest_6a8aa6e9_gw1_user_13@example.test",
+  "age": 50,
+  "role": "user",
+  "created_at": "2026-12-30T08:45:57.048269+00:00"
+}

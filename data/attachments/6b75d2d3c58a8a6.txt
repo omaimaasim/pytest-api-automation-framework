@@ -1,0 +1,15 @@
+HTTP 202
+date: Wed, 30 Dec 2026 08:45:56 GMT
+server: uvicorn
+content-length: 48
+content-type: application/json
+location: /reports/091412a77b268664
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 493563c886164563b90f1db93a5ea9c0
+
+{
+  "job_id": "091412a77b268664",
+  "status": "pending"
+}

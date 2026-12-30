@@ -1,0 +1,19 @@
+HTTP 201
+date: Wed, 30 Dec 2026 08:45:56 GMT
+server: uvicorn
+content-length: 160
+content-type: application/json
+location: /users/23
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 9d75edd3b553472bab46999e1c852437
+
+{
+  "id": 23,
+  "name": "Jacqueline Chavez",
+  "email": "autotest_6a8aa6e9_gw2_user_22@example.test",
+  "age": 72,
+  "role": "user",
+  "created_at": "2026-12-30T08:45:57.424286+00:00"
+}

@@ -1,0 +1,30 @@
+HTTP 201
+date: Wed, 30 Dec 2026 08:45:56 GMT
+server: uvicorn
+content-length: 186
+content-type: application/json
+location: /orders/4
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 85c10a71fe2c42a0b4b39bfa1fc14602
+
+{
+  "id": 4,
+  "user_id": 3,
+  "items": [
+    {
+      "sku": "BOOK-001",
+      "quantity": 2,
+      "unit_price": "12.50"
+    },
+    {
+      "sku": "PEN-042",
+      "quantity": 3,
+      "unit_price": "1.99"
+    }
+  ],
+  "currency": "PKR",
+  "total": "30.97",
+  "status": "created"
+}
