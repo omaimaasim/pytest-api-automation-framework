@@ -1,16 +1,16 @@
 {
   "environment": "dummyjson",
-  "run_id": "cacf3ed3",
-  "faker_seed": 978895,
-  "started_at": "2026-12-30T08:46:02+00:00",
-  "duration_s": 11.323981099999997,
+  "run_id": "1384f063",
+  "faker_seed": 201326,
+  "started_at": "2026-12-31T08:43:07+00:00",
+  "duration_s": 12.363661716000024,
   "commit": "39e5c5e07ff5edbc54176fd74876669d89e13525",
   "report_url": "https://omaimaasim.github.io/pytest-api-automation-framework/",
   "tests": [
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[list]",
       "outcome": "passed",
-      "duration_s": 0.12838908399999838,
+      "duration_s": 0.31616350499996315,
       "markers": [
         "",
         "dummyjson",
@@ -30,7 +30,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[get]",
       "outcome": "passed",
-      "duration_s": 0.22506390700000622,
+      "duration_s": 0.22399126299995942,
       "markers": [
         "",
         "dummyjson",
@@ -50,7 +50,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_login_returns_the_user_and_a_token_pair",
       "outcome": "passed",
-      "duration_s": 0.36050355100000786,
+      "duration_s": 0.7078249799999412,
       "markers": [
         "",
         "auth",
@@ -71,7 +71,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[search]",
       "outcome": "passed",
-      "duration_s": 0.2630274619999966,
+      "duration_s": 0.420044732000008,
       "markers": [
         "",
         "dummyjson",
@@ -91,7 +91,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_login_response_never_contains_the_password",
       "outcome": "passed",
-      "duration_s": 0.24198613200000096,
+      "duration_s": 0.2383065300000453,
       "markers": [
         "",
         "auth",
@@ -111,7 +111,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_key_endpoints_respond_within_the_sla[category-list]",
       "outcome": "passed",
-      "duration_s": 0.23279179800000094,
+      "duration_s": 0.24097427500004187,
       "markers": [
         "",
         "category-list",
@@ -129,28 +129,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_delay_parameter_slows_the_response_as_documented",
-      "outcome": "passed",
-      "duration_s": 1.2551498619999961,
-      "markers": [
-        "",
-        "dummyjson",
-        "performance",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_auth_and_workflows.py",
-        "test_delay_parameter_slows_the_response_as_documented",
-        "tests"
-      ],
-      "tc_id": "DJ-PERF-002",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_me_returns_the_logged_in_user",
       "outcome": "passed",
-      "duration_s": 0.5106152829999999,
+      "duration_s": 0.5014661560000491,
       "markers": [
         "",
         "auth",
@@ -167,9 +148,28 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_delay_parameter_slows_the_response_as_documented",
+      "outcome": "passed",
+      "duration_s": 1.2641159829999538,
+      "markers": [
+        "",
+        "dummyjson",
+        "performance",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_auth_and_workflows.py",
+        "test_delay_parameter_slows_the_response_as_documented",
+        "tests"
+      ],
+      "tc_id": "DJ-PERF-002",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_products_reject_missing_or_invalid_tokens[no-token]",
       "outcome": "passed",
-      "duration_s": 0.042824859000006654,
+      "duration_s": 0.212602888000049,
       "markers": [
         "",
         "auth",
@@ -190,7 +190,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_products_reject_missing_or_invalid_tokens[invalid-token]",
       "outcome": "passed",
-      "duration_s": 0.03475425100000251,
+      "duration_s": 0.22123707700001205,
       "markers": [
         "",
         "auth",
@@ -211,7 +211,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_protected_product_with_a_token_equals_the_public_product",
       "outcome": "passed",
-      "duration_s": 0.25874778099999673,
+      "duration_s": 1.0683180509999488,
       "markers": [
         "",
         "auth",
@@ -228,9 +228,47 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_security_headers_are_present",
+      "outcome": "passed",
+      "duration_s": 0.19341810899999246,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "security",
+        "test_auth_and_workflows.py",
+        "test_security_headers_are_present",
+        "tests"
+      ],
+      "tc_id": "DJ-SEC-002",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_errors_do_not_leak_stack_traces",
+      "outcome": "passed",
+      "duration_s": 0.24439828599997782,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "security",
+        "test_auth_and_workflows.py",
+        "test_errors_do_not_leak_stack_traces",
+        "tests"
+      ],
+      "tc_id": "DJ-SEC-003",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_invalid_refresh_token_is_rejected",
       "outcome": "passed",
-      "duration_s": 0.019564193999997315,
+      "duration_s": 0.2092323370000031,
       "markers": [
         "",
         "auth",
@@ -250,7 +288,7 @@
     {
       "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_session_workflow_login_use_refresh_and_use_again",
       "outcome": "passed",
-      "duration_s": 1.0087807949999998,
+      "duration_s": 0.9925081430000091,
       "markers": [
         "",
         "auth",
@@ -268,67 +306,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_security_headers_are_present",
-      "outcome": "passed",
-      "duration_s": 0.02069779800000049,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "security",
-        "test_auth_and_workflows.py",
-        "test_security_headers_are_present",
-        "tests"
-      ],
-      "tc_id": "DJ-SEC-002",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_errors_do_not_leak_stack_traces",
-      "outcome": "passed",
-      "duration_s": 0.2436303690000159,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "security",
-        "test_auth_and_workflows.py",
-        "test_errors_do_not_leak_stack_traces",
-        "tests"
-      ],
-      "tc_id": "DJ-SEC-003",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_browse_workflow_category_to_product_to_search",
-      "outcome": "passed",
-      "duration_s": 0.7794286630000045,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "smoke",
-        "test_auth_and_workflows.py",
-        "test_browse_workflow_category_to_product_to_search",
-        "tests",
-        "workflow"
-      ],
-      "tc_id": "DJ-WF-002",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_product_matches_the_product_contract",
       "outcome": "passed",
-      "duration_s": 0.29235995900000233,
+      "duration_s": 0.2890361149999876,
       "markers": [
         "",
         "contract",
@@ -347,7 +327,7 @@
     {
       "nodeid": "tests/dummyjson/test_data_integrity.py::test_ids_are_unique_and_skus_are_unique",
       "outcome": "passed",
-      "duration_s": 0.000806162999992921,
+      "duration_s": 0.0006897540000068147,
       "markers": [
         "",
         "dummyjson",
@@ -363,9 +343,194 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_product_category_is_a_known_category",
+      "outcome": "passed",
+      "duration_s": 0.21032764500000667,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_every_product_category_is_a_known_category",
+        "tests"
+      ],
+      "tc_id": "DJ-INT-003",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_category_has_products",
+      "outcome": "passed",
+      "duration_s": 0.0007600540000680667,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_every_category_has_products",
+        "tests"
+      ],
+      "tc_id": "DJ-INT-004",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_prices_discounts_ratings_and_quantities_are_in_range",
+      "outcome": "passed",
+      "duration_s": 0.0006526429999667016,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_prices_discounts_ratings_and_quantities_are_in_range",
+        "tests"
+      ],
+      "tc_id": "DJ-BR-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_out_of_stock_means_zero_stock",
+      "outcome": "passed",
+      "duration_s": 0.0004608890000667998,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_out_of_stock_means_zero_stock",
+        "tests"
+      ],
+      "tc_id": "DJ-BR-002",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_reviews_have_ratings_from_1_to_5_and_valid_emails",
+      "outcome": "passed",
+      "duration_s": 0.000703570000041509,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_reviews_have_ratings_from_1_to_5_and_valid_emails",
+        "tests"
+      ],
+      "tc_id": "DJ-BR-003",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_created_at_is_not_after_updated_at",
+      "outcome": "passed",
+      "duration_s": 0.00045926100005999615,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_created_at_is_not_after_updated_at",
+        "test_data_integrity.py",
+        "tests"
+      ],
+      "tc_id": "DJ-BR-004",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_all_media_links_use_https",
+      "outcome": "passed",
+      "duration_s": 0.0004887229999894771,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "security",
+        "test_all_media_links_use_https",
+        "test_data_integrity.py",
+        "tests"
+      ],
+      "tc_id": "DJ-SEC-001",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_data_integrity.py::test_list_total_matches_the_sum_over_categories",
+      "outcome": "passed",
+      "duration_s": 0.7365182000000345,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_data_integrity.py",
+        "test_list_total_matches_the_sum_over_categories",
+        "tests"
+      ],
+      "tc_id": "DJ-INT-005",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_known_bugs.py::test_add_rejects_a_product_without_a_title",
+      "outcome": "xfailed",
+      "duration_s": 0.24647934400002214,
+      "markers": [
+        "",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_add_rejects_a_product_without_a_title",
+        "test_known_bugs.py",
+        "tests",
+        "xfail"
+      ],
+      "tc_id": "DJ-BUG-001",
+      "category": null,
+      "message": "BUG: DJ-001 POST /products/add accepts an empty product (201)"
+    },
+    {
+      "nodeid": "tests/dummyjson/test_auth_and_workflows.py::test_browse_workflow_category_to_product_to_search",
+      "outcome": "passed",
+      "duration_s": 0.9430724920000557,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "smoke",
+        "test_auth_and_workflows.py",
+        "test_browse_workflow_category_to_product_to_search",
+        "tests",
+        "workflow"
+      ],
+      "tc_id": "DJ-WF-002",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_add_rejects_a_non_numeric_price",
       "outcome": "xfailed",
-      "duration_s": 0.2065395029999948,
+      "duration_s": 0.22666008599992438,
       "markers": [
         "",
         "dummyjson",
@@ -385,7 +550,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_rejects_a_negative_price",
       "outcome": "xfailed",
-      "duration_s": 0.18383209600000328,
+      "duration_s": 0.23526168799998004,
       "markers": [
         "",
         "dummyjson",
@@ -403,9 +568,29 @@
       "message": "BUG: DJ-003 PATCH /products/{id} accepts a negative price (200)"
     },
     {
+      "nodeid": "tests/dummyjson/test_known_bugs.py::test_unknown_sort_field_returns_400",
+      "outcome": "xfailed",
+      "duration_s": 0.24920934700003272,
+      "markers": [
+        "",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_known_bugs.py",
+        "test_unknown_sort_field_returns_400",
+        "tests",
+        "xfail"
+      ],
+      "tc_id": "DJ-BUG-006",
+      "category": null,
+      "message": "BUG: DJ-006 unknown sortBy field is silently ignored (200)"
+    },
+    {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_login_with_a_wrong_password_returns_401",
       "outcome": "xfailed",
-      "duration_s": 0.27925252699999703,
+      "duration_s": 0.4645523530000446,
       "markers": [
         "",
         "auth",
@@ -426,7 +611,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_unknown_category_returns_404",
       "outcome": "xfailed",
-      "duration_s": 0.011165826999992134,
+      "duration_s": 0.18518686799990292,
       "markers": [
         "",
         "dummyjson",
@@ -444,174 +629,9 @@
       "message": "BUG: DJ-005 unknown category returns 200 with an empty list"
     },
     {
-      "nodeid": "tests/dummyjson/test_known_bugs.py::test_unknown_sort_field_returns_400",
-      "outcome": "xfailed",
-      "duration_s": 0.24637501899999847,
-      "markers": [
-        "",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_known_bugs.py",
-        "test_unknown_sort_field_returns_400",
-        "tests",
-        "xfail"
-      ],
-      "tc_id": "DJ-BUG-006",
-      "category": null,
-      "message": "BUG: DJ-006 unknown sortBy field is silently ignored (200)"
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_product_category_is_a_known_category",
-      "outcome": "passed",
-      "duration_s": 0.23514130099999875,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_every_product_category_is_a_known_category",
-        "tests"
-      ],
-      "tc_id": "DJ-INT-003",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_every_category_has_products",
-      "outcome": "passed",
-      "duration_s": 0.0007991790000048127,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_every_category_has_products",
-        "tests"
-      ],
-      "tc_id": "DJ-INT-004",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_prices_discounts_ratings_and_quantities_are_in_range",
-      "outcome": "passed",
-      "duration_s": 0.0009847339999922156,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_prices_discounts_ratings_and_quantities_are_in_range",
-        "tests"
-      ],
-      "tc_id": "DJ-BR-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_out_of_stock_means_zero_stock",
-      "outcome": "passed",
-      "duration_s": 0.0006631389999967041,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_out_of_stock_means_zero_stock",
-        "tests"
-      ],
-      "tc_id": "DJ-BR-002",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_reviews_have_ratings_from_1_to_5_and_valid_emails",
-      "outcome": "passed",
-      "duration_s": 0.0010705589999986387,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_reviews_have_ratings_from_1_to_5_and_valid_emails",
-        "tests"
-      ],
-      "tc_id": "DJ-BR-003",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_created_at_is_not_after_updated_at",
-      "outcome": "passed",
-      "duration_s": 0.0006890590000026009,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_created_at_is_not_after_updated_at",
-        "test_data_integrity.py",
-        "tests"
-      ],
-      "tc_id": "DJ-BR-004",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_all_media_links_use_https",
-      "outcome": "passed",
-      "duration_s": 0.000815830000000517,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "security",
-        "test_all_media_links_use_https",
-        "test_data_integrity.py",
-        "tests"
-      ],
-      "tc_id": "DJ-SEC-001",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_data_integrity.py::test_list_total_matches_the_sum_over_categories",
-      "outcome": "passed",
-      "duration_s": 0.7382269069999978,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_data_integrity.py",
-        "test_list_total_matches_the_sum_over_categories",
-        "tests"
-      ],
-      "tc_id": "DJ-INT-005",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_same_stock_level_always_has_the_same_availability_status",
       "outcome": "xfailed",
-      "duration_s": 0.0011636059999986514,
+      "duration_s": 0.0009911619999911636,
       "markers": [
         "",
         "dummyjson",
@@ -631,7 +651,7 @@
     {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_returns_the_full_product[put]",
       "outcome": "xfailed",
-      "duration_s": 0.25790513199999765,
+      "duration_s": 0.7515305900000158,
       "markers": [
         "",
         "dummyjson",
@@ -650,9 +670,69 @@
       "message": "BUG: DJ-008 PUT/PATCH /products/{id} return a partial product: 11 fields (sku, reviews, meta, dimensions, ...) are missing, but the docs promise the full product"
     },
     {
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[abc]",
+      "outcome": "passed",
+      "duration_s": 0.24210058400001344,
+      "markers": [
+        "",
+        "abc",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_limit_returns_400[abc]",
+        "test_products_negative_and_writes.py",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-N02",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-0.5]",
+      "outcome": "passed",
+      "duration_s": 0.24999880699994037,
+      "markers": [
+        "",
+        "-0.5",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_invalid_limit_returns_400[-0.5]",
+        "test_products_negative_and_writes.py",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-N02",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[sideways]",
+      "outcome": "passed",
+      "duration_s": 0.2525555900000427,
+      "markers": [
+        "",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "sideways",
+        "test_invalid_sort_order_returns_400[sideways]",
+        "test_products_negative_and_writes.py",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-N03",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_known_bugs.py::test_update_returns_the_full_product[patch]",
       "outcome": "xfailed",
-      "duration_s": 0.2424344280000028,
+      "duration_s": 0.2262144630000762,
       "markers": [
         "",
         "dummyjson",
@@ -671,89 +751,9 @@
       "message": "BUG: DJ-008 PUT/PATCH /products/{id} return a partial product: 11 fields (sku, reviews, meta, dimensions, ...) are missing, but the docs promise the full product"
     },
     {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-0.5]",
-      "outcome": "passed",
-      "duration_s": 0.22822645900000538,
-      "markers": [
-        "",
-        "-0.5",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_invalid_limit_returns_400[-0.5]",
-        "test_products_negative_and_writes.py",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-N02",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_known_bugs.py::test_add_rejects_a_product_without_a_title",
-      "outcome": "xfailed",
-      "duration_s": 0.24526835299999306,
-      "markers": [
-        "",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_add_rejects_a_product_without_a_title",
-        "test_known_bugs.py",
-        "tests",
-        "xfail"
-      ],
-      "tc_id": "DJ-BUG-001",
-      "category": null,
-      "message": "BUG: DJ-001 POST /products/add accepts an empty product (201)"
-    },
-    {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[sideways]",
-      "outcome": "passed",
-      "duration_s": 0.2574959399999983,
-      "markers": [
-        "",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "sideways",
-        "test_invalid_sort_order_returns_400[sideways]",
-        "test_products_negative_and_writes.py",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-N03",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[0]",
-      "outcome": "passed",
-      "duration_s": 0.19026250499999975,
-      "markers": [
-        "",
-        "0",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_products_negative_and_writes.py",
-        "test_unknown_product_id_returns_404_naming_the_id[0]",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-N01",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[ASCENDING]",
       "outcome": "passed",
-      "duration_s": 0.23967213400000276,
+      "duration_s": 0.24674243100002968,
       "markers": [
         "",
         "ASCENDING",
@@ -771,19 +771,19 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[-1]",
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[0]",
       "outcome": "passed",
-      "duration_s": 0.26455877999999444,
+      "duration_s": 0.20627392899996266,
       "markers": [
         "",
-        "-1",
+        "0",
         "dummyjson",
         "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
         "test_products_negative_and_writes.py",
-        "test_unknown_product_id_returns_404_naming_the_id[-1]",
+        "test_unknown_product_id_returns_404_naming_the_id[0]",
         "tests"
       ],
       "tc_id": "DJ-PRD-N01",
@@ -793,7 +793,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_sort_order_returns_400[up]",
       "outcome": "passed",
-      "duration_s": 0.24790339100000125,
+      "duration_s": 0.2576559699999734,
       "markers": [
         "",
         "dummyjson",
@@ -811,9 +811,48 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[-1]",
+      "outcome": "passed",
+      "duration_s": 0.2673546050000368,
+      "markers": [
+        "",
+        "-1",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_products_negative_and_writes.py",
+        "test_unknown_product_id_returns_404_naming_the_id[-1]",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-N01",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_malformed_json_body_returns_400",
+      "outcome": "passed",
+      "duration_s": 0.23920895599997039,
+      "markers": [
+        "",
+        "dummyjson",
+        "negative",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_malformed_json_body_returns_400",
+        "test_products_negative_and_writes.py",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-N04",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[999999]",
       "outcome": "passed",
-      "duration_s": 0.2320142600000139,
+      "duration_s": 0.22946430900009318,
       "markers": [
         "",
         "999999",
@@ -831,48 +870,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_malformed_json_body_returns_400",
-      "outcome": "passed",
-      "duration_s": 0.24970811800000092,
-      "markers": [
-        "",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_malformed_json_body_returns_400",
-        "test_products_negative_and_writes.py",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-N04",
-      "category": null,
-      "message": ""
-    },
-    {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[abc]",
-      "outcome": "passed",
-      "duration_s": 0.26470945099999454,
-      "markers": [
-        "",
-        "abc",
-        "dummyjson",
-        "negative",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_products_negative_and_writes.py",
-        "test_unknown_product_id_returns_404_naming_the_id[abc]",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-N01",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[put]",
       "outcome": "passed",
-      "duration_s": 0.24755286999999981,
+      "duration_s": 0.24983168200003547,
       "markers": [
         "",
         "dummyjson",
@@ -890,29 +890,29 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-1]",
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_unknown_product_id_returns_404_naming_the_id[abc]",
       "outcome": "passed",
-      "duration_s": 0.23245580000001098,
+      "duration_s": 0.24945341000000099,
       "markers": [
         "",
-        "-1",
+        "abc",
         "dummyjson",
         "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_invalid_limit_returns_400[-1]",
         "test_products_negative_and_writes.py",
+        "test_unknown_product_id_returns_404_naming_the_id[abc]",
         "tests"
       ],
-      "tc_id": "DJ-PRD-N02",
+      "tc_id": "DJ-PRD-N01",
       "category": null,
       "message": ""
     },
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[patch]",
       "outcome": "passed",
-      "duration_s": 0.2481972980000009,
+      "duration_s": 0.24888181200009285,
       "markers": [
         "",
         "dummyjson",
@@ -930,18 +930,18 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[abc]",
+      "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_invalid_limit_returns_400[-1]",
       "outcome": "passed",
-      "duration_s": 0.25018034400000033,
+      "duration_s": 0.25421643199996424,
       "markers": [
         "",
-        "abc",
+        "-1",
         "dummyjson",
         "negative",
         "pytest-api-automation-framework",
         "regression",
         "requires_service",
-        "test_invalid_limit_returns_400[abc]",
+        "test_invalid_limit_returns_400[-1]",
         "test_products_negative_and_writes.py",
         "tests"
       ],
@@ -952,7 +952,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_writes_to_an_unknown_product_return_404[delete]",
       "outcome": "passed",
-      "duration_s": 0.24814328400000107,
+      "duration_s": 0.24610354800000778,
       "markers": [
         "",
         "delete",
@@ -972,7 +972,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_delete_returns_the_product_marked_as_deleted",
       "outcome": "passed",
-      "duration_s": 0.27091475200000303,
+      "duration_s": 0.24391702999997733,
       "markers": [
         "",
         "dummyjson",
@@ -990,7 +990,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_add_returns_201_with_the_new_id_and_the_sent_fields",
       "outcome": "passed",
-      "duration_s": 0.2478724509999921,
+      "duration_s": 0.2493377399999872,
       "markers": [
         "",
         "dummyjson",
@@ -1009,7 +1009,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_simulated_writes_leave_the_catalogue_unchanged",
       "outcome": "passed",
-      "duration_s": 1.2238906950000015,
+      "duration_s": 1.248470675999954,
       "markers": [
         "",
         "dummyjson",
@@ -1028,7 +1028,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_update_returns_the_new_value_and_keeps_the_other_returned_fields[put]",
       "outcome": "passed",
-      "duration_s": 0.26160867800000176,
+      "duration_s": 0.25308489299999337,
       "markers": [
         "",
         "dummyjson",
@@ -1047,7 +1047,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_negative_and_writes.py::test_update_returns_the_new_value_and_keeps_the_other_returned_fields[patch]",
       "outcome": "passed",
-      "duration_s": 0.23731368099999628,
+      "duration_s": 0.250229084999944,
       "markers": [
         "",
         "dummyjson",
@@ -1066,7 +1066,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[first-page]",
       "outcome": "passed",
-      "duration_s": 0.24754359799999293,
+      "duration_s": 0.24514205000002676,
       "markers": [
         "",
         "dummyjson",
@@ -1085,7 +1085,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[second-page]",
       "outcome": "passed",
-      "duration_s": 0.25749732999999964,
+      "duration_s": 0.24750648099990258,
       "markers": [
         "",
         "dummyjson",
@@ -1104,7 +1104,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[single-item]",
       "outcome": "passed",
-      "duration_s": 0.25672683299999477,
+      "duration_s": 0.24934370199997602,
       "markers": [
         "",
         "dummyjson",
@@ -1123,7 +1123,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_list_returns_the_first_page_of_30_products",
       "outcome": "passed",
-      "duration_s": 0.2947232200000016,
+      "duration_s": 0.08927002499996206,
       "markers": [
         "",
         "contract",
@@ -1141,28 +1141,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[near-the-end]",
-      "outcome": "passed",
-      "duration_s": 0.23476072099999357,
-      "markers": [
-        "",
-        "dummyjson",
-        "near-the-end",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_limit_and_skip_return_the_matching_slice[near-the-end]",
-        "test_products_read.py",
-        "tests"
-      ],
-      "tc_id": "DJ-PRD-003",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_products_read.py::test_get_product_returns_the_same_data_as_the_catalogue",
       "outcome": "passed",
-      "duration_s": 0.20632573399998932,
+      "duration_s": 0.41125867200003086,
       "markers": [
         "",
         "contract",
@@ -1180,9 +1161,28 @@
       "message": ""
     },
     {
+      "nodeid": "tests/dummyjson/test_products_read.py::test_limit_and_skip_return_the_matching_slice[near-the-end]",
+      "outcome": "passed",
+      "duration_s": 0.24776825499998267,
+      "markers": [
+        "",
+        "dummyjson",
+        "near-the-end",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_limit_and_skip_return_the_matching_slice[near-the-end]",
+        "test_products_read.py",
+        "tests"
+      ],
+      "tc_id": "DJ-PRD-003",
+      "category": null,
+      "message": ""
+    },
+    {
       "nodeid": "tests/dummyjson/test_products_read.py::test_limit_zero_returns_every_product",
       "outcome": "passed",
-      "duration_s": 0.0007813180000013631,
+      "duration_s": 0.0005900849999420643,
       "markers": [
         "",
         "dummyjson",
@@ -1200,7 +1200,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[price-asc]",
       "outcome": "passed",
-      "duration_s": 0.25177750499999263,
+      "duration_s": 0.2509652029999643,
       "markers": [
         "",
         "dummyjson",
@@ -1219,7 +1219,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_skip_past_the_end_returns_an_empty_page",
       "outcome": "passed",
-      "duration_s": 0.245812358000002,
+      "duration_s": 0.24598975999992945,
       "markers": [
         "",
         "dummyjson",
@@ -1237,7 +1237,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[price-desc]",
       "outcome": "passed",
-      "duration_s": 0.24204502300000286,
+      "duration_s": 0.24574020599993673,
       "markers": [
         "",
         "dummyjson",
@@ -1256,7 +1256,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_select_returns_only_the_id_and_the_chosen_fields",
       "outcome": "passed",
-      "duration_s": 0.2518239099999988,
+      "duration_s": 0.24571098900003108,
       "markers": [
         "",
         "dummyjson",
@@ -1274,7 +1274,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[rating-asc]",
       "outcome": "passed",
-      "duration_s": 0.2511064819999973,
+      "duration_s": 0.25335386999995535,
       "markers": [
         "",
         "dummyjson",
@@ -1293,7 +1293,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[rating-desc]",
       "outcome": "passed",
-      "duration_s": 0.25148080000000306,
+      "duration_s": 0.256220752000047,
       "markers": [
         "",
         "dummyjson",
@@ -1312,7 +1312,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[title-asc]",
       "outcome": "passed",
-      "duration_s": 0.24481346599998943,
+      "duration_s": 0.2510853129999191,
       "markers": [
         "",
         "dummyjson",
@@ -1331,7 +1331,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_sort_orders_the_whole_catalogue[title-desc]",
       "outcome": "passed",
-      "duration_s": 0.24602270199999055,
+      "duration_s": 0.24948065099999894,
       "markers": [
         "",
         "dummyjson",
@@ -1350,7 +1350,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_search_finds_products_by_a_word_from_their_title",
       "outcome": "passed",
-      "duration_s": 0.25423919600000744,
+      "duration_s": 0.24811932500000466,
       "markers": [
         "",
         "dummyjson",
@@ -1369,7 +1369,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_search_without_matches_returns_an_empty_page",
       "outcome": "passed",
-      "duration_s": 0.26630963199999513,
+      "duration_s": 0.24350941299996975,
       "markers": [
         "",
         "dummyjson",
@@ -1385,27 +1385,9 @@
       "message": ""
     },
     {
-      "nodeid": "tests/dummyjson/test_products_read.py::test_category_returns_exactly_the_products_of_that_category",
-      "outcome": "passed",
-      "duration_s": 0.23037876899999787,
-      "markers": [
-        "",
-        "dummyjson",
-        "pytest-api-automation-framework",
-        "regression",
-        "requires_service",
-        "test_category_returns_exactly_the_products_of_that_category",
-        "test_products_read.py",
-        "tests"
-      ],
-      "tc_id": "DJ-CAT-002",
-      "category": null,
-      "message": ""
-    },
-    {
       "nodeid": "tests/dummyjson/test_products_read.py::test_categories_and_category_list_describe_the_same_categories",
       "outcome": "passed",
-      "duration_s": 0.4910233350000013,
+      "duration_s": 0.24422503899995718,
       "markers": [
         "",
         "contract",
@@ -1424,7 +1406,7 @@
     {
       "nodeid": "tests/dummyjson/test_products_read.py::test_modified_after_returns_products_updated_at_or_after_that_time",
       "outcome": "passed",
-      "duration_s": 0.2544533140000027,
+      "duration_s": 0.26336824200001274,
       "markers": [
         "",
         "dummyjson",
@@ -1436,6 +1418,24 @@
         "tests"
       ],
       "tc_id": "DJ-PRD-010",
+      "category": null,
+      "message": ""
+    },
+    {
+      "nodeid": "tests/dummyjson/test_products_read.py::test_category_returns_exactly_the_products_of_that_category",
+      "outcome": "passed",
+      "duration_s": 0.5007093809999787,
+      "markers": [
+        "",
+        "dummyjson",
+        "pytest-api-automation-framework",
+        "regression",
+        "requires_service",
+        "test_category_returns_exactly_the_products_of_that_category",
+        "test_products_read.py",
+        "tests"
+      ],
+      "tc_id": "DJ-CAT-002",
       "category": null,
       "message": ""
     }

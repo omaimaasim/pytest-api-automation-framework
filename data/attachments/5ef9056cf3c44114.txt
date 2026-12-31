@@ -1,0 +1,22 @@
+HTTP 422
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 192
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 904cdade36ad4cb4ac48a2eafaf4fb1b
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "path.user_id",
+        "issue": "Input should be a valid integer, unable to parse string as an integer"
+      }
+    ]
+  }
+}

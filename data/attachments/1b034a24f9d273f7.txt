@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/23
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 32bb7feae11d4d1682b97c730fd9f5d7
+
+{
+  "id": 23,
+  "name": "Teresa Garcia",
+  "email": "autotest_a5a9fcc6_gw3_user_18@example.test",
+  "age": 61,
+  "role": "user",
+  "created_at": "2026-12-31T08:43:03.323450+00:00"
+}

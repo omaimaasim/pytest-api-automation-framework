@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:40339/_test/expired-token -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: b27b7cae6dc34cff9c49931d6d001a4d'

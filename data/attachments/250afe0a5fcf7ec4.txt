@@ -1,0 +1,16 @@
+HTTP 404
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 59
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ab94b64282184a2a851d4ee0bed76e73
+
+{
+  "error": {
+    "code": "not_found",
+    "message": "User 1 not found"
+  }
+}

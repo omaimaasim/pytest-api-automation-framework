@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 157
+content-type: application/json
+location: /users/18
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e59d71fec39e4a26a0ec83918d10c324
+
+{
+  "id": 18,
+  "name": "Charles Martin",
+  "email": "autotest_a5a9fcc6_gw3_user_12@example.test",
+  "age": 85,
+  "role": "user",
+  "created_at": "2026-12-31T08:43:03.062933+00:00"
+}

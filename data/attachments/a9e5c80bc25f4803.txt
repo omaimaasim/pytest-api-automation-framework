@@ -1,0 +1,22 @@
+HTTP 422
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: cbb83bb50d8c47ea8c92fbd6a9084572
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "query.role",
+        "issue": "Input should be 'user' or 'admin'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+curl -X GET http://127.0.0.1:34883/orders/10 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 0117378a87b64ee2bce39abb3f7060f1' -H 'authorization: ***MASKED***'

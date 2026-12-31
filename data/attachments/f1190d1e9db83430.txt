@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 31 Dec 2026 08:43:03 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/21
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: cad5aa73912045c4aa10d660fc3b5ffd
+
+{
+  "id": 21,
+  "name": "Alex Griffith",
+  "email": "autotest_a5a9fcc6_gw1_user_26@example.test",
+  "age": 30,
+  "role": "user",
+  "created_at": "2026-12-31T08:43:04.685243+00:00"
+}

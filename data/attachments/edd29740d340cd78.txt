@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/13
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5f1e34a039b14361a4f81ff34d16a3bc
+
+{
+  "id": 13,
+  "name": "Robyn Gordon",
+  "email": "autotest_a5a9fcc6_gw3_user_8@example.test",
+  "age": 31,
+  "role": "user",
+  "created_at": "2026-12-31T08:43:02.972667+00:00"
+}

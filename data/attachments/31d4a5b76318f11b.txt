@@ -1,0 +1,29 @@
+HTTP 200
+date: Thu, 31 Dec 2026 08:43:12 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"2f4-VRrBZpiXq5K7fAM6JBy7ppua1S8"
+set-cookie: ***MASKED***
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 1798706598
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9oMwvmSBAJlA6hqGxJ7FCqgjeYAyqxlBE8xpbMHBGLvimWED4EGWX1Y9UGsirZTMYBZOSlgpEmqD%2F%2BE27hztym9znm38XqvliuyxCjT6WvU0TjcVVZIWRpQ5UymbS5tN"}]}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a727fec72d6d191f-PDX
+
+{
+  "accessToken": "***MASKED***",
+  "refreshToken": "***MASKED***"
+}

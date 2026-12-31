@@ -1,0 +1,19 @@
+HTTP 201
+date: Thu, 31 Dec 2026 08:43:02 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/15
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 2119d95fd7a24daa92ca5057332120d2
+
+{
+  "id": 15,
+  "name": "Sean Gonzalez",
+  "email": "autotest_a5a9fcc6_gw2_user_11@example.test",
+  "age": 31,
+  "role": "user",
+  "created_at": "2026-12-31T08:43:03.171326+00:00"
+}

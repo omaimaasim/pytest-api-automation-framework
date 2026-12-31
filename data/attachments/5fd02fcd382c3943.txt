@@ -1,0 +1,1 @@
+curl -X GET 'http://127.0.0.1:40339/unstable?key=autotest_a5a9fcc6_gw1_u_17&fail_times=5' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 33783eda634c4b27acdcb620f68d0f5b' -H 'authorization: ***MASKED***'
