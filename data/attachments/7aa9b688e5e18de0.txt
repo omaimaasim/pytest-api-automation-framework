@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 151
+content-type: application/json
+location: /users/6
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5f778833e4ac4a5ab2873a0c68e431cc
+
+{
+  "id": 6,
+  "name": "James Ward",
+  "email": "autotest_a533f732_gw1_user_8@example.test",
+  "age": 37,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.137753+00:00"
+}

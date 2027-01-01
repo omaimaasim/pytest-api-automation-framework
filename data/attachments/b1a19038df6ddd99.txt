@@ -1,0 +1,22 @@
+HTTP 422
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 162
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 1d8148745b1c4887ad624175ef8a4ea8
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "query.size",
+        "issue": "Input should be less than or equal to 100"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+HTTP 200
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7d43cd45862d4aca86b4615e43733ada
+
+{
+  "data": null,
+  "errors": [
+    {
+      "message": "Variable '$id' has invalid value: Int cannot represent non-integer value: 'abc'",
+      "locations": [
+        {
+          "line": 1,
+          "column": 15
+        }
+      ]
+    }
+  ]
+}

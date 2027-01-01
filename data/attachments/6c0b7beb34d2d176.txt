@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/13
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 2ebc64bb192c478582ebf44d1bae6c76
+
+{
+  "id": 13,
+  "name": "Cameron Cohen",
+  "email": "autotest_a533f732_gw3_user_8@example.test",
+  "age": 73,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.131984+00:00"
+}

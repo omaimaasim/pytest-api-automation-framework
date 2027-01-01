@@ -1,0 +1,50 @@
+HTTP 200
+date: Fri, 01 Jan 2027 08:58:32 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"156-8GSmapwnkZIOOiVZRKE52oLajsg"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 97
+x-ratelimit-reset: 1798793920
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IUeJ9jSTf7F8bdcMSQdCAPl50MyJSmoz9omPJwzgvZvu5yqXKspoA090B7GUGS3C0%2FeMvhA2LY4f44N%2FMSjIoFG18LCYOai3%2BzpXC%2BvHYuHSJenXP9PojTfDFL6q8bYw"}]}
+content-encoding: gzip
+server: cloudflare
+cf-ray: a730529e8f714aba-LAX
+
+[
+  "beauty",
+  "fragrances",
+  "furniture",
+  "groceries",
+  "home-decoration",
+  "kitchen-accessories",
+  "laptops",
+  "mens-shirts",
+  "mens-shoes",
+  "mens-watches",
+  "mobile-accessories",
+  "motorcycle",
+  "skin-care",
+  "smartphones",
+  "sports-accessories",
+  "sunglasses",
+  "tablets",
+  "tops",
+  "vehicle",
+  "womens-bags",
+  "womens-dresses",
+  "womens-jewellery",
+  "womens-shoes",
+  "womens-watches"
+]

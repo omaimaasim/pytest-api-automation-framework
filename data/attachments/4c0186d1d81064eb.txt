@@ -1,0 +1,22 @@
+HTTP 422
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 163
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e83b7c7967f7434a925d05f0ea9b6ac8
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "query.page",
+        "issue": "Input should be greater than or equal to 1"
+      }
+    ]
+  }
+}

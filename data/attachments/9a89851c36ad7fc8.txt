@@ -1,0 +1,22 @@
+HTTP 422
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 152
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: cc46665ec1f44939a907e146f857cb35
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "is_verified",
+        "issue": "Extra inputs are not permitted"
+      }
+    ]
+  }
+}

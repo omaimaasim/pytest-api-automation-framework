@@ -1,0 +1,22 @@
+HTTP 422
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 184
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4266b8a9bc634ca7807e4b26a18cf4fb
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "items.0.unit_price",
+        "issue": "Decimal input should have no more than 2 decimal places"
+      }
+    ]
+  }
+}

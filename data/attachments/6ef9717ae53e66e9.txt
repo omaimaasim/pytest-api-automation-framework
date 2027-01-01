@@ -1,0 +1,30 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 183
+content-type: application/json
+location: /orders/16
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a53910d3058e4e628ef777895b0c519e
+
+{
+  "id": 16,
+  "user_id": 15,
+  "items": [
+    {
+      "sku": "ABC-1",
+      "quantity": 2,
+      "unit_price": "12.50"
+    },
+    {
+      "sku": "XYZ-9",
+      "quantity": 1,
+      "unit_price": "0.01"
+    }
+  ],
+  "currency": "USD",
+  "total": "25.01",
+  "status": "created"
+}

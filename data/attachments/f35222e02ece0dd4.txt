@@ -1,0 +1,20 @@
+HTTP 200
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 115
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: b03b6d76d9554819aaf5b8bac207cdd9
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Andrew Graham",
+      "email": "autotest_a533f732_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+HTTP 422
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 68
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6454ddda5117451aba4443400904b58c
+
+{
+  "error": {
+    "code": "unknown_user",
+    "message": "User 13 does not exist"
+  }
+}

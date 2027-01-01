@@ -1,0 +1,16 @@
+HTTP 413
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 83
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4ca60e48ead94520b645a6bfe27e6ebb
+
+{
+  "error": {
+    "code": "file_too_large",
+    "message": "Files must be at most 1000000 bytes"
+  }
+}

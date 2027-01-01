@@ -1,1 +1,0 @@
-curl -X PUT https://dummyjson.com/products/999999 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: fcd326da721d435486b73978b00e8275' -H 'content-type: application/json' --data-raw '{"title": "x"}'

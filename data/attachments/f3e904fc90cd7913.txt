@@ -1,0 +1,16 @@
+HTTP 403
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 72
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 83aca66ec6e747839ffe48b252a9fd29
+
+{
+  "error": {
+    "code": "forbidden",
+    "message": "API key clients are read-only"
+  }
+}

@@ -1,0 +1,1 @@
+curl -X PATCH http://127.0.0.1:35207/users/4 -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 66d3e2c3058a461c89efdd8fe0805e53' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"role": "admin"}'

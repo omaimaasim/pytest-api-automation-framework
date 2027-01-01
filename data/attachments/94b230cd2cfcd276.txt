@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:35197/orders/10/cancel -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: 79bcbc5c7a904e1d8c58ce5417375174' -H 'authorization: ***MASKED***'

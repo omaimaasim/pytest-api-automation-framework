@@ -1,1 +1,0 @@
-curl -X POST http://127.0.0.1:34883/graphql -H 'accept: */*' -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'x-request-id: 07d8e8ed62e04c8cb825ee3ad25eb53b' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"query": "{ user(id: 1) { password } }"}'

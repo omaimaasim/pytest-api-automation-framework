@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/13
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e59cc129e9ad49fd99a55209fcacbf92
+
+{
+  "id": 13,
+  "name": "Craig Simon",
+  "email": "autotest_a533f732_gw2_user_10@example.test",
+  "age": 69,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.343951+00:00"
+}

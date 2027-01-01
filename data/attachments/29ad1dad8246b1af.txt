@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+location: /users/7
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 9078b36ea63c4f29b997b5480100c44b
+
+{
+  "id": 7,
+  "name": "Mrs. Angela Grimes",
+  "email": "autotest_a533f732_gw3_user_4@example.test",
+  "age": 25,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.050995+00:00"
+}

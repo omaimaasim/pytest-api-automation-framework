@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 154
+content-type: application/json
+location: /users/32
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: db5aab5f31ed477e861748cde862304b
+
+{
+  "id": 32,
+  "name": "James Curry",
+  "email": "autotest_a533f732_gw3_user_30@example.test",
+  "age": 42,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.550981+00:00"
+}

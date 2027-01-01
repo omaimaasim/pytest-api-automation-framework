@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 165
+content-type: application/json
+location: /users/10
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 8db07af9ea2e4081b228dbc7a8710a7a
+
+{
+  "id": 10,
+  "name": "Frau Florence Eckbauer",
+  "email": "autotest_a533f732_gw1_user_13@example.test",
+  "age": 66,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.278378+00:00"
+}

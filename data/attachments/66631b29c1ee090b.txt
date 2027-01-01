@@ -1,0 +1,25 @@
+HTTP 200
+date: Fri, 01 Jan 2027 08:58:25 GMT
+server: uvicorn
+content-length: 211
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 074aae67750443c1a6cee6a134f4cb7c
+
+{
+  "items": [
+    {
+      "id": 16,
+      "name": "N <script>alert(1)</script>",
+      "email": "autotest_a533f732_gw1_user_21@example.test",
+      "age": 77,
+      "role": "user",
+      "created_at": "2027-01-01T08:58:26.654238+00:00"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "total": 1
+}

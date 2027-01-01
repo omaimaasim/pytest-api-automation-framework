@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/20
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 7b62feaf25c34ca89c51c0f85446c04c
+
+{
+  "id": 20,
+  "name": "Rebecca Todd",
+  "email": "autotest_a533f732_gw3_user_14@example.test",
+  "age": 66,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.229124+00:00"
+}

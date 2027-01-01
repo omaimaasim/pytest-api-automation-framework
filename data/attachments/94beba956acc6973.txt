@@ -1,0 +1,19 @@
+HTTP 201
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/19
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a9118ef2e27a4d23b74c6558b39ead84
+
+{
+  "id": 19,
+  "name": "Debra Kennedy",
+  "email": "autotest_a533f732_gw3_user_13@example.test",
+  "age": 66,
+  "role": "user",
+  "created_at": "2027-01-01T08:58:25.215648+00:00"
+}

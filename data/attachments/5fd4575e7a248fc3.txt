@@ -1,0 +1,12 @@
+HTTP 200
+date: Fri, 01 Jan 2027 08:58:24 GMT
+server: uvicorn
+content-disposition: attachment; filename="report.bin"
+content-length: 1
+content-type: application/octet-stream
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 24cb3f17b7fb4c49b69a4e3ce1923cb2
+
+<1 bytes of application/octet-stream>
