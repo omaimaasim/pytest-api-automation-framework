@@ -1,0 +1,22 @@
+HTTP 422
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 158
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f74c67070d0247968de2eb6d539608e7
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "email",
+        "issue": "Value error, must be a valid email address"
+      }
+    ]
+  }
+}

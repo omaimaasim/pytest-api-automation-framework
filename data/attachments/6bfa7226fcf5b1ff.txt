@@ -1,0 +1,22 @@
+HTTP 422
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 172
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 6e0dfa589e2f4c0e8a48df7c5f703c4a
+
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed",
+    "details": [
+      {
+        "field": "items",
+        "issue": "List should have at least 1 item after validation, not 0"
+      }
+    ]
+  }
+}

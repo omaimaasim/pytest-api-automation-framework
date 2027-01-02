@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/13
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 5052985d88e649b2b314d470eb80a181
+
+{
+  "id": 13,
+  "name": "Mike Gilbert",
+  "email": "autotest_b97a75fe_gw2_user_10@example.test",
+  "age": 88,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.469518+00:00"
+}

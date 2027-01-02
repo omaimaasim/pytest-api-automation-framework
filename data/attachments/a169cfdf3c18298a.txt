@@ -1,0 +1,29 @@
+HTTP 200
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 190
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 52eb4a1c65034f7c8df0751f94f27cf0
+
+{
+  "id": 20,
+  "user_id": 19,
+  "items": [
+    {
+      "sku": "BOOK-001",
+      "quantity": 2,
+      "unit_price": "12.50"
+    },
+    {
+      "sku": "PEN-042",
+      "quantity": 3,
+      "unit_price": "1.99"
+    }
+  ],
+  "currency": "USD",
+  "total": "30.97",
+  "status": "cancelled"
+}

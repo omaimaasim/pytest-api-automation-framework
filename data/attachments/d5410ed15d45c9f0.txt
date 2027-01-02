@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 159
+content-type: application/json
+location: /users/6
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 4fe5286c95844fb183dbb0e9d794df15
+
+{
+  "id": 6,
+  "name": "Alexandria Spencer",
+  "email": "autotest_b97a75fe_gw2_user_5@example.test",
+  "age": 49,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.268607+00:00"
+}

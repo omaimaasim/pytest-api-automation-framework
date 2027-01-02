@@ -1,0 +1,25 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 140
+content-type: application/json
+location: /orders/12
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: e6d094384a644159bd3128ec44e4dbe1
+
+{
+  "id": 12,
+  "user_id": 11,
+  "items": [
+    {
+      "sku": "GOLD-1",
+      "quantity": 2,
+      "unit_price": "5000.01"
+    }
+  ],
+  "currency": "USD",
+  "total": "10000.02",
+  "status": "created"
+}

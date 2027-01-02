@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:44229/reports -H 'accept-encoding: gzip, deflate' -H 'connection: keep-alive' -H 'user-agent: python-httpx/0.29.0' -H 'accept: application/json' -H 'x-request-id: a11d4342711343c6a2bbd230a5439f58' -H 'content-type: application/json' -H 'authorization: ***MASKED***' --data-raw '{"type": "users_summary"}'

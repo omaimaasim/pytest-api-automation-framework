@@ -1,0 +1,31 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:38:04 GMT
+content-type: application/json; charset=utf-8
+content-length: 166
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"a6-x3BAVJAFctC1n+JnxZGbmClihqg"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 83
+x-ratelimit-reset: 1798879093
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HAliQImbZCtbxtCoeAURCX3yaD43X57prU9ar2jHSuN%2BqUIQN0PdoarldCvlya24VE%2BFr9cDjjUUHAZPLJEvmaGFKRgXRtXRwoqj5xs0jWamuxmQMu%2BUWwGWUV6MFfx%2B"}]}
+server: cloudflare
+cf-ray: a73872048b3528fe-MSP
+
+{
+  "id": 195,
+  "title": "autotest_1079b3c7_gw0_Pencil_1",
+  "price": 12.5,
+  "stock": 10,
+  "description": "Increase avoid section light agreement body wait talk.",
+  "category": "beauty"
+}

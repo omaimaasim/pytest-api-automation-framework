@@ -1,0 +1,17 @@
+HTTP 405
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+allow: POST
+content-length: 70
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 55338c090fb54dc794a782eb386b228d
+
+{
+  "error": {
+    "code": "method_not_allowed",
+    "message": "Method Not Allowed"
+  }
+}

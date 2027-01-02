@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 175
+content-type: application/json
+location: /users/2
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 956c087dffef4e3e8da719018da6c78b
+
+{
+  "id": 2,
+  "name": "देवराज रॉयजी",
+  "email": "autotest_b97a75fe_gw2_user_2@example.test",
+  "age": 75,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.125201+00:00"
+}

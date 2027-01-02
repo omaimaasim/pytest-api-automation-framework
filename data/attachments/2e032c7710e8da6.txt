@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:51 GMT
+server: uvicorn
+content-length: 160
+content-type: application/json
+location: /users/20
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ea43806b170d4248809e34f1cd2e0f65
+
+{
+  "id": 20,
+  "name": "Valerie Frederick",
+  "email": "autotest_b97a75fe_gw1_user_25@example.test",
+  "age": 54,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:52.001845+00:00"
+}

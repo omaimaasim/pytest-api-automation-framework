@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 153
+content-type: application/json
+location: /users/4
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: ba0679afef4f44ddbda65bf804ec776e
+
+{
+  "id": 4,
+  "name": "April Ritter",
+  "email": "autotest_b97a75fe_gw1_user_6@example.test",
+  "age": 88,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.215781+00:00"
+}

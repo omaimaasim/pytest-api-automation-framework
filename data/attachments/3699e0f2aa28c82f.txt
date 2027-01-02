@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 155
+content-type: application/json
+location: /users/6
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 505593592fed48cbb8d8302df3f71da7
+
+{
+  "id": 6,
+  "name": "Robin Odonnell",
+  "email": "autotest_b97a75fe_gw1_user_8@example.test",
+  "age": 44,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.259640+00:00"
+}

@@ -1,0 +1,15 @@
+HTTP 202
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 48
+content-type: application/json
+location: /reports/23398fc26ea5be2f
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: a11d4342711343c6a2bbd230a5439f58
+
+{
+  "job_id": "23398fc26ea5be2f",
+  "status": "pending"
+}

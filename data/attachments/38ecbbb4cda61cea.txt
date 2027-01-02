@@ -1,0 +1,26 @@
+HTTP 400
+date: Sat, 02 Jan 2027 08:38:02 GMT
+content-type: application/json; charset=utf-8
+content-length: 64
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"40-ia/mgesIEiRgdt3e1xMy57nZICs"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 94
+x-ratelimit-reset: 1798879093
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dJRV3x7KeUmaWaxrTK2JYXgYO7EpuCXzYoXF4maqHBze4RlxUvyyWjXv79%2BJvBnhDhA0w%2BCyEkXK%2BGZx5Lx18WwNcRUKwFQN9RBDMN7qZ5WnDBVFS0%2BaGO0O1ry1CyN1"}]}
+server: cloudflare
+cf-ray: a73871fb5a1c3cdb-MSP
+
+{
+  "message": "Invalid 'order' - should be either 'asc' or 'desc'"
+}

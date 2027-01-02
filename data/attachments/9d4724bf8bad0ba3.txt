@@ -1,0 +1,28 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:38:01 GMT
+content-type: application/json; charset=utf-8
+content-length: 47
+connection: keep-alive
+access-control-allow-credentials: true
+etag: W/"2f-IiEHA2o1fk/7WSnRUJClOzWykN8"
+strict-transport-security: max-age=15552000; includeSubDomains
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 71
+x-ratelimit-reset: 1798879083
+x-xss-protection: 1; mode=block
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cVoAetuvGh%2B1R13IQD9FOC4wD3jO1HMu6imyGAB9CSZCkLye1AAxyuhjQYftWnFP34p0tOGKTNMsgWFd0AwA3MQr4SLlAV2ME%2FtVdCeIg6Ixp3KJPDUOnYCn8gSgND8B"}]}
+server: cloudflare
+cf-ray: a73871efea613cdb-MSP
+
+{
+  "id": 195,
+  "title": "Pen",
+  "price": "not-a-number"
+}

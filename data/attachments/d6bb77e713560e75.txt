@@ -1,0 +1,16 @@
+HTTP 503
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 68
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: efb016eaf4c9477aa7b024f6483f0bc4
+
+{
+  "error": {
+    "code": "unavailable",
+    "message": "Temporarily unavailable"
+  }
+}

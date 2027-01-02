@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 156
+content-type: application/json
+location: /users/25
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 76f308aadb1740d69fdaa9e17d017fb0
+
+{
+  "id": 25,
+  "name": "Amanda Wilson",
+  "email": "autotest_b97a75fe_gw2_user_25@example.test",
+  "age": 54,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.791247+00:00"
+}

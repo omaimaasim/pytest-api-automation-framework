@@ -1,0 +1,17 @@
+HTTP 401
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+www-authenticate: Bearer
+content-length: 64
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: f7f3ec6586b7448c91aeed717ea061aa
+
+{
+  "error": {
+    "code": "token_expired",
+    "message": "Token has expired"
+  }
+}

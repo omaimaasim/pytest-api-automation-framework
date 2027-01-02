@@ -1,0 +1,19 @@
+HTTP 201
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 195
+content-type: application/json
+location: /users/3
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: dce32a42c769482599a29c7b84681af6
+
+{
+  "id": 3,
+  "name": "Анжела Михайловна Герасимова",
+  "email": "autotest_b97a75fe_gw2_user_3@example.test",
+  "age": 64,
+  "role": "user",
+  "created_at": "2027-01-02T08:37:50.192510+00:00"
+}

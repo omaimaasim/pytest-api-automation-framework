@@ -1,0 +1,20 @@
+HTTP 200
+date: Sat, 02 Jan 2027 08:37:49 GMT
+server: uvicorn
+content-length: 120
+content-type: application/json
+x-content-type-options: nosniff
+x-frame-options: DENY
+cache-control: no-store
+x-request-id: 40ea55a787de445cac340fffe272d7fe
+
+{
+  "data": {
+    "user": {
+      "id": 6,
+      "name": "Alexandria Spencer",
+      "email": "autotest_b97a75fe_gw2_user_5@example.test",
+      "role": "user"
+    }
+  }
+}
